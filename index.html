@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
 <!-- SEARCH DESCRIPTION: edit the short description shown to search engines. -->
-<meta name="description" content="James Corbitt — bioengineering, product development, manufacturing and applied science.">
+<meta name="description" content="James Corbitt — bioengineer, published researcher, entrepreneur and U.S. military veteran. Explore biomedical research, product innovation and aviation experience.">
 
 <!-- BROWSER TAB TITLE: change the title displayed in your browser. -->
-<title>James Corbitt | Science & Product Innovation</title>
+<title>James Corbitt | Bioengineering, Research & Innovation</title>
+<link rel="canonical" href="https://jamescorbitt.com/">
 <style>
 /* GLOBAL COLORS: change these hex values to recolor the entire site. ink = headings, muted = body text, paper = background, accent = highlights, line = borders. */
 :root {
@@ -154,7 +155,7 @@ p {
   color:white;
   border-color:var(--accent)
 }
-/* HERO ART: monogram graphic. Adjust aspect ratio or height here. */
+/* HEADSHOT: change object-position to adjust the portrait crop. */
 .visual {
   aspect-ratio:4/5;
   max-height:410px;
@@ -166,29 +167,8 @@ p {
   display:grid;
   place-items:center
 }
-.visual svg {
-  width:100%;
-  height:100%;
-  position:absolute;
-  inset:0
-}
-.visual .mark {
-  font-family:Georgia,serif;
-  font-size:92px;
-  letter-spacing:-.09em;
-  color:var(--ink);
-  z-index:1
-}
-.visual .label {
-  position:absolute;
-  bottom:18px;
-  left:20px;
-  font-size:10px;
-  font-weight:700;
-  letter-spacing:.15em;
-  color:var(--accent)
-}
-/* CAREER HIGHLIGHTS: three-column statistics row. */
+.visual img { width:100%; height:100%; object-fit:cover; object-position:center; position:absolute; inset:0; }
+/* CAREER HIGHLIGHTS: six credentials in a three-column grid. */
 .metrics {
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -414,6 +394,20 @@ footer {
 
 }
 
+/* V2 RESEARCH AND PUBLICATION STYLES: cards, source links and responsive navigation. */
+.research-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.research-card,.publication { background:var(--white); border:1px solid var(--line); border-radius:5px; padding:26px; }
+.research-card details { margin:14px 0; }
+.source { display:inline-block; color:var(--accent); font-size:14px; font-weight:650; margin-top:10px; text-underline-offset:3px; }
+nav { flex-wrap:wrap; justify-content:flex-end; gap:16px; }
+.timeline article p + p { margin-top:8px; }
+@media(max-width:760px) {
+  nav { justify-content:flex-start; gap:12px; }
+  .metrics,.research-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .visual { aspect-ratio:4/5; max-height:380px; width:min(100%,320px); }
+  html { scroll-padding-top:150px; }
+}
+@media(max-width:480px) { .research-grid,.skills { grid-template-columns:1fr; } .metric strong { font-size:23px; } }
 </style>
 </head>
 <body>
@@ -425,9 +419,12 @@ footer {
 <a class="brand" href="#home">James Corbitt<span>.</span>
 </a>
 <nav aria-label="Main navigation">
-<a href="#work">Work</a>
 <a href="#about">About</a>
-<a href="#expertise">Expertise</a>
+<a href="#education">Education</a>
+<a href="#research">Research</a>
+<a href="#publication">Publication</a>
+<a href="#work">Innovation</a>
+<a href="#military">Military</a>
 <a href="#contact">Contact</a>
 </nav>
 </div>
@@ -439,54 +436,83 @@ footer {
 <div>
 <p class="eyebrow">Bioengineering / Product Innovation / Human Health</p>
 <h1>From science<br>to real-world<br>solutions.</h1>
-<p class="lead">I'm James Corbitt, a technical professional and entrepreneur working at the intersection of applied science, nutrition, product development and manufacturing.</p>
+<p class="lead">I'm James Corbitt, MEng — a bioengineer, published scientific researcher, entrepreneur and U.S. military veteran. I work at the intersection of biotechnology, applied science, nutrition and human health.</p>
 <div class="actions">
-<a class="btn primary" href="#work">Explore my work</a>
+<a class="btn primary" href="#research">Explore my work</a>
 <a class="btn" href="https://www.linkedin.com/in/jamescorbitt369/">Connect on LinkedIn ↗</a>
 </div>
 </div>
-<!-- HERO GRAPHIC: this SVG and monogram are decorative. To use a portrait later, upload an image to GitHub and replace this entire visual div with an image element styled to fit. -->
-<!-- PROFESSIONAL HEADSHOT -->
+<!-- HEADSHOT: the existing GitHub image is named headshot.JPG (case-sensitive). -->
 <div class="visual">
-    <img
-        src="headshot.JPG"
-        alt="Professional portrait of James Corbitt"
-        style="
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center;
-            position: absolute;
-            inset: 0;
-        "
-    >
+  <img src="headshot.JPG" alt="Professional portrait of James Corbitt" fetchpriority="high">
 </div>
 </div>
 
-<!-- 03. CAREER HIGHLIGHTS: edit the three numbers or labels. Use only verified achievements. -->
+<!-- 03. CAREER HIGHLIGHTS: update each metric and its label here. -->
 <div class="metrics">
-<div class="metric">
-<strong>12</strong>
-<span>Products commercialized</span>
+  <div class="metric"><strong>UC Berkeley</strong><span>Master of Engineering</span></div>
+  <div class="metric"><strong>UC San Diego</strong><span>Bioengineering &amp; biotechnology</span></div>
+  <div class="metric"><strong>Nature</strong><span>Biomedical Engineering co-author</span></div>
+  <div class="metric"><strong>12</strong><span>Commercialized retail products</span></div>
+  <div class="metric"><strong>NSF</strong><span>GRFP honorable mention</span></div>
+  <div class="metric"><strong>~9 years</strong><span>Combined military service</span></div>
 </div>
-<div class="metric">
-<strong>0 → 1</strong>
-<span>Manufacturing operations built</span>
+
+
+
+<!-- 05. ABOUT: edit the biography paragraphs here. -->
+<section id="about" class="about">
+<div>
+<p class="eyebrow">About</p>
+<h2>Scientifically minded.<br>Execution focused.</h2>
 </div>
-<div class="metric">
-<strong>USMC</strong>
-<span>Military service & leadership</span>
+<div>
+<p>I am a bioengineer, entrepreneur, published scientific researcher and United States military veteran with a multidisciplinary background spanning biotechnology, artificial intelligence, regenerative medicine, nutritional science and product innovation.</p>
+<p>My academic work at UC San Diego and UC Berkeley encompassed extracellular matrix biomaterials, cellular encapsulation, microfluidic perfusion systems and deep learning applications in clinical decision support. I am a co-author of research published in Nature Biomedical Engineering and an NSF Graduate Research Fellowship Program honorable mention recipient.</p>
+<p>As CEO of Not So Guilty, I have applied my scientific and engineering background to commercial product development, manufacturing, regulatory compliance and quality assurance, bringing 12 products into retail.</p>
+<p>My service in the Marine Corps and Air Force Reserve established a foundation of technical discipline and accountability that continues to shape my approach to engineering and innovation.</p>
 </div>
-</div>
+</section>
+
+
+<!-- EDUCATION: edit degree names and dates after confirming your academic records. -->
+<section id="education">
+  <p class="eyebrow">Academic background</p>
+  <h2>Engineering foundations.</h2>
+  <div class="skills">
+    <article class="skill"><p class="tag">2021 capstone</p><h3>University of California, Berkeley</h3><p>Master of Engineering (MEng) — Bioengineering. Graduate work in deep learning and clinical informatics.</p><a class="source" href="https://funginstitute.berkeley.edu/capstone-showcase-2021/">Official capstone showcase ↗</a></article>
+    <article class="skill"><p class="tag">2020 senior design</p><h3>University of California, San Diego</h3><p>Bioengineering — Biotechnology. Academic work in microfluidics, cellular metabolism and biomaterials.</p><a class="source" href="https://sites.google.com/eng.ucsd.edu/2020group15/home">Official senior design project ↗</a></article>
+  </div>
+</section>
+
+<!-- RESEARCH: each article is a team project. Add personal contributions only when confirmed. -->
+<section id="research">
+  <div class="section-head"><div><p class="eyebrow">Scientific research</p><h2>Engineering for human health.</h2></div><p>Selected academic projects across computational healthcare, biomedical systems and regenerative medicine.</p></div>
+  <div class="research-grid">
+    <article class="research-card"><p class="tag">UC Berkeley × UCSF Bakar · 2021</p><h3>Enhancing Physicians’ Prognoses Using Deep Learning</h3><p>Interdisciplinary capstone exploring natural language processing of clinical records and patient similarity search to support clinical decision-making.</p><details><summary>Project approach</summary><p>The team developed a prototype for comparing patient histories using deep learning, nearest-neighbor search and visualization. Clinical effectiveness was not established by the showcase.</p></details><a class="source" href="https://funginstitute.berkeley.edu/capstone-showcase-2021/">University project source ↗</a></article>
+    <article class="research-card"><p class="tag">UC San Diego · 2020</p><h3>Miniaturized Perfusion Bioreactor for Cellular Metabolism Characterization</h3><p>Team engineering project developing an accessible perfusion platform for studying cellular metabolism.</p><details><summary>Project approach</summary><p>Microfluidic chambers, perfusion system fabrication and characterization of fluid distribution. The team reported low-flow performance of 64.6 ± 3.0 μL/min.</p></details><a class="source" href="https://sites.google.com/eng.ucsd.edu/2020group15/home">Senior design project ↗</a></article>
+    <article class="research-card"><p class="tag">UC San Diego · Christman Lab · 2019</p><h3>Extracellular Matrix for Myocardial Infarction</h3><p>In vitro investigation of soluble extracellular matrix in cardiovascular regenerative medicine, presented at the UC LEADS Symposium.</p><a class="source" href="https://ucleads.ucop.edu/_files/documents/annual-report-2018-19.pdf">UC LEADS annual report ↗</a></article>
+    <article class="research-card"><p class="tag">UC San Francisco · 2019</p><h3>Oxygen Release from Perfluorodecalin Emulsions for Islet Encapsulation</h3><p>Summer research on oxygen delivery and cellular encapsulation, presented at the UCSF research symposium.</p><a class="source" href="https://graduate.ucsf.edu/academics/srtp/srtp-2019-research-symposium-schedule">UCSF symposium schedule ↗</a></article>
+  </div>
+</section>
+
+<!-- PUBLICATION: link to the final peer-reviewed article rather than counting the preprint separately. -->
+<section id="publication">
+  <p class="eyebrow">Peer-reviewed publication</p><h2>Published biomedical research.</h2>
+  <article class="publication"><p class="tag">Nature Biomedical Engineering · 2023 · 7, 94–109</p><h3>Intravascularly infused extracellular matrix as a biomaterial for targeting and treating inflamed tissues</h3><p>Co-author: James Corbitt. The study investigated intravascular delivery of extracellular matrix biomaterials in preclinical models of injured and inflamed tissues.</p><p>DOI: 10.1038/s41551-022-00964-5</p><div class="actions"><a class="btn primary" href="https://doi.org/10.1038/s41551-022-00964-5">Read publication ↗</a><a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/36581694/">PubMed ↗</a></div></article>
+</section>
+
+<!-- HONORS: add verified academic awards here. -->
+<section id="honors"><p class="eyebrow">Honors &amp; recognition</p><h2>Academic distinction.</h2><div class="skills"><article class="skill"><h3>NSF Graduate Research Fellowship Program</h3><p>Honorable Mention · 2020</p><a class="source" href="https://christman.eng.ucsd.edu/news">Christman Lab announcement ↗</a></article><article class="skill"><h3>UC LEADS Scholar</h3><p>University of California research program; symposium presentation in 2019.</p></article></div></section>
 
 <!-- 04. SELECTED WORK: each article is a project card. Edit the category, title, description and expandable technical approach. Duplicate an entire article to add a project. -->
 <section id="work">
 <div class="section-head">
 <div>
-<p class="eyebrow">01 / Selected work</p>
-<h2>Science in practice.</h2>
+<p class="eyebrow">Commercial innovation</p>
+<h2>From concept to commercialization.</h2>
 </div>
-<p>Selected projects spanning formulation, commercialization, manufacturing and regulatory compliance.</p>
+<p>As CEO of Not So Guilty, I applied scientific and engineering principles across the product lifecycle, from formulation to retail commercialization.</p>
 </div>
 <div class="projects">
 <article class="project">
@@ -544,28 +570,23 @@ footer {
 </article>
 </div>
 </section>
-
-<!-- 05. ABOUT: edit the biography paragraphs here. -->
-<section id="about" class="about">
-<div>
-<p class="eyebrow">02 / About</p>
-<h2>Scientifically minded.<br>Execution focused.</h2>
-</div>
-<div>
-<p>My professional background combines bioengineering, product innovation and entrepreneurship. I am interested in how scientific principles can be applied to improve nutrition, human health and the products people use every day.</p>
-<p>Through my work at Notsoguilty, I have gained hands-on experience across the product lifecycle, from formulation and development to manufacturing, food safety, regulatory documentation and retail commercialization.</p>
-<p>My service in the United States Marine Corps is also an important part of my professional background, shaping my approach to leadership, accountability and execution.</p>
-</div>
+<!-- MILITARY: service dates, deployments and aircraft supplied by James. -->
+<section id="military">
+  <p class="eyebrow">Military service &amp; aviation</p><h2>Technical discipline in practice.</h2>
+  <div class="timeline">
+    <article><p class="tag">July 2009 – July 2014</p><h3>United States Marine Corps</h3><p>Marine Light Attack Helicopter Squadron 369 (HMLA-369) — Gunfighters.</p><p>Two deployments: Operation Enduring Freedom, Afghanistan (2011), and the 31st Marine Expeditionary Unit.</p><p>Aircraft experience: UH-1Y Venom, AH-1W Super Cobra and AH-1Z Viper.</p></article>
+    <article><p class="tag">2015–2019</p><h3>United States Air Force Reserve</h3><p>452nd Aircraft Maintenance Squadron.</p><p>Aircraft experience: C-17 Globemaster III.</p></article>
+  </div>
 </section>
 
 <!-- 06. EXPERTISE: edit the heading and each skill name and description. Duplicate a complete skill div to add a capability. -->
 <section id="expertise">
-<p class="eyebrow">03 / Capabilities</p>
+<p class="eyebrow">Capabilities</p>
 <h2>Areas of expertise.</h2>
 <div class="skills">
 <div class="skill">
 <h3>Bioengineering &amp; applied science</h3>
-<p>Scientific problem solving, biological systems, applied nutrition and research interests.</p>
+<p>Biomaterials, regenerative medicine, microfluidics, biological systems and applied nutrition.</p>
 </div>
 <div class="skill">
 <h3>Product development &amp; R&amp;D</h3>
@@ -582,36 +603,23 @@ footer {
 </div>
 </section>
 
-<!-- 07. EXPERIENCE: each article represents a role. Add titles, dates, achievements or more articles here. -->
-<section id="experience">
-<p class="eyebrow">04 / Professional background</p>
-<h2>Experience &amp; leadership.</h2>
-<div class="timeline">
-<article>
-<h3>Notsoguilty</h3>
-<p>Product development, technical operations and entrepreneurship — bringing nutritionally focused products from formulation into retail.</p>
-</article>
-<article>
-<h3>United States Marine Corps</h3>
-<p>Military service and leadership.</p>
-</article>
-</div>
-</section>
+
 
 <!-- 08. RESEARCH INTERESTS: edit the paragraph to reflect your current interests. -->
 <section id="interests">
-<p class="eyebrow">05 / Research interests</p>
+<p class="eyebrow">Research interests</p>
 <h2>What I'm curious about.</h2>
-<p class="lead">Bioengineering, nutritional science, metabolic health and the translation of scientific research into practical products and technologies.</p>
+<p class="lead">Bioengineering, computational healthcare, nutritional science, metabolic health and the translation of scientific research into practical products and technologies.</p>
 </section>
 
 <!-- 09. CONTACT: edit the invitation and LinkedIn URL. Add a resume or email link here when ready. -->
 <section id="contact">
 <div class="contact">
-<p class="eyebrow">06 / Connect</p>
+<p class="eyebrow">Connect</p>
 <h2>Let's build something meaningful.</h2>
 <p>I'm interested in professional opportunities and conversations at the intersection of applied science, product development, nutrition and human health.</p>
 <a class="btn" href="https://www.linkedin.com/in/jamescorbitt369/">Connect on LinkedIn ↗</a>
+<!-- RESUME: upload resume.pdf and add a link here when ready. -->
 </div>
 </section>
 
