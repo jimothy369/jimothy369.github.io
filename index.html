@@ -3,26 +3,616 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+
+<!-- SEARCH DESCRIPTION: edit the short description shown to search engines. -->
 <meta name="description" content="James Corbitt — bioengineering, product development, manufacturing and applied science.">
+
+<!-- BROWSER TAB TITLE: change the title displayed in your browser. -->
 <title>James Corbitt | Science & Product Innovation</title>
 <style>
-:root{--ink:#142c38;--muted:#526369;--paper:#faf9f5;--accent:#38695b;--line:#dce2dc;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid #9d6b32;outline-offset:5px}.wrap{max-width:1120px;margin:auto;padding:0 32px}.top{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:5}.nav{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:76px}.brand{text-decoration:none;font-weight:800;letter-spacing:-.04em;font-size:22px}.brand span{color:var(--accent)}nav{display:flex;gap:24px;align-items:center}nav a{text-decoration:none;font-size:14px;color:var(--muted)}nav a:hover{color:var(--accent);text-decoration:underline}.hero{padding:94px 0 72px;display:grid;grid-template-columns:1.5fr .8fr;gap:52px;align-items:center}.eyebrow{font-size:11px;letter-spacing:.19em;text-transform:uppercase;font-weight:750;color:var(--accent);margin:0 0 16px}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.045em;line-height:1.06}h1{font-size:clamp(50px,7vw,84px);margin-bottom:24px}h2{font-size:clamp(36px,5vw,52px);margin-bottom:22px}h3{font-size:20px;line-height:1.3;margin-bottom:12px}p{color:var(--muted)}.lead{font-size:19px;max-width:620px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-block;border:1px solid var(--ink);padding:12px 22px;text-decoration:none;border-radius:5px;font-size:14px;font-weight:650}.primary{background:var(--ink);color:white}.btn:hover{background:var(--accent);color:white;border-color:var(--accent)}.visual{aspect-ratio:4/5;max-height:410px;position:relative;background:#e6ede6;border:1px solid #cddbd1;border-radius:4px;overflow:hidden;display:grid;place-items:center}.visual svg{width:100%;height:100%;position:absolute;inset:0}.visual .mark{font-family:Georgia,serif;font-size:92px;letter-spacing:-.09em;color:var(--ink);z-index:1}.visual .label{position:absolute;bottom:18px;left:20px;font-size:10px;font-weight:700;letter-spacing:.15em;color:var(--accent)}.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0;gap:24px}.metric strong{display:block;font-family:Georgia,serif;font-size:35px;font-weight:400;line-height:1.2}.metric span{font-size:13px;color:var(--muted)}section{padding:74px 0;border-bottom:1px solid var(--line)}.section-head{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:end;margin-bottom:24px}.section-head p{margin-bottom:8px}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{background:var(--white);border:1px solid var(--line);border-radius:5px;overflow:hidden}.project-art{height:145px;background:#e5ece8;display:grid;place-items:center}.project-art svg{width:100%;height:100%}.project-body{padding:23px}.tag{font-size:10px;color:var(--accent);font-weight:750;letter-spacing:.12em;text-transform:uppercase;margin-bottom:13px}.project p{font-size:14px}.project details{border-top:1px solid var(--line);padding-top:13px;font-size:14px;color:var(--muted)}summary{cursor:pointer;color:var(--accent);font-weight:650}details p{margin:12px 0 0}.about{display:grid;grid-template-columns:1fr 1.5fr;gap:50px}.about p{font-size:17px}.skills{display:grid;grid-template-columns:1fr 1fr;gap:16px}.skill{border-top:1px solid var(--line);padding-top:20px}.skill p{font-size:14px}.timeline{border-left:1px solid var(--line);padding-left:24px;margin-top:30px}.timeline article{position:relative;margin-bottom:26px}.timeline article:before{content:'';position:absolute;left:-30px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--accent)}.timeline p{margin-bottom:0}.contact{background:var(--ink);color:white;padding:55px 40px;border-radius:5px}.contact p{color:#d1e0dc;max-width:620px}.contact .eyebrow{color:#b6d2c5}.contact .btn{color:white;border-color:#c2d4cf}.contact .btn:hover{background:white;color:var(--ink)}footer{padding:25px 0 35px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:20px}footer a{text-decoration:none}@media(max-width:760px){.wrap{padding:0 22px}.nav{flex-wrap:wrap;gap:8px;padding:14px 0;min-height:0}nav{gap:15px;flex-wrap:wrap}nav a{font-size:12px}.hero{grid-template-columns:1fr;padding:52px 0 40px;gap:28px}.visual{aspect-ratio:16/9;max-height:230px}.visual .mark{font-size:65px}.metrics{gap:12px}.metric strong{font-size:26px}.metric span{font-size:11px}.section-head,.projects,.about{grid-template-columns:1fr;gap:16px}section{padding:48px 0}.contact{padding:32px 24px}footer{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* GLOBAL COLORS: change these hex values to recolor the entire site. ink = headings, muted = body text, paper = background, accent = highlights, line = borders. */
+:root {
+  --ink:#142c38;
+  --muted:#526369;
+  --paper:#faf9f5;
+  --accent:#38695b;
+  --line:#dce2dc;
+  --white:#fff
+}
+/* BASE STYLES: sizing, typography and accessibility. */
+* {
+  box-sizing:border-box
+}
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:90px
+}
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif
+}
+a {
+  color:inherit
+}
+a:focus-visible,button:focus-visible {
+  outline:3px solid #9d6b32;
+  outline-offset:5px
+}
+/* PAGE WIDTH: max-width controls the content width;
+   padding controls side margins. */
+.wrap {
+  max-width:1120px;
+  margin:auto;
+  padding:0 32px
+}
+/* HEADER AND NAVIGATION: sticky header, logo and menu links. */
+.top {
+  position:sticky;
+  top:0;
+  background:var(--paper);
+  border-bottom:1px solid var(--line);
+  z-index:5
+}
+.nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  min-height:76px
+}
+.brand {
+  text-decoration:none;
+  font-weight:800;
+  letter-spacing:-.04em;
+  font-size:22px
+}
+.brand span {
+  color:var(--accent)
+}
+nav {
+  display:flex;
+  gap:24px;
+  align-items:center
+}
+nav a {
+  text-decoration:none;
+  font-size:14px;
+  color:var(--muted)
+}
+nav a:hover {
+  color:var(--accent);
+  text-decoration:underline
+}
+/* HERO: introductory layout, headline, body text and buttons. */
+.hero {
+  padding:94px 0 72px;
+  display:grid;
+  grid-template-columns:1.5fr .8fr;
+  gap:52px;
+  align-items:center
+}
+.eyebrow {
+  font-size:11px;
+  letter-spacing:.19em;
+  text-transform:uppercase;
+  font-weight:750;
+  color:var(--accent);
+  margin:0 0 16px
+}
+h1,h2,h3,p {
+  margin-top:0
+}
+h1,h2 {
+  font-family:Georgia,'Times New Roman',serif;
+  font-weight:400;
+  letter-spacing:-.045em;
+  line-height:1.06
+}
+h1 {
+  font-size:clamp(50px,7vw,84px);
+  margin-bottom:24px
+}
+h2 {
+  font-size:clamp(36px,5vw,52px);
+  margin-bottom:22px
+}
+h3 {
+  font-size:20px;
+  line-height:1.3;
+  margin-bottom:12px
+}
+p {
+  color:var(--muted)
+}
+.lead {
+  font-size:19px;
+  max-width:620px
+}
+.actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:28px
+}
+.btn {
+  display:inline-block;
+  border:1px solid var(--ink);
+  padding:12px 22px;
+  text-decoration:none;
+  border-radius:5px;
+  font-size:14px;
+  font-weight:650
+}
+.primary {
+  background:var(--ink);
+  color:white
+}
+.btn:hover {
+  background:var(--accent);
+  color:white;
+  border-color:var(--accent)
+}
+/* HERO ART: monogram graphic. Adjust aspect ratio or height here. */
+.visual {
+  aspect-ratio:4/5;
+  max-height:410px;
+  position:relative;
+  background:#e6ede6;
+  border:1px solid #cddbd1;
+  border-radius:4px;
+  overflow:hidden;
+  display:grid;
+  place-items:center
+}
+.visual svg {
+  width:100%;
+  height:100%;
+  position:absolute;
+  inset:0
+}
+.visual .mark {
+  font-family:Georgia,serif;
+  font-size:92px;
+  letter-spacing:-.09em;
+  color:var(--ink);
+  z-index:1
+}
+.visual .label {
+  position:absolute;
+  bottom:18px;
+  left:20px;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.15em;
+  color:var(--accent)
+}
+/* CAREER HIGHLIGHTS: three-column statistics row. */
+.metrics {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:26px 0;
+  gap:24px
+}
+.metric strong {
+  display:block;
+  font-family:Georgia,serif;
+  font-size:35px;
+  font-weight:400;
+  line-height:1.2
+}
+.metric span {
+  font-size:13px;
+  color:var(--muted)
+}
+/* SECTION SPACING: controls vertical spacing between content sections. */
+section {
+  padding:74px 0;
+  border-bottom:1px solid var(--line)
+}
+.section-head {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:28px;
+  align-items:end;
+  margin-bottom:24px
+}
+.section-head p {
+  margin-bottom:8px
+}
+/* PORTFOLIO CARDS: grid, artwork, typography and expandable descriptions. */
+.projects {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px
+}
+.project {
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:5px;
+  overflow:hidden
+}
+.project-art {
+  height:145px;
+  background:#e5ece8;
+  display:grid;
+  place-items:center
+}
+.project-art svg {
+  width:100%;
+  height:100%
+}
+.project-body {
+  padding:23px
+}
+.tag {
+  font-size:10px;
+  color:var(--accent);
+  font-weight:750;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  margin-bottom:13px
+}
+.project p {
+  font-size:14px
+}
+.project details {
+  border-top:1px solid var(--line);
+  padding-top:13px;
+  font-size:14px;
+  color:var(--muted)
+}
+summary {
+  cursor:pointer;
+  color:var(--accent);
+  font-weight:650
+}
+details p {
+  margin:12px 0 0
+}
+/* ABOUT SECTION: two-column biography layout. */
+.about {
+  display:grid;
+  grid-template-columns:1fr 1.5fr;
+  gap:50px
+}
+.about p {
+  font-size:17px
+}
+/* EXPERTISE: skill grid and typography. */
+.skills {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px
+}
+.skill {
+  border-top:1px solid var(--line);
+  padding-top:20px
+}
+.skill p {
+  font-size:14px
+}
+/* EXPERIENCE: vertical timeline and markers. */
+.timeline {
+  border-left:1px solid var(--line);
+  padding-left:24px;
+  margin-top:30px
+}
+.timeline article {
+  position:relative;
+  margin-bottom:26px
+}
+.timeline article:before {
+  content:'';
+  position:absolute;
+  left:-30px;
+  top:9px;
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:var(--accent)
+}
+.timeline p {
+  margin-bottom:0
+}
+/* CONTACT PANEL: dark background and contact button. */
+.contact {
+  background:var(--ink);
+  color:white;
+  padding:55px 40px;
+  border-radius:5px
+}
+.contact p {
+  color:#d1e0dc;
+  max-width:620px
+}
+.contact .eyebrow {
+  color:#b6d2c5
+}
+.contact .btn {
+  color:white;
+  border-color:#c2d4cf
+}
+.contact .btn:hover {
+  background:white;
+  color:var(--ink)
+}
+/* FOOTER: copyright and back-to-top link. */
+footer {
+  padding:25px 0 35px;
+  color:var(--muted);
+  font-size:13px;
+  display:flex;
+  justify-content:space-between;
+  gap:20px
+}
+footer a {
+  text-decoration:none
+}
+/* MOBILE LAYOUT: overrides for screens 760px wide or smaller. */
+@media(max-width:760px) {
+  .wrap {
+  padding:0 22px
+}
+.nav {
+  flex-wrap:wrap;
+  gap:8px;
+  padding:14px 0;
+  min-height:0
+}
+nav {
+  gap:15px;
+  flex-wrap:wrap
+}
+nav a {
+  font-size:12px
+}
+.hero {
+  grid-template-columns:1fr;
+  padding:52px 0 40px;
+  gap:28px
+}
+.visual {
+  aspect-ratio:16/9;
+  max-height:230px
+}
+.visual .mark {
+  font-size:65px
+}
+.metrics {
+  gap:12px
+}
+.metric strong {
+  font-size:26px
+}
+.metric span {
+  font-size:11px
+}
+.section-head,.projects,.about {
+  grid-template-columns:1fr;
+  gap:16px
+}
+section {
+  padding:48px 0
+}
+.contact {
+  padding:32px 24px
+}
+footer {
+  flex-wrap:wrap
+}
+
+}
+/* ACCESSIBILITY: respect reduced-motion preferences. */
+@media(prefers-reduced-motion:reduce) {
+  html {
+  scroll-behavior:auto
+}
+
+}
+
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="brand" href="#home">James Corbitt<span>.</span></a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></nav></div></header>
+<!-- EDITING GUIDE: HTML below controls content; CSS above controls appearance. Comments are not shown to visitors. Do not put passwords or private information here; this repository is public. Keep matching opening and closing tags. -->
+
+<!-- 01. NAVIGATION: edit your name and menu labels. Each href beginning with # links to a section ID below; keep those IDs matched. -->
+<header class="top">
+<div class="wrap nav">
+<a class="brand" href="#home">James Corbitt<span>.</span>
+</a>
+<nav aria-label="Main navigation">
+<a href="#work">Work</a>
+<a href="#about">About</a>
+<a href="#expertise">Expertise</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
 <main class="wrap" id="home">
-<div class="hero"><div><p class="eyebrow">Bioengineering / Product Innovation / Human Health</p><h1>From science<br>to real-world<br>solutions.</h1><p class="lead">I'm James Corbitt, a technical professional and entrepreneur working at the intersection of applied science, nutrition, product development and manufacturing.</p><div class="actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn" href="https://www.linkedin.com/in/jamescorbitt369/">Connect on LinkedIn ↗</a></div></div><div class="visual" aria-label="James Corbitt monogram"><svg viewBox="0 0 320 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#9ab7a8" stroke-width=".8"><circle cx="160" cy="200" r="60"/><circle cx="160" cy="200" r="85"/><circle cx="160" cy="200" r="110"/><circle cx="160" cy="200" r="135"/><circle cx="160" cy="200" r="160"/><circle cx="160" cy="200" r="185"/><path d="M0 200H320M160 0V400M0 40L320 360M320 40L0 360"/></g><g fill="#38695b"><circle cx="160" cy="65" r="4"/><circle cx="295" cy="200" r="4"/><circle cx="82" cy="278" r="4"/></g></svg><span class="mark">JC.</span><span class="label">Applied science · Practical impact</span></div></div>
-<div class="metrics"><div class="metric"><strong>12</strong><span>Products commercialized</span></div><div class="metric"><strong>0 → 1</strong><span>Manufacturing operations built</span></div><div class="metric"><strong>USMC</strong><span>Military service & leadership</span></div></div>
-<section id="work"><div class="section-head"><div><p class="eyebrow">01 / Selected work</p><h2>Science in practice.</h2></div><p>Selected projects spanning formulation, commercialization, manufacturing and regulatory compliance.</p></div><div class="projects">
-<article class="project"><div class="project-art"><svg viewBox="0 0 300 145" aria-hidden="true"><g fill="none" stroke="#38695b" stroke-width="1.5"><path d="M110 28h80M130 28v32l-36 57q-6 12 8 12h96q14 0 8-12l-36-57V28"/><path d="M116 84h68"/><circle cx="139" cy="102" r="5"/><circle cx="163" cy="113" r="3"/><circle cx="174" cy="94" r="4"/></g><text x="16" y="23" fill="#38695b" font-size="10" font-family="monospace">R&amp;D / 01</text></svg></div><div class="project-body"><div class="tag">Research &amp; Development</div><h3>Nutritionally optimized frozen desserts</h3><p>Developed and commercialized 12 retail food products, applying formulation science and nutritional principles.</p><details><summary>Technical approach</summary><p>Evaluated ingredient functionality, fat–air structure, stabilizer systems, freezing behavior and melting characteristics to inform product development.</p></details></div></article>
-<article class="project"><div class="project-art"><svg viewBox="0 0 300 145" aria-hidden="true"><g fill="none" stroke="#38695b" stroke-width="1.5"><rect x="25" y="55" width="60" height="48" rx="3"/><rect x="120" y="55" width="60" height="48" rx="3"/><rect x="215" y="55" width="60" height="48" rx="3"/><path d="M85 79h35m-7-5 7 5-7 5M180 79h35m-7-5 7 5-7 5"/></g><g fill="#38695b" font-family="monospace" font-size="9" text-anchor="middle"><text x="55" y="82">INPUT</text><text x="150" y="82">PROCESS</text><text x="245" y="82">OUTPUT</text></g><text x="16" y="23" fill="#38695b" font-size="10" font-family="monospace">OPS / 02</text></svg></div><div class="project-body"><div class="tag">Manufacturing &amp; Quality</div><h3>Manufacturing systems development</h3><p>Established production operations, batch manufacturing workflows and quality documentation from the ground up.</p><details><summary>Technical approach</summary><p>Created electronic batch records, production SOPs, quality checkpoints and lot traceability workflows to support standardized production.</p></details></div></article>
-<article class="project"><div class="project-art"><svg viewBox="0 0 300 145" aria-hidden="true"><g fill="none" stroke="#38695b" stroke-width="1.5"><rect x="109" y="25" width="82" height="105" rx="4"/><path d="M120 48l5 5 9-11m8 8h34M120 72l5 5 9-11m8 8h34M120 96l5 5 9-11m8 8h34"/></g><text x="16" y="23" fill="#38695b" font-size="10" font-family="monospace">QA / 03</text></svg></div><div class="project-body"><div class="tag">Regulatory &amp; Food Safety</div><h3>Regulatory approval and compliance</h3><p>Developed HACCP and variance documentation and secured local regulatory approval for food manufacturing operations.</p><details><summary>Technical approach</summary><p>Authored food safety procedures, supported inspection readiness and developed documentation aligned with applicable food safety and traceability requirements.</p></details></div></article>
-</div></section>
-<section id="about" class="about"><div><p class="eyebrow">02 / About</p><h2>Scientifically minded.<br>Execution focused.</h2></div><div><p>My professional background combines bioengineering, product innovation and entrepreneurship. I am interested in how scientific principles can be applied to improve nutrition, human health and the products people use every day.</p><p>Through my work at Not So Guilty, I have gained hands-on experience across the product lifecycle, from formulation and development to manufacturing, food safety, regulatory documentation and retail commercialization.</p><p>My service in the United States Marine Corps is also an important part of my professional background, shaping my approach to leadership, accountability and execution.</p></div></section>
-<section id="expertise"><p class="eyebrow">03 / Capabilities</p><h2>Areas of expertise.</h2><div class="skills"><div class="skill"><h3>Bioengineering &amp; applied science</h3><p>Scientific problem solving, biological systems, applied nutrition and research interests.</p></div><div class="skill"><h3>Product development &amp; R&amp;D</h3><p>Formulation, ingredient functionality, frozen dessert development and commercialization.</p></div><div class="skill"><h3>Regulatory &amp; quality systems</h3><p>HACCP, variance documentation, food safety SOPs, electronic batch records and lot traceability.</p></div><div class="skill"><h3>Manufacturing &amp; operations</h3><p>Batch production, process development, sourcing, inventory and cold-chain logistics.</p></div></div></section>
-<section id="experience"><p class="eyebrow">04 / Professional background</p><h2>Experience &amp; leadership.</h2><div class="timeline"><article><h3>Not So Guilty</h3><p>Product development, technical operations and entrepreneurship — bringing nutritionally focused products from formulation into retail.</p></article><article><h3>United States Marine Corps</h3><p>Military service and leadership.</p></article></div></section>
-<section id="interests"><p class="eyebrow">05 / Research interests</p><h2>What I'm curious about.</h2><p class="lead">Bioengineering, nutritional science, metabolic health and the translation of scientific research into practical products and technologies.</p></section>
-<section id="contact"><div class="contact"><p class="eyebrow">06 / Connect</p><h2>Let's build something meaningful.</h2><p>I'm interested in professional opportunities and conversations at the intersection of applied science, product development, nutrition and human health.</p><a class="btn" href="https://www.linkedin.com/in/jamescorbitt369/">Connect on LinkedIn ↗</a></div></section>
-<footer><span>© 2026 James Corbitt</span><a href="#home">Back to top ↑</a></footer>
+
+<!-- 02. HERO / HOMEPAGE: edit the introductory label, main headline (h1), biography paragraph and button text. -->
+<div class="hero">
+<div>
+<p class="eyebrow">Bioengineering / Product Innovation / Human Health</p>
+<h1>From science<br>to real-world<br>solutions.</h1>
+<p class="lead">I'm James Corbitt, a technical professional and entrepreneur working at the intersection of applied science, nutrition, product development and manufacturing.</p>
+<div class="actions">
+<a class="btn primary" href="#work">Explore my work</a>
+<a class="btn" href="https://www.linkedin.com/in/jamescorbitt369/">Connect on LinkedIn ↗</a>
+</div>
+</div>
+<!-- HERO GRAPHIC: this SVG and monogram are decorative. To use a portrait later, upload an image to GitHub and replace this entire visual div with an image element styled to fit. -->
+<div class="visual" aria-label="James Corbitt monogram">
+<svg viewBox="0 0 320 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<g fill="none" stroke="#9ab7a8" stroke-width=".8"><circle cx="160" cy="200" r="60"/><circle cx="160" cy="200" r="85"/><circle cx="160" cy="200" r="110"/><circle cx="160" cy="200" r="135"/><circle cx="160" cy="200" r="160"/><circle cx="160" cy="200" r="185"/><path d="M0 200H320M160 0V400M0 40L320 360M320 40L0 360"/>
+</g>
+<g fill="#38695b"><circle cx="160" cy="65" r="4"/><circle cx="295" cy="200" r="4"/><circle cx="82" cy="278" r="4"/>
+</g>
+</svg>
+<span class="mark">JC.</span>
+<span class="label">Applied science · Practical impact</span>
+</div>
+</div>
+
+<!-- 03. CAREER HIGHLIGHTS: edit the three numbers or labels. Use only verified achievements. -->
+<div class="metrics">
+<div class="metric">
+<strong>12</strong>
+<span>Products commercialized</span>
+</div>
+<div class="metric">
+<strong>0 → 1</strong>
+<span>Manufacturing operations built</span>
+</div>
+<div class="metric">
+<strong>USMC</strong>
+<span>Military service & leadership</span>
+</div>
+</div>
+
+<!-- 04. SELECTED WORK: each article is a project card. Edit the category, title, description and expandable technical approach. Duplicate an entire article to add a project. -->
+<section id="work">
+<div class="section-head">
+<div>
+<p class="eyebrow">01 / Selected work</p>
+<h2>Science in practice.</h2>
+</div>
+<p>Selected projects spanning formulation, commercialization, manufacturing and regulatory compliance.</p>
+</div>
+<div class="projects">
+<article class="project">
+<div class="project-art">
+<svg viewBox="0 0 300 145" aria-hidden="true">
+<g fill="none" stroke="#38695b" stroke-width="1.5"><path d="M110 28h80M130 28v32l-36 57q-6 12 8 12h96q14 0 8-12l-36-57V28"/><path d="M116 84h68"/><circle cx="139" cy="102" r="5"/><circle cx="163" cy="113" r="3"/><circle cx="174" cy="94" r="4"/>
+</g><text x="16" y="23" fill="#38695b" font-size="10" font-family="monospace">R&amp;D / 01</text>
+</svg>
+</div>
+<div class="project-body">
+<div class="tag">Research &amp; Development</div>
+<h3>Nutritionally optimized frozen desserts</h3>
+<p>Developed and commercialized 12 retail food products, applying formulation science and nutritional principles.</p>
+<details>
+<summary>Technical approach</summary>
+<p>Evaluated ingredient functionality, fat–air structure, stabilizer systems, freezing behavior and melting characteristics to inform product development.</p>
+</details>
+</div>
+</article>
+<article class="project">
+<div class="project-art">
+<svg viewBox="0 0 300 145" aria-hidden="true">
+<g fill="none" stroke="#38695b" stroke-width="1.5"><rect x="25" y="55" width="60" height="48" rx="3"/><rect x="120" y="55" width="60" height="48" rx="3"/><rect x="215" y="55" width="60" height="48" rx="3"/><path d="M85 79h35m-7-5 7 5-7 5M180 79h35m-7-5 7 5-7 5"/>
+</g>
+<g fill="#38695b" font-family="monospace" font-size="9" text-anchor="middle"><text x="55" y="82">INPUT</text><text x="150" y="82">PROCESS</text><text x="245" y="82">OUTPUT</text>
+</g><text x="16" y="23" fill="#38695b" font-size="10" font-family="monospace">OPS / 02</text>
+</svg>
+</div>
+<div class="project-body">
+<div class="tag">Manufacturing &amp; Quality</div>
+<h3>Manufacturing systems development</h3>
+<p>Established production operations, batch manufacturing workflows and quality documentation from the ground up.</p>
+<details>
+<summary>Technical approach</summary>
+<p>Created electronic batch records, production SOPs, quality checkpoints and lot traceability workflows to support standardized production.</p>
+</details>
+</div>
+</article>
+<article class="project">
+<div class="project-art">
+<svg viewBox="0 0 300 145" aria-hidden="true">
+<g fill="none" stroke="#38695b" stroke-width="1.5"><rect x="109" y="25" width="82" height="105" rx="4"/><path d="M120 48l5 5 9-11m8 8h34M120 72l5 5 9-11m8 8h34M120 96l5 5 9-11m8 8h34"/>
+</g><text x="16" y="23" fill="#38695b" font-size="10" font-family="monospace">QA / 03</text>
+</svg>
+</div>
+<div class="project-body">
+<div class="tag">Regulatory &amp; Food Safety</div>
+<h3>Regulatory approval and compliance</h3>
+<p>Developed HACCP and variance documentation and secured local regulatory approval for food manufacturing operations.</p>
+<details>
+<summary>Technical approach</summary>
+<p>Authored food safety procedures, supported inspection readiness and developed documentation aligned with applicable food safety and traceability requirements.</p>
+</details>
+</div>
+</article>
+</div>
+</section>
+
+<!-- 05. ABOUT: edit the biography paragraphs here. -->
+<section id="about" class="about">
+<div>
+<p class="eyebrow">02 / About</p>
+<h2>Scientifically minded.<br>Execution focused.</h2>
+</div>
+<div>
+<p>My professional background combines bioengineering, product innovation and entrepreneurship. I am interested in how scientific principles can be applied to improve nutrition, human health and the products people use every day.</p>
+<p>Through my work at Not So Guilty, I have gained hands-on experience across the product lifecycle, from formulation and development to manufacturing, food safety, regulatory documentation and retail commercialization.</p>
+<p>My service in the United States Marine Corps is also an important part of my professional background, shaping my approach to leadership, accountability and execution.</p>
+</div>
+</section>
+
+<!-- 06. EXPERTISE: edit the heading and each skill name and description. Duplicate a complete skill div to add a capability. -->
+<section id="expertise">
+<p class="eyebrow">03 / Capabilities</p>
+<h2>Areas of expertise.</h2>
+<div class="skills">
+<div class="skill">
+<h3>Bioengineering &amp; applied science</h3>
+<p>Scientific problem solving, biological systems, applied nutrition and research interests.</p>
+</div>
+<div class="skill">
+<h3>Product development &amp; R&amp;D</h3>
+<p>Formulation, ingredient functionality, frozen dessert development and commercialization.</p>
+</div>
+<div class="skill">
+<h3>Regulatory &amp; quality systems</h3>
+<p>HACCP, variance documentation, food safety SOPs, electronic batch records and lot traceability.</p>
+</div>
+<div class="skill">
+<h3>Manufacturing &amp; operations</h3>
+<p>Batch production, process development, sourcing, inventory and cold-chain logistics.</p>
+</div>
+</div>
+</section>
+
+<!-- 07. EXPERIENCE: each article represents a role. Add titles, dates, achievements or more articles here. -->
+<section id="experience">
+<p class="eyebrow">04 / Professional background</p>
+<h2>Experience &amp; leadership.</h2>
+<div class="timeline">
+<article>
+<h3>Not So Guilty</h3>
+<p>Product development, technical operations and entrepreneurship — bringing nutritionally focused products from formulation into retail.</p>
+</article>
+<article>
+<h3>United States Marine Corps</h3>
+<p>Military service and leadership.</p>
+</article>
+</div>
+</section>
+
+<!-- 08. RESEARCH INTERESTS: edit the paragraph to reflect your current interests. -->
+<section id="interests">
+<p class="eyebrow">05 / Research interests</p>
+<h2>What I'm curious about.</h2>
+<p class="lead">Bioengineering, nutritional science, metabolic health and the translation of scientific research into practical products and technologies.</p>
+</section>
+
+<!-- 09. CONTACT: edit the invitation and LinkedIn URL. Add a resume or email link here when ready. -->
+<section id="contact">
+<div class="contact">
+<p class="eyebrow">06 / Connect</p>
+<h2>Let's build something meaningful.</h2>
+<p>I'm interested in professional opportunities and conversations at the intersection of applied science, product development, nutrition and human health.</p>
+<a class="btn" href="https://www.linkedin.com/in/jamescorbitt369/">Connect on LinkedIn ↗</a>
+</div>
+</section>
+
+<!-- 10. FOOTER: edit the copyright year and name. Keep the back-to-top link pointing to #home. -->
+<footer>
+<span>© 2026 James Corbitt</span>
+<a href="#home">Back to top ↑</a>
+</footer>
 </main></body></html>
