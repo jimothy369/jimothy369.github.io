@@ -457,6 +457,10 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
 .contact .connect-form button{font:inherit;font-weight:700;cursor:pointer;background:#233f30;color:white;border:1px solid #233f30;border-radius:999px;padding:13px 24px}
 .contact .connect-form button:hover{background:#385b43;color:white}
 @media(max-width:560px){.connect-fields{grid-template-columns:1fr}.connect-form button{width:100%}}
+
+/* V3.5 CONCUIR CAPABILITIES: full-width responsive technical portfolio. */
+#industry .concuir-profile{grid-column:1/-1;grid-row:1;padding:clamp(20px,3vw,36px)}
+.concuir-period{font-weight:650;font-size:14px}.concuir-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.concuir-tags span{background:var(--soft);border-radius:99px;padding:6px 12px;font-size:12px;font-weight:650}.concuir-metrics,.concuir-grid{display:grid;gap:14px;margin:22px 0}.concuir-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.concuir-metrics div{background:var(--ink);color:var(--paper);border-radius:16px;padding:18px;display:flex;flex-direction:column}.concuir-metrics strong{font-size:clamp(25px,3vw,38px);line-height:1.2}.concuir-metrics span{font-size:13px;color:#e1e9df}.concuir-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.concuir-group{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}.concuir-profile h4{font-size:17px;margin:0 0 10px}.concuir-group ul{margin:0;padding-left:20px;font-size:14px;color:var(--muted)}.concuir-group li{margin:6px 0}@media(max-width:640px){.concuir-grid,.concuir-metrics{grid-template-columns:1fr}}
 </style>
 <link href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2718%27 fill=%27%23233f30%27/%3E%3Ctext x=%2732%27 y=%2742%27 text-anchor=%27middle%27 font-family=%27Arial%27 font-size=%2727%27 fill=%27%23f8f6f0%27%3EJC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/></head>
 <body>
@@ -498,8 +502,8 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
 <div class="metrics">
 <div class="metric"><strong>UC Berkeley</strong><span>Master of Engineering</span></div>
 <div class="metric"><strong>UC San Diego</strong><span>Bioengineering &amp; biotechnology</span></div>
-<div class="metric"><strong>3</strong><span>Peer-reviewed publications · Nature Biomedical Engineering &amp; mSystems</span></div>
-<div class="metric"><strong>12</strong><span>Novel Commercialized retail products</span></div>
+<div class="metric"><strong>2</strong><span>Peer-reviewed publications · Nature Biomedical Engineering &amp; mSystems</span></div>
+<div class="metric"><strong>12</strong><span>Commercialized retail products</span></div>
 <div class="metric"><strong>NSF</strong><span>GRFP honorable mention</span></div>
 <div class="metric"><strong>~9 years</strong><span>Combined military service</span></div>
 </div>
@@ -522,9 +526,26 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
   <div class="section-head"><div><p class="eyebrow">Professional engineering experience</p><h2>Engineering beyond the laboratory.</h2></div><p>My industry background connects biotechnology, precision wellness, life sciences consulting and commercial product innovation.</p></div>
   <div class="skills">
     <article class="skill"><p class="tag">Microbiome · Biotechnology · Precision Nutrition · Genomic Sequencing</p><h3>Floré / Sun Genomics</h3><p>Engineering experience in a precision health company focused on individualized probiotics informed by gut microbiome analysis.</p><p>My published research with the Sun Genomics and academic research team includes a pilot study of personalized synbiotics and longitudinal microbiome sequencing.</p><details><summary>Scientific contribution</summary><p>Co-author of the 2024 mSystems publication on microbiome diversity and gastrointestinal symptoms in autism spectrum disorder.</p><a class="source" href="https://doi.org/10.1128/msystems.00503-24">Read the research ↗</a></details><a class="source" href="https://flore.com/">Explore Floré ↗</a></article>
-    <article class="skill"><p class="tag">Life sciences · Engineering consulting</p><h3>Concuir Consulting</h3><p>Engineering experience with a consulting organization serving pharmaceutical, biotechnology and medical device manufacturers.</p><p>Concuir publicly identified me among its representatives attending INTERPHEX 2024, an industry event focused on pharmaceutical and biotechnology manufacturing.</p>
-    <!-- INTERPHEX: official LinkedIn post link supplied by James. -->
-    <p><a class="source" href="https://lnkd.in/p/e7_rAxag" target="_blank" rel="noopener noreferrer">View INTERPHEX 2024 LinkedIn post ↗</a></p><details><summary>Industry context</summary><p>The firm's services span technical project execution, process optimization, equipment lifecycle management, technology transfer and project delivery.</p><a class="source" href="https://concuir.com/services/">Company engineering services ↗</a></details><a class="source" href="https://concuir.com/">Explore Concuir ↗</a></article>
+    <!-- CONCUIR CAPABILITIES: edit metrics, equipment and document lists here. No confidential client details. -->
+    <article class="skill concuir-profile">
+      <p class="tag">Life sciences · Engineering consulting</p>
+      <h3>Concuir Consulting</h3>
+      <p class="concuir-period">Pharmaceutical &amp; biotechnology engineering · 2023–2026</p>
+      <p>Supported regulated manufacturing projects across mRNA, peptide, nucleic acid and small-molecule pharmaceutical manufacturing, with a focus on GMP equipment lifecycle management, commissioning and qualification (C&amp;Q), critical utilities, engineering documentation and capital project planning.</p>
+      <div class="concuir-tags"><span>mRNA manufacturing</span><span>Peptide manufacturing</span><span>Pharmaceutical manufacturing</span><span>cGMP</span><span>Equipment lifecycle</span><span>C&amp;Q</span><span>CDMO</span></div>
+      <div class="concuir-metrics"><div><strong>80+</strong><span>Manufacturing systems supported</span></div><div><strong>40+</strong><span>Facility engineering documents authored</span></div><div><strong>±25%</strong><span>Preliminary CapEx budgeting range</span></div></div>
+      <h4>Engineering capabilities</h4>
+      <div class="concuir-grid">
+        <div class="concuir-group"><h4>Equipment &amp; critical utilities</h4><ul><li>HVAC and process chillers</li><li>Plant steam boilers and industrial water heaters</li><li>Water for injection (WFI)</li><li>Clean-in-place (CIP)</li><li>Waste neutralization systems</li><li>Uninterruptible power supplies (UPS)</li><li>Emergency generators and backup power</li></ul></div>
+        <div class="concuir-group"><h4>Engineering documentation</h4><ul><li>User Requirements Specifications (URS)</li><li>Functional Requirements Specifications (FRS)</li><li>Requirements Traceability Matrices (RTM)</li><li>System impact and risk documentation (SIA, SIE, SRA)</li><li>Electronic records and signatures (ERES) assessments</li><li>Engineering Change Management (ECM) procedures and forms</li><li>Good Engineering Practice (GEP) procedures and templates</li><li>Process flow diagrams (PFD)</li></ul></div>
+        <div class="concuir-group"><h4>Commissioning &amp; qualification</h4><ul><li>Equipment requirements definition and impact assessment</li><li>Installation and Operational Qualification (IOQ)</li><li>C&amp;Q protocol execution and testing</li><li>Requirements traceability and final reporting</li><li>Equipment release support</li></ul></div>
+        <div class="concuir-group"><h4>Operations &amp; capital projects</h4><ul><li>Operating and maintenance SOPs, work instructions and forms</li><li>Preventive maintenance procedures and CMMS implementation</li><li>Daily facility walk procedures</li><li>Equipment requirements, vendor pricing and preliminary capital budgets</li><li>Cross-functional coordination with facilities, automation, compliance, quality, vendors and OEMs</li></ul></div>
+      </div>
+      <!-- INTERPHEX: official LinkedIn post link supplied by James. -->
+      <p>Concuir publicly identified me among its representatives attending INTERPHEX 2024, an industry event focused on pharmaceutical and biotechnology manufacturing.</p>
+      <p><a class="source" href="https://lnkd.in/p/e7_rAxag" target="_blank" rel="noopener noreferrer">View INTERPHEX 2024 LinkedIn post ↗</a></p>
+      <a class="source" href="https://concuir.com/">Explore Concuir ↗</a>
+    </article>
     <article class="skill"><p class="tag">Entrepreneurship · Food engineering</p><h3>Notsoguilty</h3><p>Founder &amp; CEO. Developed and commercialized 12 retail products, established manufacturing workflows and developed quality and regulatory documentation.</p><a class="source" href="#work">Explore my commercial innovation portfolio ↗</a></article>
   </div>
 </section>
