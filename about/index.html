@@ -3,9 +3,170 @@
 <style>
 /* DESIGN TOKENS: shared palette with the professional homepage. */
 :root{--ink:#233f30;--muted:#516453;--paper:#f8f6f0;--accent:#386347;--line:#d5dfd0;--white:#fffdf8;--sage:#a8bda3;--gold:#d1af80;--soft:#e5ebdf;--radius:28px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 Inter,system-ui,sans-serif}a{color:inherit}a:focus-visible{outline:3px solid #9d6b32;outline-offset:5px}h1,h2,h3{font-family:Manrope,Inter,system-ui,sans-serif;letter-spacing:-.045em;line-height:1.13;margin:0 0 18px;font-weight:650}h1{font-size:clamp(44px,6.7vw,90px)}h2{font-size:clamp(30px,4vw,48px)}h3{font-size:clamp(25px,3vw,36px)}p{margin:0 0 16px;color:var(--muted)}.wrap{max-width:1320px;margin:auto;padding:0 48px}.top{position:sticky;top:0;z-index:5;background:rgba(248,246,240,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:84px}.brand{font-family:Manrope,system-ui,sans-serif;font-size:24px;font-weight:800;letter-spacing:-.04em;text-decoration:none}.nav nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.nav nav a{font-size:13px;text-decoration:none;font-weight:650}.nav nav a[aria-current]{border-bottom:2px solid var(--accent)}.eyebrow{font-size:11px;font-weight:750;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}.btn{display:inline-block;border:1px solid var(--ink);border-radius:99px;padding:12px 22px;text-decoration:none;font-size:14px;font-weight:650}.btn.primary{background:var(--ink);color:white}.btn:hover{background:var(--accent);color:white}.hero{padding:76px 0 42px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}.intro{font-size:19px;max-width:680px}.hero-art{border-radius:var(--radius);overflow:hidden;min-height:350px;background:var(--soft);display:flex;align-items:stretch}.hero-art svg{width:100%;height:auto;display:block}.section-title{margin:44px 0 24px}.personal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.story{border:1px solid var(--line);border-radius:var(--radius);padding:32px;background:var(--white);overflow:hidden}.story .symbol{width:54px;height:54px;border-radius:16px;background:rgba(255,255,255,.48);display:grid;place-items:center;margin-bottom:25px}.symbol svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.story p:last-child{margin-bottom:0}.faith{background:#e5ebdf}.family{background:#eee5d5}.fitness{background:var(--ink);color:var(--paper)}.fitness p{color:#e1e9df}.fitness .symbol{color:var(--gold);background:#ffffff15}.nature{background:#dce7d7}.relationships{grid-column:1/-1;background:#eee5d5}.closing{margin:48px 0;padding:40px;border-radius:var(--radius);background:var(--ink);color:var(--paper)}.closing h2{color:var(--paper);max-width:850px}.closing .eyebrow{color:var(--gold)}.closing .btn{background:var(--gold);border-color:var(--gold);color:var(--ink)}footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);font-size:13px}footer a{text-decoration:none}.personal-photo{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;border-radius:18px;margin:0 0 24px}@media(max-width:760px){.wrap{padding:0 20px}.top{position:relative}.nav{padding:15px 0;flex-wrap:wrap;min-height:0}.nav nav{gap:15px}.hero{grid-template-columns:1fr;padding:40px 0 20px;gap:25px}.hero-art{min-height:0}.personal-grid{grid-template-columns:1fr}.story,.closing{padding:25px}.relationships{grid-column:auto}html{scroll-padding-top:16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* =====================================================
+   PERSONAL PHOTO GALLERY — LIFE LATELY
+   Edit these styles to customize image size, spacing,
+   colors, typography, and hover effects.
+   ===================================================== */
+
+.life-gallery {
+    padding: 64px 0;
+}
+
+/* Gallery introduction */
+
+.life-gallery-header {
+    max-width: 760px;
+    margin-bottom: 32px;
+}
+
+.life-gallery-header h2 {
+    margin-bottom: 16px;
+}
+
+.life-gallery-header p {
+    color: #516453;
+    line-height: 1.7;
+}
+
+/* Three-column desktop layout */
+
+.life-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Individual photography cards */
+
+.life-photo-card {
+    margin: 0;
+    background: #fffdf8;
+    border: 1px solid #d5dfd0;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px rgba(35, 63, 48, 0.05);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.life-photo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(35, 63, 48, 0.12);
+}
+
+/* Photography dimensions and cropping */
+
+.life-photo-image {
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #e5ebdf;
+}
+
+.life-photo-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.life-photo-card:hover img {
+    transform: scale(1.04);
+}
+
+/* Individual photo crop adjustments */
+
+.photo-summit img {
+    object-position: center bottom;
+}
+
+.photo-supermoon img {
+    object-position: center 80%;
+}
+
+.photo-triathlon img {
+    object-position: center 35%;
+}
+
+.photo-surfing img {
+    object-position: center 75%;
+}
+
+/* Photo titles and captions */
+
+.life-photo-caption {
+    padding: 22px;
+}
+
+.life-photo-category {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #386347;
+}
+
+.life-photo-caption h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    line-height: 1.3;
+    color: #233f30;
+}
+
+.life-photo-caption p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.65;
+    color: #516453;
+}
+
+/* Tablet layout */
+
+@media (max-width: 900px) {
+    .life-photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 560px) {
+    .life-gallery {
+        padding: 40px 0;
+    }
+
+    .life-photo-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .life-photo-caption {
+        padding: 20px;
+    }
+}
+
+/* Accessibility: reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .life-photo-card,
+    .life-photo-image img {
+        transition: none;
+    }
+
+    .life-photo-card:hover,
+    .life-photo-card:hover img {
+        transform: none;
+    }
+}
 </style></head><body><header class="top"><div class="wrap nav"><a class="brand" href="/">James T. Corbitt</a><nav aria-label="Main navigation"><a href="/">Professional</a><a href="/about/" aria-current="page">Personal</a><a href="/#contact">Connect</a></nav></div></header><main class="wrap" id="top">
 <!-- HERO: The landscape below is original decorative SVG artwork, not a photograph. Replace the entire hero-art div with a personal landscape image when ready. -->
-<div class="hero"><div><p class="eyebrow">A little about me · Beyond the lab</p><h1>A life grounded in faith, family, and purpose.</h1><p class="intro">Hello hello! Beyond my professional life as a bioengineer, scientist, and entrepreneur, I'm a follower of Jesus Christ, a proud father, an Eagle Scout, an outdoor enthusiast, and a genuine health and wellness fanatic.</p><p>My passion for understanding life extends far beyond science and engineering. I believe in living intentionally, nurturing meaningful relationships, embracing adventure, and continually growing spiritually, physically, and intellectually.</p><p>For me, living well is not simply about optimizing human health or achieving professional success. It's about appreciating God's creation, loving the people around me, and making the most of the life He has given me.</p></div>
+<div class="hero"><div><p class="eyebrow">A little about me · Beyond the lab</p><h1>A life grounded in faith, family, and purpose.</h1><p class="intro">Hello hello! Beyond my professional life as a bioengineer, scientist, and entrepreneur, I'm a Christian, a proud father, an Eagle Scout, an outdoor enthusiast, and a genuine health and wellness fanatic.</p><p>My passion for understanding life extends far beyond science and engineering. I believe in living intentionally, nurturing meaningful relationships, embracing adventure, and continually growing spiritually, physically, and intellectually.</p><p>For me, living well is not simply about optimizing human health or achieving professional success. It's about appreciating God's creation, loving the people around me, and making the most of the life He has given me.</p></div>
 <div class="hero-art"><svg viewBox="0 0 500 560" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="500" height="560" fill="#e8e5d5"/><circle cx="350" cy="112" r="66" fill="#d1af80" opacity=".8"/><path d="M0 330L145 118 245 258 340 150 500 337V560H0Z" fill="#a8bda3"/><path d="M0 356L108 225 198 332 290 218 500 390V560H0Z" fill="#718e71"/><path d="M0 415Q110 335 237 400T500 391V560H0Z" fill="#386347"/><path d="M0 470Q150 405 272 477T500 452V560H0Z" fill="#233f30"/><path d="M260 560Q170 501 298 457Q372 426 303 407" stroke="#d1af80" stroke-width="3" fill="none" opacity=".85"/><g fill="#233f30"><path d="M55 350l-27 73h19l-26 42h68l-26-42h19z"/><path d="M449 326l-22 61h15l-24 42h62l-23-42h14z"/></g></svg></div></div>
 <div class="section-title"><p class="eyebrow">What matters most</p><h2>Life beyond work.</h2></div><div class="personal-grid">
 <!-- PERSONAL PHOTO: optionally add an img with class="personal-photo" here, using an approved personal photograph. -->
@@ -18,4 +179,240 @@
 <article class="story nature"><div class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20L9 6l4 7 3-5 6 12zM7 10l2 3 2-3"/></svg></div><h3>Adventure &amp; the Great Outdoors</h3><p>As an Eagle Scout, I&#x27;ve developed a lifelong appreciation for nature, adventure, and exploration. Whether I&#x27;m backpacking through the mountains, hiking a new trail, camping beneath the stars, or catching waves along the California coast, being surrounded by God&#x27;s creation brings me a profound sense of peace, perspective, and gratitude.</p><p>The outdoors reminds me to slow down, embrace simplicity, and appreciate the beauty of the world around us.</p></article>
 <!-- PERSONAL PHOTO: optionally add an img with class="personal-photo" here, using an approved personal photograph. -->
 <article class="story relationships"><div class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S3 15 3 8a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 7-9 13-9 13z"/></svg></div><h3>Love &amp; Meaningful Relationships</h3><p>Life is best experienced with the people we love. I cherish sharing adventures, laughter, and everyday moments with my girlfriend, Aimee, and the people closest to me.</p><p>I believe meaningful relationships are cultivated through love, intentionality, selflessness, and simply being present for one another.</p></article>
-</div><section class="closing"><p class="eyebrow">A personal guiding principle</p><h2>To live faithfully, love deeply, remain curious, embrace adventure, and leave the world a little better than I found it.</h2><a class="btn" href="/#contact">Let's connect ↗</a></section><footer><span>© 2026 James T. Corbitt</span><a href="/">Back to professional portfolio ↗</a><a href="#top">Back to top ↑</a></footer></main></body></html>
+</div>
+
+<!-- ==================================================
+     LIFE LATELY — PERSONAL PHOTOGRAPHY GALLERY
+     Replace image filenames, titles, and captions here.
+     ================================================== -->
+
+<section class="life-gallery" id="life-lately">
+
+    <!-- Gallery introduction -->
+
+    <div class="life-gallery-header">
+
+        <p class="eyebrow">Life Lately</p>
+
+        <h2>Moments that matter most.</h2>
+
+        <p>
+            A little glimpse into life beyond the lab —
+            the adventures, people, and everyday moments
+            that remind me what life is really about.
+            From mountain summits and ocean sunsets to
+            time with the people I love, these are some
+            of the memories I cherish most.
+        </p>
+
+    </div>
+
+    <div class="life-photo-grid">
+
+        <!-- PHOTO 01 — FATHERHOOD & ADVENTURE -->
+
+        <figure class="life-photo-card photo-summit">
+
+            <div class="life-photo-image">
+
+                <img
+                    src="/images/personal/summit.webp"
+                    alt="James and his son together at a scenic mountain summit"
+                    loading="lazy"
+                    decoding="async">
+
+            </div>
+
+            <figcaption class="life-photo-caption">
+
+                <span class="life-photo-category">
+                    Fatherhood · Adventure
+                </span>
+
+                <h3>Reaching the Summit with My Son</h3>
+
+                <p>
+                    Exploring God's creation together,
+                    one trail, one summit, and one
+                    unforgettable memory at a time.
+                </p>
+
+            </figcaption>
+
+        </figure>
+
+
+        <!-- PHOTO 02 — FATHERHOOD & CURIOSITY -->
+
+        <figure class="life-photo-card photo-supermoon">
+
+            <div class="life-photo-image">
+
+                <img
+                    src="/images/personal/supermoon.webp"
+                    alt="James and his son smiling together beneath the night sky"
+                    loading="lazy"
+                    decoding="async">
+
+            </div>
+
+            <figcaption class="life-photo-caption">
+
+                <span class="life-photo-category">
+                    Fatherhood · Curiosity
+                </span>
+
+                <h3>Supermoon Watching with My Son</h3>
+
+                <p>
+                    Sharing the wonder of the universe
+                    with my favorite little adventure
+                    buddy. It's often the simplest
+                    moments that mean the most.
+                </p>
+
+            </figcaption>
+
+        </figure>
+
+
+        <!-- PHOTO 03 — FITNESS & ENDURANCE -->
+
+        <figure class="life-photo-card photo-triathlon">
+
+            <div class="life-photo-image">
+
+                <img
+                    src="/images/personal/triathlon.webp"
+                    alt="James holding his triathlon finisher medal"
+                    loading="lazy"
+                    decoding="async">
+
+            </div>
+
+            <figcaption class="life-photo-caption">
+
+                <span class="life-photo-category">
+                    Fitness · Endurance
+                </span>
+
+                <h3>Completing the San Diego Triathlon</h3>
+
+                <p>
+                    Embracing the challenge of endurance
+                    sports and celebrating the discipline,
+                    perseverance, and growth that come
+                    from pushing beyond my comfort zone.
+                </p>
+
+            </figcaption>
+
+        </figure>
+
+
+        <!-- PHOTO 04 — SURFING & WELLNESS -->
+
+        <figure class="life-photo-card photo-surfing">
+
+            <div class="life-photo-image">
+
+                <img
+                    src="/images/personal/surfing.webp"
+                    alt="James and Aimee enjoying the ocean with a surfboard at sunset"
+                    loading="lazy"
+                    decoding="async">
+
+            </div>
+
+            <figcaption class="life-photo-caption">
+
+                <span class="life-photo-category">
+                    Surfing · Wellness · Adventure
+                </span>
+
+                <h3>Sunset Surfing Together</h3>
+
+                <p>
+                    Saltwater, sunshine, good company,
+                    and the peaceful simplicity of
+                    being out in the ocean.
+                </p>
+
+            </figcaption>
+
+        </figure>
+
+
+        <!-- PHOTO 05 — CHRISTMAS -->
+
+        <figure class="life-photo-card">
+
+            <div class="life-photo-image">
+
+                <img
+                    src="/images/personal/christmas.webp"
+                    alt="James and Aimee smiling together in front of Christmas lights"
+                    loading="lazy"
+                    decoding="async">
+
+            </div>
+
+            <figcaption class="life-photo-caption">
+
+                <span class="life-photo-category">
+                    Faith · Love · Gratitude
+                </span>
+
+                <h3>Christmas with Aimee</h3>
+
+                <p>
+                    Celebrating the birth of Christ,
+                    enjoying the beauty of the season,
+                    and making memories together.
+                </p>
+
+            </figcaption>
+
+        </figure>
+
+
+        <!-- PHOTO 06 — RELATIONSHIPS -->
+
+        <figure class="life-photo-card">
+
+            <div class="life-photo-image">
+
+                <img
+                    src="/images/personal/anniversary.webp"
+                    alt="James and Aimee celebrating their anniversary in a candlelit setting"
+                    loading="lazy"
+                    decoding="async">
+
+            </div>
+
+            <figcaption class="life-photo-caption">
+
+                <span class="life-photo-category">
+                    Love · Relationships
+                </span>
+
+                <h3>Celebrating Our Anniversary</h3>
+
+                <p>
+                    Grateful for the laughter,
+                    adventures, growth, and beautiful
+                    moments that come from sharing
+                    life with someone special.
+                </p>
+
+            </figcaption>
+
+        </figure>
+
+    </div>
+
+</section>
+
+<!-- END OF PERSONAL PHOTOGRAPHY GALLERY -->
+
+<section class="closing"><p class="eyebrow">A personal guiding principle</p><h2>To live faithfully, love deeply, remain curious, embrace adventure, and leave the world a little better than I found it.</h2><a class="btn" href="/#contact">Let's connect ↗</a></section><footer><span>© 2026 James T. Corbitt</span><a href="/">Back to professional portfolio ↗</a><a href="#top">Back to top ↑</a></footer></main></body></html>
