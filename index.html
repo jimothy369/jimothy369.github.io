@@ -430,6 +430,16 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
 @media(max-width:1050px){.wrap{padding:0 30px}.nav{flex-wrap:wrap;padding:14px 0;gap:12px}.nav nav{gap:14px;justify-content:flex-start}.hero{gap:30px}.projects{grid-template-columns:repeat(2,minmax(0,1fr))}html{scroll-padding-top:140px}}
 @media(max-width:760px){.wrap{padding:0 20px}.top{position:relative}.nav nav{gap:10px 14px}.nav a{font-size:12px}.brand{font-size:23px}.hero{grid-template-columns:1fr;gap:28px;padding:44px 0 38px}.visual{width:100%;max-width:420px;max-height:none;aspect-ratio:4/5}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));padding:6px 0}.metric{padding:17px 14px}.metric:nth-child(3n){border-right:1px solid var(--line)}.metric:nth-child(2n){border-right:0}.metric strong{font-size:24px}.metric span{font-size:12px}section{padding:48px 0}#about{margin-top:42px;padding:28px;grid-template-columns:1fr;gap:12px}.section-head,.research-grid,.projects,.skills,.bento{grid-template-columns:1fr;gap:16px}.section-head h2{margin-bottom:12px}.pillar{min-height:0}.pillar-art{height:145px}.publication,.contact{padding:28px}.research-card{padding:0 22px 24px}.research-art{margin:0 -22px 22px}html{scroll-padding-top:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.pillar{transition:none}.btn:hover,.pillar:hover{transform:none}}
+
+/* V3.1 PRODUCT GALLERY: edit card sizes, spacing and image presentation here. */
+.product-showcase{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,3vw,34px);margin:0 0 26px;overflow:hidden}
+.product-showcase h3{font-size:clamp(24px,3vw,36px);margin-bottom:8px}.product-showcase>p{max-width:680px}
+.product-gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:22px 0 12px}
+.product-photo{margin:0;min-width:0;border-radius:16px;overflow:hidden;background:#fafaf9;border:1px solid #e5e8df}
+.product-photo img{width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;display:block;transition:transform .25s ease}
+.product-photo:hover img{transform:scale(1.035)}.product-photo figcaption{position:relative;background:#fafaf9;padding:12px 8px;text-align:center;font-weight:700;font-size:13px;color:var(--ink)}
+@media(max-width:760px){.product-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product-photo:last-child{grid-column:1/-1;width:calc((100% - 10px)/2);justify-self:center}}
+@media(prefers-reduced-motion:reduce){.product-photo img{transition:none}}
 </style>
 <link href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2718%27 fill=%27%23233f30%27/%3E%3Ctext x=%2732%27 y=%2742%27 text-anchor=%27middle%27 font-family=%27Arial%27 font-size=%2727%27 fill=%27%23f8f6f0%27%3EJC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/></head>
 <body>
@@ -522,6 +532,20 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
 <h2>From concept to commercialization.</h2>
 </div>
 <p>As CEO of Not So Guilty, I applied scientific and engineering principles across the product lifecycle, from formulation to retail commercialization.</p>
+</div>
+<!-- V3.1 NOT SO GUILTY PRODUCT GALLERY: replace images or duplicate a figure to add a flavor. Keep filenames case-sensitive. -->
+<div class="product-showcase">
+<p class="eyebrow">Not So Guilty / Selected products</p>
+<h3>From science to shelf.</h3>
+<p>Five examples from the product portfolio, showcasing the intersection of food formulation, nutritional design and consumer product development.</p>
+<div class="product-gallery">
+<figure class="product-photo"><img src="images/products/chocolate.webp" alt="Not So Guilty Chocolate frozen dessert packaging and scoops" loading="lazy" width="900" height="1600"><figcaption>Chocolate</figcaption></figure>
+<figure class="product-photo"><img src="images/products/ube.webp" alt="Not So Guilty Ube frozen dessert packaging and scoops" loading="lazy" width="900" height="1600"><figcaption>Ube</figcaption></figure>
+<figure class="product-photo"><img src="images/products/matcha.webp" alt="Not So Guilty Matcha Green Tea frozen dessert packaging and scoops" loading="lazy" width="900" height="1600"><figcaption>Matcha Green Tea</figcaption></figure>
+<figure class="product-photo"><img src="images/products/vietnamese-coffee.webp" alt="Not So Guilty Vietnamese Coffee frozen dessert packaging and scoops" loading="lazy" width="900" height="1600"><figcaption>Vietnamese Coffee</figcaption></figure>
+<figure class="product-photo"><img src="images/products/vanilla-bean.webp" alt="Not So Guilty Vanilla Bean frozen dessert packaging and scoops" loading="lazy" width="900" height="1600"><figcaption>Vanilla Bean</figcaption></figure>
+</div>
+<a class="source" href="https://notsog.com/">Explore Not So Guilty ↗</a>
 </div>
 <div class="projects">
 <article class="project">
