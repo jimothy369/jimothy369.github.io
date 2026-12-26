@@ -1,418 +1,49 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Beyond the Lab | James T. Corbitt</title><meta name="description" content="A little about James T. Corbitt: Christian faith, fatherhood, fitness, nutrition, surfing, outdoor adventure and meaningful relationships."><link rel="canonical" href="https://jamescorbitt.com/about/"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-/* DESIGN TOKENS: shared palette with the professional homepage. */
-:root{--ink:#233f30;--muted:#516453;--paper:#f8f6f0;--accent:#386347;--line:#d5dfd0;--white:#fffdf8;--sage:#a8bda3;--gold:#d1af80;--soft:#e5ebdf;--radius:28px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 Inter,system-ui,sans-serif}a{color:inherit}a:focus-visible{outline:3px solid #9d6b32;outline-offset:5px}h1,h2,h3{font-family:Manrope,Inter,system-ui,sans-serif;letter-spacing:-.045em;line-height:1.13;margin:0 0 18px;font-weight:650}h1{font-size:clamp(44px,6.7vw,90px)}h2{font-size:clamp(30px,4vw,48px)}h3{font-size:clamp(25px,3vw,36px)}p{margin:0 0 16px;color:var(--muted)}.wrap{max-width:1320px;margin:auto;padding:0 48px}.top{position:sticky;top:0;z-index:5;background:rgba(248,246,240,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:84px}.brand{font-family:Manrope,system-ui,sans-serif;font-size:24px;font-weight:800;letter-spacing:-.04em;text-decoration:none}.nav nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.nav nav a{font-size:13px;text-decoration:none;font-weight:650}.nav nav a[aria-current]{border-bottom:2px solid var(--accent)}.eyebrow{font-size:11px;font-weight:750;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}.btn{display:inline-block;border:1px solid var(--ink);border-radius:99px;padding:12px 22px;text-decoration:none;font-size:14px;font-weight:650}.btn.primary{background:var(--ink);color:white}.btn:hover{background:var(--accent);color:white}.hero{padding:76px 0 42px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}.intro{font-size:19px;max-width:680px}.hero-art{border-radius:var(--radius);overflow:hidden;min-height:350px;background:var(--soft);display:flex;align-items:stretch}.hero-art svg{width:100%;height:auto;display:block}.section-title{margin:44px 0 24px}.personal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.story{border:1px solid var(--line);border-radius:var(--radius);padding:32px;background:var(--white);overflow:hidden}.story .symbol{width:54px;height:54px;border-radius:16px;background:rgba(255,255,255,.48);display:grid;place-items:center;margin-bottom:25px}.symbol svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.story p:last-child{margin-bottom:0}.faith{background:#e5ebdf}.family{background:#eee5d5}.fitness{background:var(--ink);color:var(--paper)}.fitness p{color:#e1e9df}.fitness .symbol{color:var(--gold);background:#ffffff15}.nature{background:#dce7d7}.relationships{grid-column:1/-1;background:#eee5d5}.closing{margin:48px 0;padding:40px;border-radius:var(--radius);background:var(--ink);color:var(--paper)}.closing h2{color:var(--paper);max-width:850px}.closing .eyebrow{color:var(--gold)}.closing .btn{background:var(--gold);border-color:var(--gold);color:var(--ink)}footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);font-size:13px}footer a{text-decoration:none}.personal-photo{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;border-radius:18px;margin:0 0 24px}@media(max-width:760px){.wrap{padding:0 20px}.top{position:relative}.nav{padding:15px 0;flex-wrap:wrap;min-height:0}.nav nav{gap:15px}.hero{grid-template-columns:1fr;padding:40px 0 20px;gap:25px}.hero-art{min-height:0}.personal-grid{grid-template-columns:1fr}.story,.closing{padding:25px}.relationships{grid-column:auto}html{scroll-padding-top:16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-/* =====================================================
-   PERSONAL PHOTO GALLERY — LIFE LATELY
-   Edit these styles to customize image size, spacing,
-   colors, typography, and hover effects.
-   ===================================================== */
-
-.life-gallery {
-    padding: 64px 0;
-}
-
-/* Gallery introduction */
-
-.life-gallery-header {
-    max-width: 760px;
-    margin-bottom: 32px;
-}
-
-.life-gallery-header h2 {
-    margin-bottom: 16px;
-}
-
-.life-gallery-header p {
-    color: #516453;
-    line-height: 1.7;
-}
-
-/* Three-column desktop layout */
-
-.life-photo-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
-}
-
-/* Individual photography cards */
-
-.life-photo-card {
-    margin: 0;
-    background: #fffdf8;
-    border: 1px solid #d5dfd0;
-    border-radius: 24px;
-    overflow: hidden;
-    box-shadow: 0 6px 24px rgba(35, 63, 48, 0.05);
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
-}
-
-.life-photo-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(35, 63, 48, 0.12);
-}
-
-/* Photography dimensions and cropping */
-
-.life-photo-image {
-    aspect-ratio: 4 / 5;
-    overflow: hidden;
-    background: #e5ebdf;
-}
-
-.life-photo-image img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-    object-position: center;
-    transition: transform 0.5s ease;
-}
-
-.life-photo-card:hover img {
-    transform: scale(1.04);
-}
-
-/* Individual photo crop adjustments */
-
-.photo-summit img {
-    object-position: center bottom;
-}
-
-.photo-supermoon img {
-    object-position: center 80%;
-}
-
-.photo-triathlon img {
-    object-position: center 35%;
-}
-
-.photo-surfing img {
-    object-position: center 75%;
-}
-
-/* Photo titles and captions */
-
-.life-photo-caption {
-    padding: 22px;
-}
-
-.life-photo-category {
-    display: block;
-    margin-bottom: 10px;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: #386347;
-}
-
-.life-photo-caption h3 {
-    margin: 0 0 10px;
-    font-size: 20px;
-    line-height: 1.3;
-    color: #233f30;
-}
-
-.life-photo-caption p {
-    margin: 0;
-    font-size: 14px;
-    line-height: 1.65;
-    color: #516453;
-}
-
-/* Tablet layout */
-
-@media (max-width: 900px) {
-    .life-photo-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 18px;
-    }
-}
-
-/* Mobile layout */
-
-@media (max-width: 560px) {
-    .life-gallery {
-        padding: 40px 0;
-    }
-
-    .life-photo-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .life-photo-caption {
-        padding: 20px;
-    }
-}
-
-/* Accessibility: reduced motion */
-
-@media (prefers-reduced-motion: reduce) {
-    .life-photo-card,
-    .life-photo-image img {
-        transition: none;
-    }
-
-    .life-photo-card:hover,
-    .life-photo-card:hover img {
-        transform: none;
-    }
-}
-</style></head><body><header class="top"><div class="wrap nav"><a class="brand" href="/">James T. Corbitt</a><nav aria-label="Main navigation"><a href="/">Professional</a><a href="/about/" aria-current="page">Personal</a><a href="/#contact">Connect</a></nav></div></header><main class="wrap" id="top">
-<!-- HERO: The landscape below is original decorative SVG artwork, not a photograph. Replace the entire hero-art div with a personal landscape image when ready. -->
-<div class="hero"><div><p class="eyebrow">A little about me · Beyond the lab</p><h1>A life grounded in faith, family, and purpose.</h1><p class="intro">Hello hello! Beyond my professional life, I'm a Christian, a proud father, an outdoor enthusiast who loves surfing, rock climbing, hiking, backpacking, stargazing, anything outside really lol, and a genuine health and wellness fanatic.</p><p>My passion for understanding life extends far beyond science and engineering. I believe in living intentionally, nurturing meaningful relationships, embracing adventure, and continually growing spiritually, physically, and intellectually.</p><p>For me, living well is not simply about optimizing human health or achieving professional success. It's about appreciating God's creation, loving the people around me, and making the most of the life He has given me.</p></div>
-<div class="hero-art"><svg viewBox="0 0 500 560" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="500" height="560" fill="#e8e5d5"/><circle cx="350" cy="112" r="66" fill="#d1af80" opacity=".8"/><path d="M0 330L145 118 245 258 340 150 500 337V560H0Z" fill="#a8bda3"/><path d="M0 356L108 225 198 332 290 218 500 390V560H0Z" fill="#718e71"/><path d="M0 415Q110 335 237 400T500 391V560H0Z" fill="#386347"/><path d="M0 470Q150 405 272 477T500 452V560H0Z" fill="#233f30"/><path d="M260 560Q170 501 298 457Q372 426 303 407" stroke="#d1af80" stroke-width="3" fill="none" opacity=".85"/><g fill="#233f30"><path d="M55 350l-27 73h19l-26 42h68l-26-42h19z"/><path d="M449 326l-22 61h15l-24 42h62l-23-42h14z"/></g></svg></div></div>
-<div class="section-title"><p class="eyebrow">What matters most</p><h2>Life beyond work.</h2></div><div class="personal-grid">
-<!-- PERSONAL PHOTO: optionally add an img with class="personal-photo" here, using an approved personal photograph. -->
-<article class="story faith"><div class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 9h14"/></svg></div><h3>Faith &amp; Purpose</h3><p>My faith in Jesus Christ is the foundation of who I am. It shapes my worldview, values, relationships, and understanding of purpose. I strive to live a life that reflects humility, integrity, gratitude, and service to others.</p></article>
-<!-- PERSONAL PHOTO: optionally add an img with class="personal-photo" here, using an approved personal photograph. -->
-<article class="story family"><div class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S3 15 3 8a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 7-9 13-9 13z"/></svg></div><h3>Fatherhood</h3><p>Being a father is one of the greatest blessings of my life. I cherish the adventures, laughter, little moments, and meaningful memories I share with my son. Fatherhood continually challenges me to grow into a better man and reminds me of what truly matters in life.</p></article>
-<!-- PERSONAL PHOTO: optionally add an img with class="personal-photo" here, using an approved personal photograph. -->
-<article class="story fitness"><div class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7v10M17 7v10M3 9v6M21 9v6M7 12h10M3 12h4M17 12h4"/></svg></div><h3>Fitness, Nutrition &amp; Wellness</h3><p>Health and wellness are more than professional interests — they&#x27;re a way of life. I love strength training, surfing, exploring nutritional science, and applying my background in bioengineering to better understand human health, longevity, and physical performance.</p><p>I&#x27;m fascinated by the interconnectedness of spiritual, physical, and mental well-being and how our everyday choices shape our quality of life.</p></article>
-<!-- PERSONAL PHOTO: optionally add an img with class="personal-photo" here, using an approved personal photograph. -->
-<article class="story nature"><div class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20L9 6l4 7 3-5 6 12zM7 10l2 3 2-3"/></svg></div><h3>Adventure &amp; the Great Outdoors</h3><p>As an Eagle Scout, I&#x27;ve developed a lifelong appreciation for nature, adventure, and exploration. Whether I&#x27;m backpacking through the mountains, hiking a new trail, camping beneath the stars, or catching waves along the California coast, being surrounded by God&#x27;s creation brings me a profound sense of peace, perspective, and gratitude.</p><p>The outdoors reminds me to slow down, embrace simplicity, and appreciate the beauty of the world around us.</p></article>
-<!-- PERSONAL PHOTO: optionally add an img with class="personal-photo" here, using an approved personal photograph. -->
-<article class="story relationships"><div class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S3 15 3 8a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 7-9 13-9 13z"/></svg></div><h3>Love &amp; Meaningful Relationships</h3><p>Life is best experienced with the people we love. I cherish sharing adventures, laughter, and everyday moments with my girlfriend, Aimee, and the people closest to me.</p><p>I believe meaningful relationships are cultivated through love, intentionality, selflessness, and simply being present for one another.</p></article>
-</div>
-
-<!-- ==================================================
-     LIFE LATELY — PERSONAL PHOTOGRAPHY GALLERY
-     Replace image filenames, titles, and captions here.
-     ================================================== -->
-
-<section class="life-gallery" id="life-lately">
-
-    <!-- Gallery introduction -->
-
-    <div class="life-gallery-header">
-
-        <p class="eyebrow">Life Lately</p>
-
-        <h2>Moments that matter most.</h2>
-
-        <p>
-            A little glimpse into life beyond the lab —
-            the adventures, people, and everyday moments
-            that remind me what life is really about.
-            From mountain summits and ocean sunsets to
-            time with the people I love, these are some
-            of the memories I cherish most.
-        </p>
-
-    </div>
-
-    <div class="life-photo-grid">
-
-        <!-- PHOTO 01 — FATHERHOOD & ADVENTURE -->
-
-        <figure class="life-photo-card photo-summit">
-
-            <div class="life-photo-image">
-
-                <img
-                    src="/images/personal/summit.webp"
-                    alt="James and his son together at a scenic mountain summit"
-                    loading="lazy"
-                    decoding="async">
-
-            </div>
-
-            <figcaption class="life-photo-caption">
-
-                <span class="life-photo-category">
-                    Fatherhood · Adventure
-                </span>
-
-                <h3>Reaching the Summit with My Son</h3>
-
-                <p>
-                    Exploring God's creation together,
-                    one trail, one summit, and one
-                    unforgettable memory at a time.
-                </p>
-
-            </figcaption>
-
-        </figure>
-
-
-        <!-- PHOTO 02 — FATHERHOOD & CURIOSITY -->
-
-        <figure class="life-photo-card photo-supermoon">
-
-            <div class="life-photo-image">
-
-                <img
-                    src="/images/personal/supermoon.webp"
-                    alt="James and his son smiling together beneath the night sky"
-                    loading="lazy"
-                    decoding="async">
-
-            </div>
-
-            <figcaption class="life-photo-caption">
-
-                <span class="life-photo-category">
-                    Fatherhood · Curiosity
-                </span>
-
-                <h3>Supermoon Watching with My Son</h3>
-
-                <p>
-                    Sharing the wonder of the universe
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Beyond the Lab | James T. Corbitt</title><meta name="description" content="Faith, fatherhood, fitness and outdoor adventures — a little about James T. Corbitt."><link rel="canonical" href="https://jamescorbitt.com/about/"><meta name="theme-color" content="#0b1d26"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet"><style>
+/* DESIGN SYSTEM: edit these colors and fonts to personalize the page. */
+:root{--night:#0b1d26;--gold:#fbd784;--white:#f8f6f0;--muted:#c2cfd0;--line:#ffffff26;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:35px}body{margin:0;background:var(--night);color:var(--white);font:16px/1.75 var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}img{max-width:100%;display:block}h1,h2{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:-.035em;margin:0 0 22px}p{margin:0 0 18px}h2{font-size:clamp(34px,4.6vw,60px)}.eyebrow{display:flex;align-items:center;gap:15px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin:0 0 22px}.eyebrow:before{content:'';width:48px;height:2px;background:var(--gold);flex:none}.wrap{width:min(1120px,calc(100% - 100px));margin:auto}.skip{position:absolute;left:10px;top:-100px;background:var(--night);padding:12px;z-index:20}.skip:focus{top:10px}
+/* HERO: uses your actual summit photograph. Adjust object-position to change the crop. */
+.hero{position:relative;min-height:780px;min-height:max(720px,100svh);isolation:isolate;display:flex;align-items:center;overflow:hidden}.hero-photo{position:absolute;inset:-8% 0 0;width:100%;height:108%;max-width:none;object-fit:cover;object-position:center 57%;z-index:-3;transform:translateY(var(--parallax,0px)) scale(1.04);will-change:transform}.hero:before{content:'';position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,19,26,.83),rgba(5,19,26,.45) 52%,rgba(5,19,26,.08) 100%),linear-gradient(180deg,rgba(5,19,26,.45),transparent 35%,transparent 65%,var(--night) 100%)}.hero:after{content:'';position:absolute;inset:auto 0 0;height:26%;background:linear-gradient(transparent,var(--night));z-index:-1}.nav{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:30px clamp(22px,5vw,80px)}.brand{font-family:var(--serif);font-size:24px;letter-spacing:-.035em;white-space:nowrap}.nav-links{display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:13px;font-weight:600}.nav-links a:hover,.nav-links a[aria-current]{color:var(--gold)}.hero-copy{width:min(900px,calc(100% - 120px));margin:90px auto 100px;padding-right:100px}.hero h1{font-size:clamp(54px,6.6vw,94px);max-width:780px;text-shadow:0 2px 24px #0003}.hero-sub{font-size:17px;color:var(--white);letter-spacing:.04em;margin-bottom:30px}.scroll-link{display:inline-flex;gap:12px;align-items:center;font-size:15px;font-weight:700}.scroll-link:hover{color:var(--gold)}.scroll-link span{font-size:25px}.hero-credit{position:absolute;right:5vw;bottom:44px;font-size:11px;color:var(--muted)}
+/* CHAPTER NAVIGATION: unobtrusive scroll progress on large displays. */
+.rail{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;align-items:flex-end}.rail a{padding:8px 13px;font-size:12px;line-height:1.2;border-right:2px solid #ffffff40;color:var(--muted);font-variant-numeric:tabular-nums}.rail a.active,.rail a:hover{border-color:var(--gold);color:var(--gold)}
+/* INTRODUCTION: your personal biography, including latest live edits. */
+.intro-section{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;padding:72px 0 90px;border-bottom:1px solid var(--line)}.intro-section p:not(.eyebrow),.chapter-copy p:not(.eyebrow){color:var(--muted);font-size:17px}.intro-section p:last-child,.chapter-copy p:last-child{margin-bottom:0}.journal-head{padding:85px 0 0;max-width:760px}.journal-head p:last-child{color:var(--muted)}
+/* EDITORIAL CHAPTERS: alternating photography and text, with oversized chapter numbers. */
+.chapter{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,7vw,105px);align-items:center;padding:95px 0;border-bottom:1px solid var(--line)}.chapter.reverse .chapter-copy{order:2}.chapter.reverse .chapter-media{order:1}.chapter-copy{position:relative;padding:42px 0 12px;isolation:isolate}.chapter-number{position:absolute;z-index:-1;top:-45px;left:-18px;color:#ffffff0d;font:700 clamp(120px,17vw,220px)/1 var(--sans);letter-spacing:-.08em;pointer-events:none}.chapter-media{min-width:0}.chapter-media.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.chapter-media.pair .photo:nth-child(2){margin-top:46px}.photo{margin:0;min-width:0}.photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#142b34}.photo.supermoon img{object-position:50% 76%}.photo.summit img{object-position:50% 72%}.photo.surfing img{object-position:50% 76%}.photo.christmas img{object-position:43% center}.photo.triathlon img{object-position:50% 35%}.photo figcaption{padding:15px 0 0}.photo-tag{display:block;color:var(--gold);font-size:10px;text-transform:uppercase;letter-spacing:.11em;font-weight:600;margin-bottom:6px}.photo figcaption strong{display:block;font-size:16px;line-height:1.35;font-weight:600}.photo figcaption p{color:var(--muted);font-size:13px;line-height:1.6;margin:7px 0 0}.faith-art{min-height:365px;background:radial-gradient(ellipse at center,#1f3c44,#102731 66%,#0d222b);display:flex;flex-direction:column;justify-content:center;align-items:center;color:var(--gold);padding:25px}.faith-art svg{width:min(290px,100%);height:auto}.faith-art span{font-size:10px;letter-spacing:.23em;text-transform:uppercase;margin-top:12px}
+/* CLOSING AND FOOTER */
+.closing{padding:100px 0 80px;max-width:900px}.closing h2{font-size:clamp(36px,5vw,65px)}.gold-link{display:inline-flex;align-items:center;gap:12px;color:var(--gold);font-weight:700;border-bottom:1px solid var(--gold);padding-bottom:5px}.gold-link:hover{color:white}footer{padding:30px 0 50px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;font-size:13px;color:var(--muted)}footer a:hover{color:var(--gold)}
+/* RESPONSIVE + ACCESSIBILITY: motion is optional; all content works without JavaScript. */
+@media(max-width:1250px){.rail{display:none}}@media(max-width:900px){.wrap{width:calc(100% - 60px)}.hero-copy{width:calc(100% - 70px);padding-right:40px}.chapter{gap:38px;padding:75px 0}.intro-section{gap:35px}.chapter-media.pair{grid-template-columns:1fr}.chapter-media.pair .photo:nth-child(2){margin-top:8px}.chapter-media.pair .photo img{aspect-ratio:5/4}.photo.supermoon img{object-position:50% 86%}}@media(max-width:650px){.wrap{width:calc(100% - 40px)}.nav{padding:20px;flex-wrap:wrap;gap:10px}.brand{font-size:22px}.nav-links{gap:18px;font-size:12px}.hero{min-height:720px;min-height:max(680px,94svh)}.hero-copy{width:calc(100% - 40px);padding:0;margin:120px auto 80px}.hero h1{font-size:clamp(43px,10vw,64px)}.hero-photo{object-position:58% 55%}.hero:before{background:linear-gradient(90deg,#061820b0,#06182035),linear-gradient(180deg,#06182099,transparent 60%,var(--night))}.hero-credit{bottom:24px;right:20px}.intro-section,.chapter{grid-template-columns:1fr;gap:28px}.intro-section{padding:44px 0 50px}.journal-head{padding:55px 0 0}.chapter{padding:58px 0}.chapter.reverse .chapter-copy,.chapter.reverse .chapter-media{order:initial}.chapter-copy{padding:20px 0 0}.chapter-number{top:-25px;left:0;font-size:135px}.chapter-media.pair{grid-template-columns:1fr 1fr;gap:12px}.chapter-media.pair .photo img{aspect-ratio:3/4}.chapter-media.pair .photo:nth-child(2){margin-top:16px}.photo figcaption strong{font-size:14px}.photo figcaption p{font-size:12px}.photo-tag{font-size:9px}.faith-art{min-height:260px}.faith-art svg{width:200px}.closing{padding:65px 0 55px}.eyebrow{letter-spacing:.14em;gap:10px}.eyebrow:before{width:32px}}@media(max-width:365px){.chapter-media.pair{grid-template-columns:1fr}.chapter-media.pair .photo:nth-child(2){margin-top:8px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-photo{transform:none!important;will-change:auto}}
+</style></head><body><a class="skip" href="#story">Skip to content</a>
+<header class="hero" id="top"><img class="hero-photo" src="/images/personal/summit.webp" alt="" width="1536" height="2048" fetchpriority="high" aria-hidden="true"><nav class="nav" aria-label="Main navigation"><a class="brand" href="/">James T. Corbitt</a><div class="nav-links"><a href="/">Professional</a><a href="/about/" aria-current="page">Personal</a><a href="/#contact">Connect ↗</a></div></nav><div class="hero-copy"><p class="eyebrow">Beyond the lab</p><h1>A life grounded in faith, family, and purpose.</h1><p class="hero-sub">Faith. Family. Wellness. Adventure.</p><a class="scroll-link" href="#story">Explore my story <span aria-hidden="true">↓</span></a></div><span class="hero-credit">From my own adventures</span></header>
+<nav class="rail" aria-label="Page chapters"><a href="#top" class="active">Start</a><a href="#faith">01</a><a href="#fatherhood">02</a><a href="#wellness">03</a><a href="#adventure">04</a><a href="#relationships">05</a></nav>
+<main class="wrap" id="story"><section class="intro-section" aria-labelledby="intro-title"><div><p class="eyebrow">The person behind the science</p><h2 id="intro-title">Life is meant to be explored.</h2></div><div><p>Hello hello! Beyond my professional life, I'm a Christian, a proud father, an outdoor enthusiast who loves surfing, rock climbing, hiking, backpacking, stargazing, anything outside really lol, and a genuine health and wellness fanatic.</p><p>My passion for understanding life extends far beyond science and engineering. I believe in living intentionally, nurturing meaningful relationships, embracing adventure, and continually growing spiritually, physically, and intellectually.</p><p>For me, living well is not simply about optimizing human health or achieving professional success. It's about appreciating God's creation, loving the people around me, and making the most of the life He has given me.</p></div></section>
+<section class="journal-head" id="life-lately"><p class="eyebrow">Life lately · What matters most</p><h2>Moments that matter most.</h2><p>A little glimpse into life beyond the lab — the adventures, people, and everyday moments that remind me what life is really about. From mountain summits and ocean sunsets to time with the people I love, these are some of the memories I cherish most.</p></section>
+<section class="chapter " id="faith" aria-labelledby="heading-faith"><div class="chapter-copy"><span class="chapter-number" aria-hidden="true">01</span><p class="eyebrow">Rooted in Christ</p><h2 id="heading-faith">Faith &amp; Purpose</h2><p>My faith in Jesus Christ is the foundation of who I am. It shapes my worldview, values, relationships, and understanding of purpose. I strive to live a life that reflects humility, integrity, gratitude, and service to others.</p></div><div class="chapter-media "><div class="faith-art" aria-hidden="true"><svg viewBox="0 0 300 250"><circle cx="150" cy="125" r="91" fill="none" stroke="currentColor" stroke-opacity=".25"/><circle cx="150" cy="125" r="70" fill="none" stroke="currentColor" stroke-opacity=".18"/><path d="M150 55V195M108 101H192" stroke="currentColor" stroke-width="2" fill="none"/><path d="M150 8V30M150 220V242M33 125H55M245 125H267" stroke="currentColor" stroke-opacity=".6"/></svg><span>Faith · Grace · Gratitude</span></div></div></section>
+<section class="chapter reverse" id="fatherhood" aria-labelledby="heading-fatherhood"><div class="chapter-copy"><span class="chapter-number" aria-hidden="true">02</span><p class="eyebrow">The little moments</p><h2 id="heading-fatherhood">Fatherhood</h2><p>Being a father is one of the greatest blessings of my life. I cherish the adventures, laughter, little moments, and meaningful memories I share with my son. Fatherhood continually challenges me to grow into a better man and reminds me of what truly matters in life.</p></div><div class="chapter-media pair"><figure class="photo supermoon"><img src="/images/personal/supermoon.webp" alt="James and his son smiling together beneath the night sky" width="1535" height="2048" loading="lazy" decoding="async"><figcaption><span class="photo-tag">Fatherhood · Curiosity</span><strong>Supermoon Watching with My Son</strong><p>Sharing the wonder of the universe
                     with my favorite little adventure
-                    buddy. It's often the simplest
-                    moments that mean the most.
-                </p>
-
-            </figcaption>
-
-        </figure>
-
-
-        <!-- PHOTO 03 — FITNESS & ENDURANCE -->
-
-        <figure class="life-photo-card photo-triathlon">
-
-            <div class="life-photo-image">
-
-                <img
-                    src="/images/personal/triathlon.webp"
-                    alt="James holding his triathlon finisher medal"
-                    loading="lazy"
-                    decoding="async">
-
-            </div>
-
-            <figcaption class="life-photo-caption">
-
-                <span class="life-photo-category">
-                    Fitness · Endurance
-                </span>
-
-                <h3>Completing the San Diego Triathlon</h3>
-
-                <p>
-                    Embracing the challenge of endurance
+                    buddy. It&#x27;s often the simplest
+                    moments that mean the most.</p></figcaption></figure><figure class="photo summit"><img src="/images/personal/summit.webp" alt="James and his son together at a scenic mountain summit" width="1536" height="2048" loading="lazy" decoding="async"><figcaption><span class="photo-tag">Fatherhood · Adventure</span><strong>Reaching the Summit with My Son</strong><p>Exploring God&#x27;s creation together,
+                    one trail, one summit, and one
+                    unforgettable memory at a time.</p></figcaption></figure></div></section>
+<section class="chapter " id="wellness" aria-labelledby="heading-wellness"><div class="chapter-copy"><span class="chapter-number" aria-hidden="true">03</span><p class="eyebrow">The discipline of living well</p><h2 id="heading-wellness">Fitness, Nutrition &amp; Wellness</h2><p>Health and wellness are more than professional interests — they're a way of life. I love strength training, surfing, exploring nutritional science, and applying my background in bioengineering to better understand human health, longevity, and physical performance.</p>
+<p>I'm fascinated by the interconnectedness of spiritual, physical, and mental well-being and how our everyday choices shape our quality of life.</p></div><div class="chapter-media "><figure class="photo triathlon"><img src="/images/personal/triathlon.webp" alt="James holding his triathlon finisher medal" width="1101" height="2048" loading="lazy" decoding="async"><figcaption><span class="photo-tag">Fitness · Endurance</span><strong>Completing the San Diego Triathlon</strong><p>Embracing the challenge of endurance
                     sports and celebrating the discipline,
                     perseverance, and growth that come
-                    from pushing beyond my comfort zone.
-                </p>
-
-            </figcaption>
-
-        </figure>
-
-
-        <!-- PHOTO 04 — SURFING & WELLNESS -->
-
-        <figure class="life-photo-card photo-surfing">
-
-            <div class="life-photo-image">
-
-                <img
-                    src="/images/personal/surfing.webp"
-                    alt="James and Aimee enjoying the ocean with a surfboard at sunset"
-                    loading="lazy"
-                    decoding="async">
-
-            </div>
-
-            <figcaption class="life-photo-caption">
-
-                <span class="life-photo-category">
-                    Surfing · Wellness · Adventure
-                </span>
-
-                <h3>Sunset Surfing Together</h3>
-
-                <p>
-                    Saltwater, sunshine, good company,
+                    from pushing beyond my comfort zone.</p></figcaption></figure></div></section>
+<section class="chapter reverse" id="adventure" aria-labelledby="heading-adventure"><div class="chapter-copy"><span class="chapter-number" aria-hidden="true">04</span><p class="eyebrow">The beauty of creation</p><h2 id="heading-adventure">Adventure &amp; the Great Outdoors</h2><p>As an Eagle Scout, I've developed a lifelong appreciation for nature, adventure, and exploration. Whether I'm backpacking through the mountains, hiking a new trail, camping beneath the stars, or catching waves along the California coast, being surrounded by God's creation brings me a profound sense of peace, perspective, and gratitude.</p>
+<p>The outdoors reminds me to slow down, embrace simplicity, and appreciate the beauty of the world around us.</p></div><div class="chapter-media "><figure class="photo surfing"><img src="/images/personal/surfing.webp" alt="James and Aimee enjoying the ocean with a surfboard at sunset" width="1080" height="1920" loading="lazy" decoding="async"><figcaption><span class="photo-tag">Surfing · Wellness · Adventure</span><strong>Sunset Surfing Together</strong><p>Saltwater, sunshine, good company,
                     and the peaceful simplicity of
-                    being out in the ocean.
-                </p>
-
-            </figcaption>
-
-        </figure>
-
-
-        <!-- PHOTO 05 — CHRISTMAS -->
-
-        <figure class="life-photo-card">
-
-            <div class="life-photo-image">
-
-                <img
-                    src="/images/personal/christmas.webp"
-                    alt="James and Aimee smiling together in front of Christmas lights"
-                    loading="lazy"
-                    decoding="async">
-
-            </div>
-
-            <figcaption class="life-photo-caption">
-
-                <span class="life-photo-category">
-                    Faith · Love · Gratitude
-                </span>
-
-                <h3>Christmas with Aimee</h3>
-
-                <p>
-                    Celebrating the birth of Christ,
-                    enjoying the beauty of the season,
-                    and making memories together.
-                </p>
-
-            </figcaption>
-
-        </figure>
-
-
-        <!-- PHOTO 06 — RELATIONSHIPS -->
-
-        <figure class="life-photo-card">
-
-            <div class="life-photo-image">
-
-                <img
-                    src="/images/personal/anniversary.webp"
-                    alt="James and Aimee celebrating their anniversary in a candlelit setting"
-                    loading="lazy"
-                    decoding="async">
-
-            </div>
-
-            <figcaption class="life-photo-caption">
-
-                <span class="life-photo-category">
-                    Love · Relationships
-                </span>
-
-                <h3>Celebrating Our Anniversary</h3>
-
-                <p>
-                    Grateful for the laughter,
+                    being out in the ocean.</p></figcaption></figure></div></section>
+<section class="chapter " id="relationships" aria-labelledby="heading-relationships"><div class="chapter-copy"><span class="chapter-number" aria-hidden="true">05</span><p class="eyebrow">Life is better together</p><h2 id="heading-relationships">Love &amp; Meaningful Relationships</h2><p>Life is best experienced with the people we love. I cherish sharing adventures, laughter, and everyday moments with my girlfriend, Aimee, and the people closest to me.</p>
+<p>I believe meaningful relationships are cultivated through love, intentionality, selflessness, and simply being present for one another.</p></div><div class="chapter-media pair"><figure class="photo anniversary"><img src="/images/personal/anniversary.webp" alt="James and Aimee celebrating their anniversary in a candlelit setting" width="1536" height="2048" loading="lazy" decoding="async"><figcaption><span class="photo-tag">Love · Relationships</span><strong>Celebrating Our Anniversary</strong><p>Grateful for the laughter,
                     adventures, growth, and beautiful
                     moments that come from sharing
-                    life with someone special.
-                </p>
-
-            </figcaption>
-
-        </figure>
-
-    </div>
-
-</section>
-
-<!-- END OF PERSONAL PHOTOGRAPHY GALLERY -->
-
-<section class="closing"><p class="eyebrow">A personal guiding principle</p><h2>To live faithfully, love deeply, remain curious, embrace adventure, and leave the world a little better than I found it.</h2><a class="btn" href="/#contact">Let's connect ↗</a></section><footer><span>© 2026 James T. Corbitt</span><a href="/">Back to professional portfolio ↗</a><a href="#top">Back to top ↑</a></footer></main></body></html>
+                    life with someone special.</p></figcaption></figure><figure class="photo christmas"><img src="/images/personal/christmas.webp" alt="James and Aimee smiling together in front of Christmas lights" width="2048" height="1536" loading="lazy" decoding="async"><figcaption><span class="photo-tag">Faith · Love · Gratitude</span><strong>Christmas with Aimee</strong><p>Celebrating the birth of Christ,
+                    enjoying the beauty of the season,
+                    and making memories together.</p></figcaption></figure></div></section>
+<section class="closing"><p class="eyebrow">A personal guiding principle</p><h2>To live faithfully, love deeply, remain curious, embrace adventure, and leave the world a little better than I found it.</h2><a class="gold-link" href="/#contact">Let's connect <span aria-hidden="true">↗</span></a></section><footer><span>© 2026 James T. Corbitt</span><a href="/">Back to professional portfolio ↗</a><a href="#top">Back to top ↑</a></footer></main>
+<script>
+/* Lightweight parallax and chapter progress. No external JS dependencies. */
+(()=>{const hero=document.querySelector('.hero'),photo=document.querySelector('.hero-photo'),reduce=matchMedia('(prefers-reduced-motion: reduce)');let queued=false;function render(){queued=false;const y=window.scrollY;if(!reduce.matches&&y<hero.offsetHeight)photo.style.setProperty('--parallax',Math.round(y*.16)+'px');else if(reduce.matches)photo.style.setProperty('--parallax','0px');const links=[...document.querySelectorAll('.rail a')];let active=links[0];for(const link of links){const target=document.querySelector(link.getAttribute('href'));if(target&&target.getBoundingClientRect().top<=innerHeight*.45)active=link;}for(const link of links){link.classList.toggle('active',link===active);if(link===active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');}}function request(){if(!queued){queued=true;requestAnimationFrame(render)}}addEventListener('scroll',request,{passive:true});addEventListener('resize',request);reduce.addEventListener?.('change',request);request();})();
+</script></body></html>
