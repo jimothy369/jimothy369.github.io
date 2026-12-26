@@ -444,6 +444,19 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
 .research-art{height:auto;aspect-ratio:16/10;overflow:hidden;border-radius:var(--radius) var(--radius) 0 0;}
 .research-art img{display:block;width:100%;height:100%;object-fit:cover;}
 .research-image-note{font-size:12px;color:var(--muted);margin:16px 0 0;line-height:1.5;}
+
+/* V3.3 CONTACT FORM: edit spacing, colors and field layout here. */
+.connect-form{max-width:760px;margin:28px 0 24px;padding:clamp(18px,3vw,30px);background:#f8f6f0;color:#233f30;border-radius:20px;text-align:left}
+.connect-form h3{color:#233f30;margin:0 0 18px;font-size:24px}
+.connect-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.connect-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.connect-field label{font-size:14px;font-weight:600;color:#233f30}
+.connect-field input{width:100%;min-width:0;padding:13px 14px;border:1px solid #a8bda3;border-radius:10px;background:white;color:#233f30;font:inherit}
+.connect-field input:focus{outline:2px solid #233f30;outline-offset:2px}
+.contact .connect-form .connect-note{font-size:13px;color:#516453;margin:18px 0;line-height:1.55}
+.contact .connect-form button{font:inherit;font-weight:700;cursor:pointer;background:#233f30;color:white;border:1px solid #233f30;border-radius:999px;padding:13px 24px}
+.contact .connect-form button:hover{background:#385b43;color:white}
+@media(max-width:560px){.connect-fields{grid-template-columns:1fr}.connect-form button{width:100%}}
 </style>
 <link href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2718%27 fill=%27%23233f30%27/%3E%3Ctext x=%2732%27 y=%2742%27 text-anchor=%27middle%27 font-family=%27Arial%27 font-size=%2727%27 fill=%27%23f8f6f0%27%3EJC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/></head>
 <body>
@@ -478,7 +491,7 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
 <!-- HEADSHOT: the existing GitHub image is named headshot.JPG (case-sensitive). -->
 <div class="visual">
 <img alt="Professional portrait of James T. Corbitt" fetchpriority="high" src="headshot.JPG"/>
-<div class="portrait-label"><strong>James T. Corbitt, MEng</strong><span>Bioengineer · Researcher · Entrepreneur</span></div></div>
+<div class="portrait-label"><strong>James T. Corbitt, MEng</strong><span>Bioengineer · Scientist · Entrepreneur</span></div></div>
 </div>
 <!-- 03. CAREER HIGHLIGHTS: update each metric and its label here. -->
 <div class="metrics">
@@ -496,10 +509,10 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
 <h2>Better health begins with better science.</h2>
 </div>
 <div>
-<p>Hello hello, I'm a bioengineer, health & wellness fanatic, entrepreneur, published scientific researcher and United States Military Veteran with a multidisciplinary background spanning biotechnology, artificial intelligence, regenerative medicine, nutritional science and product innovation.</p>
+<p>Hello hello, I'm a bioengineer, health & wellness fanatic, entrepreneur, published scientific researcher, and United States Military Veteran with a multidisciplinary background spanning biotechnology, artificial intelligence, regenerative medicine, nutritional science and product innovation.</p>
 <p>My academic work at UC San Diego and UC Berkeley encompassed extracellular matrix biomaterials, cellular encapsulation, microfluidic perfusion systems and deep learning applications in clinical decision support. I am a co-author of research published in Nature Biomedical Engineering and an NSF Graduate Research Fellowship Program honorable mention recipient.</p>
 <p>As Founder & CEO of Notsoguilty, I have applied my scientific and engineering background to commercial product development, manufacturing, regulatory compliance and quality assurance, bringing 12 products into retail.</p>
-<p>My service in the Marine Corps and Air Force Reserve established a foundation of technical discipline and accountability that continues to shape my approach to engineering and innovation.</p>
+<p>My service in the US Marine Corps and US Air Force Reserve established a foundation of technical discipline and accountability that continues to shape my approach to engineering and innovation.</p>
 </div>
 </section><!-- AREAS OF INNOVATION: decorative SVG graphics are conceptual, not research data. --><section id="innovation"><p class="eyebrow">Areas of innovation</p><h2>A multidisciplinary approach to human health.</h2><div class="bento"><a class="pillar pillar-1" href="#research"><div class="pillar-art"><svg aria-hidden="true" viewbox="0 0 320 145"><defs><radialgradient id="cell-0"><stop stop-color="#d9e5ca"></stop><stop offset="1" stop-color="#688c70"></stop></radialgradient></defs><circle cx="40" cy="20" fill="url(#cell-0)" opacity=".86" r="38" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="44" cy="17" fill="#304d38" opacity=".7" r="9.88"></circle><circle cx="100" cy="49" fill="url(#cell-0)" opacity=".86" r="46" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="104" cy="46" fill="#304d38" opacity=".7" r="11.96"></circle><circle cx="177" cy="18" fill="url(#cell-0)" opacity=".86" r="39" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="181" cy="15" fill="#304d38" opacity=".7" r="10.14"></circle><circle cx="250" cy="51" fill="url(#cell-0)" opacity=".86" r="55" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="254" cy="48" fill="#304d38" opacity=".7" r="14.3"></circle><circle cx="42" cy="115" fill="url(#cell-0)" opacity=".86" r="48" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="46" cy="112" fill="#304d38" opacity=".7" r="12.48"></circle><circle cx="145" cy="128" fill="url(#cell-0)" opacity=".86" r="49" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="149" cy="125" fill="#304d38" opacity=".7" r="12.74"></circle><circle cx="287" cy="137" fill="url(#cell-0)" opacity=".86" r="44" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="291" cy="134" fill="#304d38" opacity=".7" r="11.440000000000001"></circle></svg></div><div class="pillar-copy"><h3>Biotechnology</h3><p>Biomaterials, regenerative medicine and cellular engineering.</p><span>Explore research ↗</span></div></a><a class="pillar pillar-2" href="#interests"><div class="pillar-art"><svg aria-hidden="true" viewbox="0 0 320 145"><g fill="none" stroke="#6a866d" stroke-width="1.4"><path d="M160 136Q120 65 75 15M160 136Q175 58 243 9M160 136Q160 55 152 0"></path><ellipse cx="95" cy="42" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(40 95 42)"></ellipse><ellipse cx="113" cy="69" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(-15 113 69)"></ellipse><ellipse cx="68" cy="23" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(20 68 23)"></ellipse><ellipse cx="198" cy="60" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(-45 198 60)"></ellipse><ellipse cx="225" cy="30" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(-30 225 30)"></ellipse><ellipse cx="172" cy="92" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(35 172 92)"></ellipse><ellipse cx="151" cy="29" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(70 151 29)"></ellipse><ellipse cx="154" cy="60" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(10 154 60)"></ellipse></g></svg></div><div class="pillar-copy"><h3>Health &amp; Wellness</h3><p>Nutrition, metabolic health and human performance.</p><span>Explore interests ↗</span></div></a><a class="pillar pillar-3" href="#research"><div class="pillar-art"><svg aria-hidden="true" viewbox="0 0 320 145"><g stroke="#d1af80" stroke-opacity=".22"><path d="M0 20H320"></path><path d="M0 45H320"></path><path d="M0 70H320"></path><path d="M0 95H320"></path><path d="M0 120H320"></path><path d="M20 0V145"></path><path d="M55 0V145"></path><path d="M90 0V145"></path><path d="M125 0V145"></path><path d="M160 0V145"></path><path d="M195 0V145"></path><path d="M230 0V145"></path><path d="M265 0V145"></path><path d="M300 0V145"></path></g><g fill="none" stroke="#d1af80" stroke-width="2"><path d="M0 110C35 110 40 46 75 64S120 115 151 70S195 20 222 47S270 66 320 15"></path><path d="M0 125Q60 100 100 110T200 77T320 65" opacity=".45"></path></g><g fill="#f8f6f0"><circle cx="75" cy="64" r="4"></circle><circle cx="151" cy="70" r="4"></circle><circle cx="222" cy="47" r="4"></circle></g></svg></div><div class="pillar-copy"><h3>Computational Health</h3><p>Artificial intelligence, deep learning and natural language processing.</p><span>Explore projects ↗</span></div></a><a class="pillar pillar-4" href="#work"><div class="pillar-art"><svg aria-hidden="true" viewbox="0 0 320 145"><g fill="none" stroke="#233f30" stroke-opacity=".5"><ellipse cx="160" cy="72" rx="36" ry="17.64" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="36" ry="17.64" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="36" ry="17.64" transform="rotate(120 160 72)"></ellipse><ellipse cx="160" cy="72" rx="64" ry="31.36" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="64" ry="31.36" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="64" ry="31.36" transform="rotate(120 160 72)"></ellipse><ellipse cx="160" cy="72" rx="92" ry="45.08" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="92" ry="45.08" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="92" ry="45.08" transform="rotate(120 160 72)"></ellipse><ellipse cx="160" cy="72" rx="120" ry="58.8" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="120" ry="58.8" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="120" ry="58.8" transform="rotate(120 160 72)"></ellipse></g><circle cx="160" cy="72" fill="#233f30" r="9"></circle></svg></div><div class="pillar-copy"><h3>Product Innovation</h3><p>Translating scientific principles into commercially viable products.</p><span>Explore innovation ↗</span></div></a></div></section>
 <!-- EDUCATION: edit degree names and dates after confirming your academic records. -->
@@ -507,8 +520,8 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
 <p class="eyebrow">Academic background</p>
 <h2>Engineering foundations.</h2>
 <div class="skills">
-<article class="skill"><p class="tag">Capstone</p><h3>University of California, Berkeley</h3><p>Master of Engineering (MEng) Bioengineering. Graduate work focused on artificial intelligence, deep learning, natural language processing (NLP), and clinical informatics, with applications in electronic health record (EHR) analysis, patient similarity modeling, nearest-neighbor search, clinical data visualization, and physician decision-support systems.</p><a class="source" href="https://funginstitute.berkeley.edu/capstone-showcase-2021/">Official capstone showcase ↗</a></article>
-<article class="skill"><p class="tag">Senior Design</p><h3>University of California, San Diego</h3><p>B.S. Bioengineering. Academic work in microfluidics, cellular metabolism and biomaterials.</p><a class="source" href="https://sites.google.com/eng.ucsd.edu/2020group15/home">Official senior design project ↗</a></article>
+<article class="skill"><p class="tag">Capstone</p><h3>University of California, Berkeley</h3><p>Master of Engineering (MEng) — Bioengineering. Graduate work focused on artificial intelligence, deep learning, natural language processing (NLP), and clinical informatics, with applications in electronic health record (EHR) analysis, patient similarity modeling, nearest-neighbor search, clinical data visualization, and physician decision-support systems.</p><a class="source" href="https://funginstitute.berkeley.edu/capstone-showcase-2021/">Official capstone showcase ↗</a></article>
+<article class="skill"><p class="tag">Senior Design</p><h3>University of California, San Diego</h3><p>Bioengineering — Biotechnology. Academic work in microfluidics, cellular metabolism and biomaterials.</p><a class="source" href="https://sites.google.com/eng.ucsd.edu/2020group15/home">Official senior design project ↗</a></article>
 </div>
 </section>
 <!-- RESEARCH: each article is a team project. Add personal contributions only when confirmed. -->
@@ -548,7 +561,7 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
 <p class="eyebrow">Commercial innovation</p>
 <h2>From concept to commercialization.</h2>
 </div>
-<p>As CEO of Notsoguilty, I applied scientific and engineering principles across the product lifecycle, from formulation to retail commercialization.</p>
+<p>As Founder & CEO of Notsoguilty, I applied scientific and engineering principles across the product lifecycle, from formulation to retail commercialization.</p>
 </div>
 <!-- V3.1 Notsoguilty PRODUCT GALLERY: replace images or duplicate a figure to add a flavor. Keep filenames case-sensitive. -->
 <div class="product-showcase">
@@ -670,6 +683,24 @@ section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64p
 <p class="eyebrow">Connect</p>
 <h2>Let’s build a healthier future.</h2>
 <p>I'm interested in professional opportunities and conversations at the intersection of applied science, product development, nutrition and human health.</p>
+<!-- V3.3 CONTACT FORM: FormSubmit delivers submissions to the email in action.
+     Activate with a test submission after publishing. Keep CAPTCHA enabled.
+     After activation, you may replace the email in action with the anonymous
+     endpoint supplied by FormSubmit to reduce exposure of your email address. -->
+<form class="connect-form" action="https://formsubmit.co/jcorbitt@berkeley.edu" method="POST">
+  <h3>Let’s connect.</h3>
+  <input type="hidden" name="_subject" value="New professional inquiry — jamescorbitt.com">
+  <input type="hidden" name="_template" value="table">
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+  <div class="connect-fields">
+    <div class="connect-field"><label for="contact-first">First name</label><input id="contact-first" name="First name" autocomplete="given-name" required maxlength="100"></div>
+    <div class="connect-field"><label for="contact-last">Last name</label><input id="contact-last" name="Last name" autocomplete="family-name" required maxlength="100"></div>
+    <div class="connect-field"><label for="contact-email">Email address</label><input id="contact-email" type="email" name="email" autocomplete="email" required maxlength="254"></div>
+    <div class="connect-field"><label for="contact-phone">Phone number (optional)</label><input id="contact-phone" type="tel" name="Phone" autocomplete="tel" maxlength="50"></div>
+  </div>
+  <p class="connect-note" id="contact-privacy">By submitting, you agree that James may use these details to respond to your inquiry. Your submission is processed by <a href="https://formsubmit.co/" target="_blank" rel="noopener noreferrer">FormSubmit</a> and delivered by email. Please do not submit sensitive information.</p>
+  <button type="submit" aria-describedby="contact-privacy">Send contact details &rarr;</button>
+</form>
 <a class="btn" href="https://www.linkedin.com/in/jamescorbitt369/">Connect on LinkedIn ↗</a>
 <!-- RESUME: upload resume.pdf and add a link here when ready. -->
 </div>
