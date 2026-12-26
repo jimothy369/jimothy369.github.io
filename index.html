@@ -1,15 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
 <!-- SEARCH DESCRIPTION: edit the short description shown to search engines. -->
-<meta name="description" content="James Corbitt — bioengineer, published researcher, entrepreneur and U.S. military veteran. Explore biomedical research, product innovation and aviation experience.">
-
+<meta content="James T. Corbitt, MEng — biotechnology and health and wellness innovator. Biomedical research, computational health, nutrition and product development." name="description"/>
 <!-- BROWSER TAB TITLE: change the title displayed in your browser. -->
-<title>James Corbitt | Bioengineering, Research & Innovation</title>
-<link rel="canonical" href="https://jamescorbitt.com/">
+<title>James T. Corbitt | Biotechnology &amp; Health and Wellness Innovator</title>
+<link href="https://jamescorbitt.com/" rel="canonical"/>
 <style>
 /* GLOBAL COLORS: change these hex values to recolor the entire site. ink = headings, muted = body text, paper = background, accent = highlights, line = borders. */
 :root {
@@ -408,11 +407,33 @@ nav { flex-wrap:wrap; justify-content:flex-end; gap:16px; }
   html { scroll-padding-top:150px; }
 }
 @media(max-width:480px) { .research-grid,.skills { grid-template-columns:1fr; } .metric strong { font-size:23px; } }
+
+/* V3 DESIGN SYSTEM — edit the six colors below to recolor the site. */
+:root{--ink:#233f30;--muted:#516453;--paper:#f8f6f0;--accent:#386347;--line:#d5dfd0;--white:#fffdf8;--sage:#a8bda3;--gold:#d1af80;--soft:#e5ebdf;--radius:28px}
+/* TYPOGRAPHY — Google Fonts are optional; the site works with local fallbacks. */
+body{font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.65;background:var(--paper)}
+h1,h2,h3,.brand,.metric strong{font-family:Manrope,Inter,system-ui,sans-serif;font-weight:650;letter-spacing:-.045em}
+h1{font-size:clamp(55px,7.6vw,104px);line-height:.99;max-width:760px;margin-bottom:26px}h2{font-size:clamp(34px,4.7vw,57px);line-height:1.12}h3{font-size:clamp(20px,2vw,25px);line-height:1.25}.identity{font-size:clamp(19px,2.3vw,28px);letter-spacing:-.025em;line-height:1.3;margin-bottom:16px}.lead{font-size:18px;max-width:570px}
+/* PAGE SHELL AND NAVIGATION */
+.wrap{max-width:1320px;padding:0 48px}.top{background:rgba(248,246,240,.94);backdrop-filter:blur(14px)}.nav{min-height:84px;gap:28px}.brand{font-size:24px;white-space:nowrap;font-weight:800}.nav nav{gap:20px}nav a{font-size:13px;font-weight:600}.nav-cta{background:var(--ink);color:white;padding:10px 19px;border-radius:99px}.nav-cta:hover{color:white;background:var(--accent)}
+/* HERO — change the portrait file in the HTML, and its crop here. */
+.hero{grid-template-columns:1.3fr .9fr;gap:65px;padding:78px 0 62px}.eyebrow{font-size:11px;letter-spacing:.15em;color:var(--accent);font-weight:750}.hero .eyebrow{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:7px 14px;margin-bottom:24px}.visual{max-height:540px;aspect-ratio:4/5;border-radius:var(--radius);border:0;background:var(--soft);box-shadow:0 18px 50px #233f3010}.visual img{object-position:center 35%}.portrait-label{position:absolute;z-index:1;bottom:16px;left:16px;right:16px;background:rgba(248,246,240,.96);border-radius:16px;padding:13px 16px}.portrait-label strong,.portrait-label span{display:block}.portrait-label span{font-size:12px;color:var(--muted)}.btn{border-radius:99px;padding:13px 23px;transition:background .2s,color .2s,transform .2s}.btn:hover{transform:translateY(-2px)}
+/* CREDENTIAL STRIP */
+.metrics{grid-template-columns:repeat(3,minmax(0,1fr));padding:25px 0;gap:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--white);overflow:hidden}.metric{padding:18px 26px;border-right:1px solid var(--line)}.metric:nth-child(3n){border-right:0}.metric strong{font-size:clamp(24px,3vw,37px);line-height:1.15;margin-bottom:5px}.metric span{font-size:13px}
+/* PHILOSOPHY — dark green feature panel. */
+section{padding:76px 0;border-bottom:1px solid var(--line)}#about{margin-top:64px;padding:48px;background:var(--ink);color:var(--paper);border-radius:var(--radius);border:0;gap:55px}#about .eyebrow{color:#e1c5a0}#about p{color:#e1e9df}#about p:last-child{margin-bottom:0}#about h2{font-size:clamp(36px,4.7vw,55px)}
+/* BENTO GRID — four distinct but coordinated design treatments. */
+.bento{display:grid;grid-template-columns:1.12fr .88fr;gap:18px}.pillar{border-radius:var(--radius);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;min-height:285px;transition:transform .22s,box-shadow .22s}.pillar:hover{transform:translateY(-4px);box-shadow:0 12px 28px #233f3019}.pillar-art{height:170px;overflow:hidden}.pillar-art svg,.research-art svg{width:100%;height:100%;display:block}.pillar-copy{padding:24px 28px}.pillar-copy h3{font-size:29px;margin-bottom:7px}.pillar-copy p{margin-bottom:12px}.pillar-copy span{font-weight:700;font-size:13px}.pillar-1{background:#dce7d7}.pillar-2{background:#eee5d5}.pillar-3{background:var(--ink);color:var(--paper)}.pillar-3 p{color:#d8e2d5}.pillar-3 span{color:#e1c5a0}.pillar-4{background:var(--sage)}.pillar-4 p{color:#233f30}
+/* RESEARCH, EDUCATION, HONORS AND PROJECTS */
+.section-head{align-items:end;margin-bottom:30px}.section-head h2{margin-bottom:0}.research-grid{gap:20px}.research-card,.project,.publication{border-radius:var(--radius);background:var(--white);box-shadow:0 5px 22px #233f3006}.research-card{padding:0 26px 28px;overflow:hidden}.research-art{height:150px;margin:0 -26px 24px;background:var(--soft)}.research-art.art-1{background:var(--ink)}.research-art.art-2{background:var(--sage)}.research-art.art-4{background:#eee5d5}.research-card .tag,.tag{font-size:11px;color:var(--accent)}.research-card h3{font-size:25px}.source{font-size:14px}.publication{padding:36px;background:#e5ebdf;border:0}.publication h3{font-size:clamp(25px,3vw,36px);max-width:900px}.skills{gap:20px}.skill{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:25px}.skill p:last-child{margin-bottom:0}.projects{gap:20px}.project-art{background:var(--soft);height:160px}.project:nth-child(2) .project-art{background:#eee5d5}.project:nth-child(3) .project-art{background:#dce7d7}.project-body{padding:25px}.project p{font-size:15px}.project details{font-size:14px}.timeline{padding-left:28px}.timeline article{background:var(--white);padding:26px;border:1px solid var(--line);border-radius:20px}.timeline article:before{left:-34px;top:32px}.contact{border-radius:var(--radius);padding:52px;background:var(--ink)}.contact .eyebrow{color:#e1c5a0}.contact .btn{background:var(--gold);color:var(--ink);border-color:var(--gold)}.contact .btn:hover{background:var(--white)}#contact{border-bottom:0;padding-bottom:25px}footer{padding:25px 0 40px}
+/* RESPONSIVE — preserve readable layouts on tablets and phones. */
+@media(max-width:1050px){.wrap{padding:0 30px}.nav{flex-wrap:wrap;padding:14px 0;gap:12px}.nav nav{gap:14px;justify-content:flex-start}.hero{gap:30px}.projects{grid-template-columns:repeat(2,minmax(0,1fr))}html{scroll-padding-top:140px}}
+@media(max-width:760px){.wrap{padding:0 20px}.top{position:relative}.nav nav{gap:10px 14px}.nav a{font-size:12px}.brand{font-size:23px}.hero{grid-template-columns:1fr;gap:28px;padding:44px 0 38px}.visual{width:100%;max-width:420px;max-height:none;aspect-ratio:4/5}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));padding:6px 0}.metric{padding:17px 14px}.metric:nth-child(3n){border-right:1px solid var(--line)}.metric:nth-child(2n){border-right:0}.metric strong{font-size:24px}.metric span{font-size:12px}section{padding:48px 0}#about{margin-top:42px;padding:28px;grid-template-columns:1fr;gap:12px}.section-head,.research-grid,.projects,.skills,.bento{grid-template-columns:1fr;gap:16px}.section-head h2{margin-bottom:12px}.pillar{min-height:0}.pillar-art{height:145px}.publication,.contact{padding:28px}.research-card{padding:0 22px 24px}.research-art{margin:0 -22px 22px}html{scroll-padding-top:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.pillar{transition:none}.btn:hover,.pillar:hover{transform:none}}
 </style>
-</head>
+<link href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2718%27 fill=%27%23233f30%27/%3E%3Ctext x=%2732%27 y=%2742%27 text-anchor=%27middle%27 font-family=%27Arial%27 font-size=%2727%27 fill=%27%23f8f6f0%27%3EJC%3C/text%3E%3C/svg%3E" rel="icon"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/></head>
 <body>
 <!-- EDITING GUIDE: HTML below controls content; CSS above controls appearance. Comments are not shown to visitors. Do not put passwords or private information here; this repository is public. Keep matching opening and closing tags. -->
-
 <!-- 01. NAVIGATION: edit your name and menu labels. Each href beginning with # links to a section ID below; keep those IDs matched. -->
 <header class="top">
 <div class="wrap nav">
@@ -423,47 +444,42 @@ nav { flex-wrap:wrap; justify-content:flex-end; gap:16px; }
 <a href="#research">Research</a>
 <a href="#publication">Publication</a>
 <a href="#work">Innovation</a>
-<a href="#military">Military</a>
-<a href="#contact">Contact</a>
+<a href="#military">Service</a>
+<a class="nav-cta" href="#contact">Contact</a>
 </nav>
 </div>
 </header>
 <main class="wrap" id="home">
-
 <!-- 02. HERO / HOMEPAGE: edit the introductory label, main headline (h1), biography paragraph and button text. -->
 <div class="hero">
 <div>
-<p class="eyebrow">Bioengineering / Product Innovation / Human Health</p>
-<h1>From science<br>to real-world<br>solutions.</h1>
-<p class="lead">I'm James Corbitt, MEng — a bioengineer, published scientific researcher, entrepreneur and U.S. military veteran. I work at the intersection of biotechnology, applied science, nutrition and human health.</p>
+<p class="eyebrow">BIOLOGY × TECHNOLOGY × HUMAN HEALTH</p>
+<h1>The science of living better.</h1>
+<h2 class="identity">Biotechnology &amp; Health and Wellness Innovator</h2><p class="lead">I’m James T. Corbitt, MEng. I bridge scientific discovery, emerging technologies and evidence-based wellness to advance human health.</p>
 <div class="actions">
-<a class="btn primary" href="#research">Explore my work</a>
+<a class="btn primary" href="#research">Discover my work ↗</a>
 <a class="btn" href="https://www.linkedin.com/in/jamescorbitt369/">Connect on LinkedIn ↗</a>
 </div>
 </div>
 <!-- HEADSHOT: the existing GitHub image is named headshot.JPG (case-sensitive). -->
 <div class="visual">
-  <img src="headshot.JPG" alt="Professional portrait of James Corbitt" fetchpriority="high">
+<img alt="Professional portrait of James T. Corbitt" fetchpriority="high" src="headshot.JPG"/>
+<div class="portrait-label"><strong>James T. Corbitt, MEng</strong><span>Bioengineer · Researcher · Entrepreneur</span></div></div>
 </div>
-</div>
-
 <!-- 03. CAREER HIGHLIGHTS: update each metric and its label here. -->
 <div class="metrics">
-  <div class="metric"><strong>UC Berkeley</strong><span>Master of Engineering</span></div>
-  <div class="metric"><strong>UC San Diego</strong><span>Bioengineering &amp; biotechnology</span></div>
-  <div class="metric"><strong>Nature</strong><span>Biomedical Engineering co-author</span></div>
-  <div class="metric"><strong>12</strong><span>Commercialized retail products</span></div>
-  <div class="metric"><strong>NSF</strong><span>GRFP honorable mention</span></div>
-  <div class="metric"><strong>~9 years</strong><span>Combined military service</span></div>
+<div class="metric"><strong>UC Berkeley</strong><span>Master of Engineering</span></div>
+<div class="metric"><strong>UC San Diego</strong><span>Bioengineering &amp; biotechnology</span></div>
+<div class="metric"><strong>Nature</strong><span>Biomedical Engineering co-author</span></div>
+<div class="metric"><strong>12</strong><span>Commercialized retail products</span></div>
+<div class="metric"><strong>NSF</strong><span>GRFP honorable mention</span></div>
+<div class="metric"><strong>~9 years</strong><span>Combined military service</span></div>
 </div>
-
-
-
 <!-- 05. ABOUT: edit the biography paragraphs here. -->
-<section id="about" class="about">
+<section class="about" id="about">
 <div>
 <p class="eyebrow">About</p>
-<h2>Scientifically minded.<br>Execution focused.</h2>
+<h2>Better health begins with better science.</h2>
 </div>
 <div>
 <p>I am a bioengineer, entrepreneur, published scientific researcher and United States military veteran with a multidisciplinary background spanning biotechnology, artificial intelligence, regenerative medicine, nutritional science and product innovation.</p>
@@ -471,39 +487,33 @@ nav { flex-wrap:wrap; justify-content:flex-end; gap:16px; }
 <p>As CEO of Not So Guilty, I have applied my scientific and engineering background to commercial product development, manufacturing, regulatory compliance and quality assurance, bringing 12 products into retail.</p>
 <p>My service in the Marine Corps and Air Force Reserve established a foundation of technical discipline and accountability that continues to shape my approach to engineering and innovation.</p>
 </div>
-</section>
-
-
+</section><!-- AREAS OF INNOVATION: decorative SVG graphics are conceptual, not research data. --><section id="innovation"><p class="eyebrow">Areas of innovation</p><h2>A multidisciplinary approach to human health.</h2><div class="bento"><a class="pillar pillar-1" href="#research"><div class="pillar-art"><svg aria-hidden="true" viewbox="0 0 320 145"><defs><radialgradient id="cell-0"><stop stop-color="#d9e5ca"></stop><stop offset="1" stop-color="#688c70"></stop></radialgradient></defs><circle cx="40" cy="20" fill="url(#cell-0)" opacity=".86" r="38" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="44" cy="17" fill="#304d38" opacity=".7" r="9.88"></circle><circle cx="100" cy="49" fill="url(#cell-0)" opacity=".86" r="46" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="104" cy="46" fill="#304d38" opacity=".7" r="11.96"></circle><circle cx="177" cy="18" fill="url(#cell-0)" opacity=".86" r="39" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="181" cy="15" fill="#304d38" opacity=".7" r="10.14"></circle><circle cx="250" cy="51" fill="url(#cell-0)" opacity=".86" r="55" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="254" cy="48" fill="#304d38" opacity=".7" r="14.3"></circle><circle cx="42" cy="115" fill="url(#cell-0)" opacity=".86" r="48" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="46" cy="112" fill="#304d38" opacity=".7" r="12.48"></circle><circle cx="145" cy="128" fill="url(#cell-0)" opacity=".86" r="49" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="149" cy="125" fill="#304d38" opacity=".7" r="12.74"></circle><circle cx="287" cy="137" fill="url(#cell-0)" opacity=".86" r="44" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="291" cy="134" fill="#304d38" opacity=".7" r="11.440000000000001"></circle></svg></div><div class="pillar-copy"><h3>Biotechnology</h3><p>Biomaterials, regenerative medicine and cellular engineering.</p><span>Explore research ↗</span></div></a><a class="pillar pillar-2" href="#interests"><div class="pillar-art"><svg aria-hidden="true" viewbox="0 0 320 145"><g fill="none" stroke="#6a866d" stroke-width="1.4"><path d="M160 136Q120 65 75 15M160 136Q175 58 243 9M160 136Q160 55 152 0"></path><ellipse cx="95" cy="42" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(40 95 42)"></ellipse><ellipse cx="113" cy="69" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(-15 113 69)"></ellipse><ellipse cx="68" cy="23" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(20 68 23)"></ellipse><ellipse cx="198" cy="60" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(-45 198 60)"></ellipse><ellipse cx="225" cy="30" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(-30 225 30)"></ellipse><ellipse cx="172" cy="92" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(35 172 92)"></ellipse><ellipse cx="151" cy="29" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(70 151 29)"></ellipse><ellipse cx="154" cy="60" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(10 154 60)"></ellipse></g></svg></div><div class="pillar-copy"><h3>Health &amp; Wellness</h3><p>Nutrition, metabolic health and human performance.</p><span>Explore interests ↗</span></div></a><a class="pillar pillar-3" href="#research"><div class="pillar-art"><svg aria-hidden="true" viewbox="0 0 320 145"><g stroke="#d1af80" stroke-opacity=".22"><path d="M0 20H320"></path><path d="M0 45H320"></path><path d="M0 70H320"></path><path d="M0 95H320"></path><path d="M0 120H320"></path><path d="M20 0V145"></path><path d="M55 0V145"></path><path d="M90 0V145"></path><path d="M125 0V145"></path><path d="M160 0V145"></path><path d="M195 0V145"></path><path d="M230 0V145"></path><path d="M265 0V145"></path><path d="M300 0V145"></path></g><g fill="none" stroke="#d1af80" stroke-width="2"><path d="M0 110C35 110 40 46 75 64S120 115 151 70S195 20 222 47S270 66 320 15"></path><path d="M0 125Q60 100 100 110T200 77T320 65" opacity=".45"></path></g><g fill="#f8f6f0"><circle cx="75" cy="64" r="4"></circle><circle cx="151" cy="70" r="4"></circle><circle cx="222" cy="47" r="4"></circle></g></svg></div><div class="pillar-copy"><h3>Computational Health</h3><p>Artificial intelligence, deep learning and natural language processing.</p><span>Explore projects ↗</span></div></a><a class="pillar pillar-4" href="#work"><div class="pillar-art"><svg aria-hidden="true" viewbox="0 0 320 145"><g fill="none" stroke="#233f30" stroke-opacity=".5"><ellipse cx="160" cy="72" rx="36" ry="17.64" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="36" ry="17.64" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="36" ry="17.64" transform="rotate(120 160 72)"></ellipse><ellipse cx="160" cy="72" rx="64" ry="31.36" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="64" ry="31.36" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="64" ry="31.36" transform="rotate(120 160 72)"></ellipse><ellipse cx="160" cy="72" rx="92" ry="45.08" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="92" ry="45.08" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="92" ry="45.08" transform="rotate(120 160 72)"></ellipse><ellipse cx="160" cy="72" rx="120" ry="58.8" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="120" ry="58.8" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="120" ry="58.8" transform="rotate(120 160 72)"></ellipse></g><circle cx="160" cy="72" fill="#233f30" r="9"></circle></svg></div><div class="pillar-copy"><h3>Product Innovation</h3><p>Translating scientific principles into commercially viable products.</p><span>Explore innovation ↗</span></div></a></div></section>
 <!-- EDUCATION: edit degree names and dates after confirming your academic records. -->
 <section id="education">
-  <p class="eyebrow">Academic background</p>
-  <h2>Engineering foundations.</h2>
-  <div class="skills">
-    <article class="skill"><p class="tag">Capstone</p><h3>University of California, Berkeley</h3><p>Master of Engineering (MEng) — Bioengineering. Applied deep learning and natural language processing (NLP) to unstructured clinical data, leveraging patient similarity modeling, nearest-neighbor search, multidimensional data visualization, and computational analysis of electronic health records (EHRs) to support clinical decision-making and patient prognostication.</p><a class="source" href="https://funginstitute.berkeley.edu/capstone-showcase-2021/">Official capstone showcase ↗</a></article>
-    <article class="skill"><p class="tag">Senior Design</p><h3>University of California, San Diego</h3><p> B.S. Bioengineering. Academic work in microfluidics, cellular metabolism and biomaterials.</p><a class="source" href="https://sites.google.com/eng.ucsd.edu/2020group15/home">Official senior design project ↗</a></article>
-  </div>
+<p class="eyebrow">Academic background</p>
+<h2>Engineering foundations.</h2>
+<div class="skills">
+<article class="skill"><p class="tag">2021 capstone</p><h3>University of California, Berkeley</h3><p>Master of Engineering (MEng) — Bioengineering. Graduate work focused on artificial intelligence, deep learning, natural language processing (NLP), and clinical informatics, with applications in electronic health record (EHR) analysis, patient similarity modeling, nearest-neighbor search, clinical data visualization, and physician decision-support systems.</p><a class="source" href="https://funginstitute.berkeley.edu/capstone-showcase-2021/">Official capstone showcase ↗</a></article>
+<article class="skill"><p class="tag">2020 senior design</p><h3>University of California, San Diego</h3><p>Bioengineering — Biotechnology. Academic work in microfluidics, cellular metabolism and biomaterials.</p><a class="source" href="https://sites.google.com/eng.ucsd.edu/2020group15/home">Official senior design project ↗</a></article>
+</div>
 </section>
-
 <!-- RESEARCH: each article is a team project. Add personal contributions only when confirmed. -->
-<section id="research">
-  <div class="section-head"><div><p class="eyebrow">Scientific research</p><h2>Engineering for human health.</h2></div><p>Selected academic projects across computational healthcare, biomedical systems and regenerative medicine.</p></div>
-  <div class="research-grid">
-    <article class="research-card"><p class="tag">UC Berkeley × UCSF Bakar · 2021</p><h3>Enhancing Physicians’ Prognoses Using Deep Learning</h3><p>Interdisciplinary capstone exploring natural language processing of clinical records and patient similarity search to support clinical decision-making.</p><details><summary>Project approach</summary><p>The team developed a prototype for comparing patient histories using deep learning, nearest-neighbor search and visualization. Clinical effectiveness was not established by the showcase.</p></details><a class="source" href="https://funginstitute.berkeley.edu/capstone-showcase-2021/">University project source ↗</a></article>
-    <article class="research-card"><p class="tag">UC San Diego · 2020</p><h3>Miniaturized Perfusion Bioreactor for Cellular Metabolism Characterization</h3><p>Team engineering project developing an accessible perfusion platform for studying cellular metabolism.</p><details><summary>Project approach</summary><p>Microfluidic chambers, perfusion system fabrication and characterization of fluid distribution. The team reported low-flow performance of 64.6 ± 3.0 μL/min.</p></details><a class="source" href="https://sites.google.com/eng.ucsd.edu/2020group15/home">Senior design project ↗</a></article>
-    <article class="research-card"><p class="tag">UC San Diego · Christman Lab · 2019</p><h3>Extracellular Matrix for Myocardial Infarction</h3><p>In vitro investigation of soluble extracellular matrix in cardiovascular regenerative medicine, presented at the UC LEADS Symposium.</p><a class="source" href="https://ucleads.ucop.edu/_files/documents/annual-report-2018-19.pdf">UC LEADS annual report ↗</a></article>
-    <article class="research-card"><p class="tag">UC San Francisco · 2019</p><h3>Oxygen Release from Perfluorodecalin Emulsions for Islet Encapsulation</h3><p>Summer research on oxygen delivery and cellular encapsulation, presented at the UCSF research symposium.</p><a class="source" href="https://graduate.ucsf.edu/academics/srtp/srtp-2019-research-symposium-schedule">UCSF symposium schedule ↗</a></article>
-  </div>
-</section>
-
-<!-- PUBLICATION: link to the final peer-reviewed article rather than counting the preprint separately. -->
 <section id="publication">
-  <p class="eyebrow">Peer-reviewed publication</p><h2>Published biomedical research.</h2>
-  <article class="publication"><p class="tag">Nature Biomedical Engineering · 2023 · 7, 94–109</p><h3>Intravascularly infused extracellular matrix as a biomaterial for targeting and treating inflamed tissues</h3><p>Co-author: James Corbitt. The study investigated intravascular delivery of extracellular matrix biomaterials in preclinical models of injured and inflamed tissues.</p><p>DOI: 10.1038/s41551-022-00964-5</p><div class="actions"><a class="btn primary" href="https://doi.org/10.1038/s41551-022-00964-5">Read publication ↗</a><a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/36581694/">PubMed ↗</a></div></article>
+<p class="eyebrow">Peer-reviewed publication</p><h2>Published biomedical research.</h2>
+<article class="publication"><p class="tag">Nature Biomedical Engineering · 2023 · 7, 94–109</p><h3>Intravascularly infused extracellular matrix as a biomaterial for targeting and treating inflamed tissues</h3><p>Co-author: James Corbitt. The study investigated intravascular delivery of extracellular matrix biomaterials in preclinical models of injured and inflamed tissues.</p><p>DOI: 10.1038/s41551-022-00964-5</p><div class="actions"><a class="btn primary" href="https://doi.org/10.1038/s41551-022-00964-5">Read publication ↗</a><a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/36581694/">PubMed ↗</a></div></article>
+</section><section id="research">
+<div class="section-head"><div><p class="eyebrow">Scientific research</p><h2>Engineering for human health.</h2></div><p>Selected academic projects across computational healthcare, biomedical systems and regenerative medicine.</p></div>
+<div class="research-grid">
+<article class="research-card"><div class="research-art art-1"><svg aria-hidden="true" viewbox="0 0 320 145"><g stroke="#d1af80" stroke-opacity=".22"><path d="M0 20H320"></path><path d="M0 45H320"></path><path d="M0 70H320"></path><path d="M0 95H320"></path><path d="M0 120H320"></path><path d="M20 0V145"></path><path d="M55 0V145"></path><path d="M90 0V145"></path><path d="M125 0V145"></path><path d="M160 0V145"></path><path d="M195 0V145"></path><path d="M230 0V145"></path><path d="M265 0V145"></path><path d="M300 0V145"></path></g><g fill="none" stroke="#d1af80" stroke-width="2"><path d="M0 110C35 110 40 46 75 64S120 115 151 70S195 20 222 47S270 66 320 15"></path><path d="M0 125Q60 100 100 110T200 77T320 65" opacity=".45"></path></g><g fill="#f8f6f0"><circle cx="75" cy="64" r="4"></circle><circle cx="151" cy="70" r="4"></circle><circle cx="222" cy="47" r="4"></circle></g></svg></div><p class="tag">UC Berkeley × UCSF Bakar · 2021</p><h3>Enhancing Physicians’ Prognoses Using Deep Learning</h3><p>Interdisciplinary capstone exploring natural language processing of clinical records and patient similarity search to support clinical decision-making.</p><details><summary>Project approach</summary><p>The team developed a prototype for comparing patient histories using deep learning, nearest-neighbor search and visualization. Clinical effectiveness was not established by the showcase.</p></details><a class="source" href="https://funginstitute.berkeley.edu/capstone-showcase-2021/">University project source ↗</a></article>
+<article class="research-card"><div class="research-art art-2"><svg aria-hidden="true" viewbox="0 0 320 145"><g fill="none" stroke="#233f30" stroke-opacity=".5"><ellipse cx="160" cy="72" rx="36" ry="17.64" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="36" ry="17.64" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="36" ry="17.64" transform="rotate(120 160 72)"></ellipse><ellipse cx="160" cy="72" rx="64" ry="31.36" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="64" ry="31.36" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="64" ry="31.36" transform="rotate(120 160 72)"></ellipse><ellipse cx="160" cy="72" rx="92" ry="45.08" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="92" ry="45.08" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="92" ry="45.08" transform="rotate(120 160 72)"></ellipse><ellipse cx="160" cy="72" rx="120" ry="58.8" transform="rotate(0 160 72)"></ellipse><ellipse cx="160" cy="72" rx="120" ry="58.8" transform="rotate(60 160 72)"></ellipse><ellipse cx="160" cy="72" rx="120" ry="58.8" transform="rotate(120 160 72)"></ellipse></g><circle cx="160" cy="72" fill="#233f30" r="9"></circle></svg></div><p class="tag">UC San Diego · 2020</p><h3>Miniaturized Perfusion Bioreactor for Cellular Metabolism Characterization</h3><p>Team engineering project developing an accessible perfusion platform for studying cellular metabolism.</p><details><summary>Project approach</summary><p>Microfluidic chambers, perfusion system fabrication and characterization of fluid distribution. The team reported low-flow performance of 64.6 ± 3.0 μL/min.</p></details><a class="source" href="https://sites.google.com/eng.ucsd.edu/2020group15/home">Senior design project ↗</a></article>
+<article class="research-card"><div class="research-art art-3"><svg aria-hidden="true" viewbox="0 0 320 145"><defs><radialgradient id="cell-6"><stop stop-color="#d9e5ca"></stop><stop offset="1" stop-color="#688c70"></stop></radialgradient></defs><circle cx="40" cy="20" fill="url(#cell-6)" opacity=".86" r="38" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="44" cy="17" fill="#304d38" opacity=".7" r="9.88"></circle><circle cx="100" cy="49" fill="url(#cell-6)" opacity=".86" r="46" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="104" cy="46" fill="#304d38" opacity=".7" r="11.96"></circle><circle cx="177" cy="18" fill="url(#cell-6)" opacity=".86" r="39" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="181" cy="15" fill="#304d38" opacity=".7" r="10.14"></circle><circle cx="250" cy="51" fill="url(#cell-6)" opacity=".86" r="55" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="254" cy="48" fill="#304d38" opacity=".7" r="14.3"></circle><circle cx="42" cy="115" fill="url(#cell-6)" opacity=".86" r="48" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="46" cy="112" fill="#304d38" opacity=".7" r="12.48"></circle><circle cx="145" cy="128" fill="url(#cell-6)" opacity=".86" r="49" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="149" cy="125" fill="#304d38" opacity=".7" r="12.74"></circle><circle cx="287" cy="137" fill="url(#cell-6)" opacity=".86" r="44" stroke="#e4eadb" stroke-width="1.5"></circle><circle cx="291" cy="134" fill="#304d38" opacity=".7" r="11.440000000000001"></circle></svg></div><p class="tag">UC San Diego · Christman Lab · 2019</p><h3>Extracellular Matrix for Myocardial Infarction</h3><p>In vitro investigation of soluble extracellular matrix in cardiovascular regenerative medicine, presented at the UC LEADS Symposium.</p><a class="source" href="https://ucleads.ucop.edu/_files/documents/annual-report-2018-19.pdf">UC LEADS annual report ↗</a></article>
+<article class="research-card"><div class="research-art art-4"><svg aria-hidden="true" viewbox="0 0 320 145"><g fill="none" stroke="#6a866d" stroke-width="1.4"><path d="M160 136Q120 65 75 15M160 136Q175 58 243 9M160 136Q160 55 152 0"></path><ellipse cx="95" cy="42" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(40 95 42)"></ellipse><ellipse cx="113" cy="69" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(-15 113 69)"></ellipse><ellipse cx="68" cy="23" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(20 68 23)"></ellipse><ellipse cx="198" cy="60" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(-45 198 60)"></ellipse><ellipse cx="225" cy="30" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(-30 225 30)"></ellipse><ellipse cx="172" cy="92" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(35 172 92)"></ellipse><ellipse cx="151" cy="29" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(70 151 29)"></ellipse><ellipse cx="154" cy="60" fill="#a8bda3" rx="30" ry="11" stroke="#718e71" transform="rotate(10 154 60)"></ellipse></g></svg></div><p class="tag">UC San Francisco · 2019</p><h3>Oxygen Release from Perfluorodecalin Emulsions for Islet Encapsulation</h3><p>Summer research on oxygen delivery and cellular encapsulation, presented at the UCSF research symposium.</p><a class="source" href="https://graduate.ucsf.edu/academics/srtp/srtp-2019-research-symposium-schedule">UCSF symposium schedule ↗</a></article>
+</div>
 </section>
+<!-- PUBLICATION: link to the final peer-reviewed article rather than counting the preprint separately. -->
 
 <!-- HONORS: add verified academic awards here. -->
 <section id="honors"><p class="eyebrow">Honors &amp; recognition</p><h2>Academic distinction.</h2><div class="skills"><article class="skill"><h3>NSF Graduate Research Fellowship Program</h3><p>Honorable Mention · 2020</p><a class="source" href="https://christman.eng.ucsd.edu/news">Christman Lab announcement ↗</a></article><article class="skill"><h3>UC LEADS Scholar</h3><p>University of California research program; symposium presentation in 2019.</p></article></div></section>
-
 <!-- 04. SELECTED WORK: each article is a project card. Edit the category, title, description and expandable technical approach. Duplicate an entire article to add a project. -->
 <section id="work">
 <div class="section-head">
@@ -516,9 +526,9 @@ nav { flex-wrap:wrap; justify-content:flex-end; gap:16px; }
 <div class="projects">
 <article class="project">
 <div class="project-art">
-<svg viewBox="0 0 300 145" aria-hidden="true">
-<g fill="none" stroke="#38695b" stroke-width="1.5"><path d="M110 28h80M130 28v32l-36 57q-6 12 8 12h96q14 0 8-12l-36-57V28"/><path d="M116 84h68"/><circle cx="139" cy="102" r="5"/><circle cx="163" cy="113" r="3"/><circle cx="174" cy="94" r="4"/>
-</g><text x="16" y="23" fill="#38695b" font-size="10" font-family="monospace">R&amp;D / 01</text>
+<svg aria-hidden="true" viewbox="0 0 300 145">
+<g fill="none" stroke="#38695b" stroke-width="1.5"><path d="M110 28h80M130 28v32l-36 57q-6 12 8 12h96q14 0 8-12l-36-57V28"></path><path d="M116 84h68"></path><circle cx="139" cy="102" r="5"></circle><circle cx="163" cy="113" r="3"></circle><circle cx="174" cy="94" r="4"></circle>
+</g><text fill="#38695b" font-family="monospace" font-size="10" x="16" y="23">R&amp;D / 01</text>
 </svg>
 </div>
 <div class="project-body">
@@ -533,11 +543,11 @@ nav { flex-wrap:wrap; justify-content:flex-end; gap:16px; }
 </article>
 <article class="project">
 <div class="project-art">
-<svg viewBox="0 0 300 145" aria-hidden="true">
-<g fill="none" stroke="#38695b" stroke-width="1.5"><rect x="25" y="55" width="60" height="48" rx="3"/><rect x="120" y="55" width="60" height="48" rx="3"/><rect x="215" y="55" width="60" height="48" rx="3"/><path d="M85 79h35m-7-5 7 5-7 5M180 79h35m-7-5 7 5-7 5"/>
+<svg aria-hidden="true" viewbox="0 0 300 145">
+<g fill="none" stroke="#38695b" stroke-width="1.5"><rect height="48" rx="3" width="60" x="25" y="55"></rect><rect height="48" rx="3" width="60" x="120" y="55"></rect><rect height="48" rx="3" width="60" x="215" y="55"></rect><path d="M85 79h35m-7-5 7 5-7 5M180 79h35m-7-5 7 5-7 5"></path>
 </g>
 <g fill="#38695b" font-family="monospace" font-size="9" text-anchor="middle"><text x="55" y="82">INPUT</text><text x="150" y="82">PROCESS</text><text x="245" y="82">OUTPUT</text>
-</g><text x="16" y="23" fill="#38695b" font-size="10" font-family="monospace">OPS / 02</text>
+</g><text fill="#38695b" font-family="monospace" font-size="10" x="16" y="23">OPS / 02</text>
 </svg>
 </div>
 <div class="project-body">
@@ -552,9 +562,9 @@ nav { flex-wrap:wrap; justify-content:flex-end; gap:16px; }
 </article>
 <article class="project">
 <div class="project-art">
-<svg viewBox="0 0 300 145" aria-hidden="true">
-<g fill="none" stroke="#38695b" stroke-width="1.5"><rect x="109" y="25" width="82" height="105" rx="4"/><path d="M120 48l5 5 9-11m8 8h34M120 72l5 5 9-11m8 8h34M120 96l5 5 9-11m8 8h34"/>
-</g><text x="16" y="23" fill="#38695b" font-size="10" font-family="monospace">QA / 03</text>
+<svg aria-hidden="true" viewbox="0 0 300 145">
+<g fill="none" stroke="#38695b" stroke-width="1.5"><rect height="105" rx="4" width="82" x="109" y="25"></rect><path d="M120 48l5 5 9-11m8 8h34M120 72l5 5 9-11m8 8h34M120 96l5 5 9-11m8 8h34"></path>
+</g><text fill="#38695b" font-family="monospace" font-size="10" x="16" y="23">QA / 03</text>
 </svg>
 </div>
 <div class="project-body">
@@ -571,13 +581,12 @@ nav { flex-wrap:wrap; justify-content:flex-end; gap:16px; }
 </section>
 <!-- MILITARY: service dates, deployments and aircraft supplied by James. -->
 <section id="military">
-  <p class="eyebrow">Military service &amp; aviation</p><h2>Technical discipline in practice.</h2>
-  <div class="timeline">
-    <article><p class="tag">July 2009 – July 2014</p><h3>United States Marine Corps</h3><p>Marine Light Attack Helicopter Squadron 369 (HMLA-369) — Gunfighters.</p><p>Two deployments: Operation Enduring Freedom, Afghanistan (2011), and the 31st Marine Expeditionary Unit.</p><p>Aircraft experience: UH-1Y Venom, AH-1W Super Cobra and AH-1Z Viper.</p></article>
-    <article><p class="tag">2015–2019</p><h3>United States Air Force Reserve</h3><p>452nd Aircraft Maintenance Squadron.</p><p>Aircraft experience: C-17 Globemaster III.</p></article>
-  </div>
+<p class="eyebrow">Military service &amp; aviation</p><h2>Technical discipline in practice.</h2>
+<div class="timeline">
+<article><p class="tag">July 2009 – July 2014</p><h3>United States Marine Corps</h3><p>Marine Light Attack Helicopter Squadron 369 (HMLA-369) — Gunfighters.</p><p>Two deployments: Operation Enduring Freedom, Afghanistan (2011), and the 31st Marine Expeditionary Unit.</p><p>Aircraft experience: UH-1Y Venom, AH-1W Super Cobra and AH-1Z Viper.</p></article>
+<article><p class="tag">2015–2019</p><h3>United States Air Force Reserve</h3><p>452nd Aircraft Maintenance Squadron.</p><p>Aircraft experience: C-17 Globemaster III.</p></article>
+</div>
 </section>
-
 <!-- 06. EXPERTISE: edit the heading and each skill name and description. Duplicate a complete skill div to add a capability. -->
 <section id="expertise">
 <p class="eyebrow">Capabilities</p>
@@ -601,30 +610,25 @@ nav { flex-wrap:wrap; justify-content:flex-end; gap:16px; }
 </div>
 </div>
 </section>
-
-
-
 <!-- 08. RESEARCH INTERESTS: edit the paragraph to reflect your current interests. -->
 <section id="interests">
 <p class="eyebrow">Research interests</p>
 <h2>What I'm curious about.</h2>
 <p class="lead">Bioengineering, computational healthcare, nutritional science, metabolic health and the translation of scientific research into practical products and technologies.</p>
 </section>
-
 <!-- 09. CONTACT: edit the invitation and LinkedIn URL. Add a resume or email link here when ready. -->
 <section id="contact">
 <div class="contact">
 <p class="eyebrow">Connect</p>
-<h2>Let's build something meaningful.</h2>
+<h2>Let’s build a healthier future.</h2>
 <p>I'm interested in professional opportunities and conversations at the intersection of applied science, product development, nutrition and human health.</p>
 <a class="btn" href="https://www.linkedin.com/in/jamescorbitt369/">Connect on LinkedIn ↗</a>
 <!-- RESUME: upload resume.pdf and add a link here when ready. -->
 </div>
 </section>
-
 <!-- 10. FOOTER: edit the copyright year and name. Keep the back-to-top link pointing to #home. -->
 <footer>
-<span>© 2026 James Corbitt</span>
+<span>© 2026 James T. Corbitt</span>
 <a href="#home">Back to top ↑</a>
 </footer>
 </main></body></html>
