@@ -37,7 +37,68 @@
   .rail-line{display:none}
 }
 @media(max-width:360px){.hero-copy h1{font-size:43px}}
-</style></head><body><a class="skip" href="#purpose">Skip to main content</a><header class="site-header"><a class="wordmark" href="#home">JC<span>.</span><span class="wordmark-name">James T. Corbitt</span></a><nav class="main-nav" aria-label="Main navigation"><a href="#purpose">About</a><a href="#discovery">Research</a><a href="#genomics">Experience</a><a href="#commercial">Innovation</a><a href="/about/">Personal ↗</a><a class="nav-cta" href="#contact">Connect ↗</a></nav></header><main><section class="hero-v4" id="home" aria-labelledby="hero-title"><div class="hero-photo" aria-hidden="true"></div><div class="hero-shade" aria-hidden="true"></div><div class="hero-inner"><div class="hero-copy"><p class="eyebrow"><span class="gold-rule"></span>BIOLOGY × TECHNOLOGY × HUMAN HEALTH</p><h1 id="hero-title">The science of<br><em>living better.</em></h1><p class="hero-name">James T. Corbitt, MEng</p><p class="hero-role">Biotechnology &amp; Health and Wellness Innovator</p><p class="hero-lead">Engineering at the intersection of scientific discovery, emerging technologies, nutrition, and human health.</p><div class="actions"><a class="btn primary" href="#purpose">Explore my journey <span aria-hidden="true">↓</span></a><a class="btn" href="#contact">Connect with me ↗</a></div></div></div><div class="hero-bottom"><span>01 — 09 / A JOURNEY THROUGH SCIENCE</span><a href="#purpose">SCROLL TO DISCOVER ↓</a><span>INSPIRED BY NATURE</span></div></section><div class="journey-shell"><aside class="journey-rail" aria-label="Journey navigation"><div class="rail-top">THE<br>JOURNEY</div><div class="rail-track"><div class="rail-line" aria-hidden="true"><div id="journeyFill"></div></div><nav><a href="#purpose" data-index="0" aria-label="Chapter 1: Purpose &amp; identity"><span class="rail-num">01</span><span class="rail-name">Purpose &amp; identity</span></a><a href="#foundations" data-index="1" aria-label="Chapter 2: Engineering foundations"><span class="rail-num">02</span><span class="rail-name">Engineering foundations</span></a><a href="#discovery" data-index="2" aria-label="Chapter 3: Scientific discovery"><span class="rail-num">03</span><span class="rail-name">Scientific discovery</span></a><a href="#genomics" data-index="3" aria-label="Chapter 4: Floré / Sun Genomics"><span class="rail-num">04</span><span class="rail-name">Floré / Sun Genomics</span></a><a href="#pharma" data-index="4" aria-label="Chapter 5: Concuir Consulting"><span class="rail-num">05</span><span class="rail-name">Concuir Consulting</span></a><a href="#commercial" data-index="5" aria-label="Chapter 6: Notsoguilty"><span class="rail-num">06</span><span class="rail-name">Notsoguilty</span></a><a href="#service" data-index="6" aria-label="Chapter 7: Leadership &amp; service"><span class="rail-num">07</span><span class="rail-name">Leadership &amp; service</span></a><a href="#beyond" data-index="7" aria-label="Chapter 8: Beyond the Lab"><span class="rail-num">08</span><span class="rail-name">Beyond the Lab</span></a><a href="#frontier" data-index="8" aria-label="Chapter 9: The next frontier"><span class="rail-num">09</span><span class="rail-name">The next frontier</span></a></nav></div><div class="rail-count"><span id="chapterCount">01</span> / 09</div></aside><div class="chapters">
+
+/* V4.2 — PREMIUM WELLNESS EDITORIAL. The photograph stays embedded in the hero.
+   These final overrides unify the professional chapters in an ivory/evergreen palette.
+   Existing content, anchor IDs, image paths, form action and scroll controller are retained. */
+:root{--paper:#f7f6ef;--forest:#203e32;--night:#132c29;--radius:16px;--header:76px}
+body{background:var(--paper);color:var(--forest);font-size:16px}
+.site-header{background:#f7f6eff7;color:#203e32;border-bottom:1px solid #d9ded3;backdrop-filter:blur(16px);padding-inline:clamp(24px,6vw,92px)}
+.wordmark{font-size:25px;letter-spacing:-.055em}.wordmark>span:first-child{color:#59795f}.wordmark .wordmark-name{color:#203e32;font-size:14px}
+.main-nav{font-weight:550;gap:clamp(14px,2.1vw,32px)}.site-header a:hover{color:#51765a}.nav-cta{color:#fffdf7;background:#203e32;border-color:#203e32;padding:10px 19px}.site-header .nav-cta:hover{color:white;background:#426449}
+.hero-v4{--ink:#fffdf5;--gold:#e1cda1;--bright:#f7e9c8;min-height:calc(100svh - var(--header));padding:80px 0 100px;background:#1c3430}
+.hero-inner{max-width:1440px;padding-inline:clamp(26px,8vw,126px);grid-template-columns:minmax(0,760px)}
+.hero-photo{background-position:center 24%}.hero-shade{background:linear-gradient(90deg,rgba(12,33,30,.79) 0%,rgba(12,33,30,.65) 31%,rgba(12,33,30,.18) 70%,rgba(12,33,30,.02) 100%),linear-gradient(0deg,#132c29 0%,rgba(19,44,41,.18) 25%,transparent 63%)}
+.hero-copy{max-width:720px;text-shadow:0 2px 16px #071c1b38}.hero-copy .eyebrow{letter-spacing:.21em;font-size:11px;margin-bottom:25px;color:#f1dfb8}.hero-copy h1{font-size:clamp(58px,6.1vw,96px);font-weight:560;line-height:1.04;letter-spacing:-.057em;margin-bottom:28px}.hero-copy h1 em{font-weight:400;letter-spacing:-.045em;color:#f1dfb8}.hero-name{font-size:19px;font-weight:650;margin-bottom:6px}.hero-role{color:#f0e6d0;font-size:clamp(16px,1.55vw,21px);font-weight:550;margin-bottom:15px}.hero-lead{font-size:17px;line-height:1.72;max-width:510px;color:#f0f3e9}.hero-copy .actions{margin-top:31px;gap:14px}.hero-copy .btn{padding:14px 22px}.hero-copy .btn.primary{background:#f7f4e8;color:#203e32;border-color:#f7f4e8}.hero-copy .btn.primary:hover{background:#dce7d5;border-color:#dce7d5}.hero-copy .btn:not(.primary){background:transparent;border-color:#f7f6ef90}.hero-copy .btn:not(.primary):hover{background:#f7f4e8;color:#203e32}.hero-bottom{color:#e5ebe0;left:clamp(26px,8vw,126px);right:clamp(26px,8vw,126px)}
+.wellness-intro{background:#e8eee2;color:#203e32;border-bottom:1px solid #d4dece}.wellness-inner{max-width:1320px;margin:auto;padding:clamp(50px,6vw,88px) clamp(24px,7vw,100px);display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(32px,7vw,96px);align-items:center}.wellness-message .eyebrow{color:#426449;letter-spacing:.18em}.wellness-message h2{font-size:clamp(36px,4.3vw,62px);font-weight:550;letter-spacing:-.055em;line-height:1.08}.wellness-message h2 em{font-family:'Playfair Display',Georgia,serif;font-weight:400;letter-spacing:-.04em;color:#517052}.wellness-message p:not(.eyebrow){color:#475b4e;max-width:560px;font-size:16px;margin:20px 0 0}.wellness-paths{display:grid;gap:0}.wellness-paths a{display:grid;grid-template-columns:30px 1fr 20px;align-items:center;gap:15px;padding:18px 0;border-top:1px solid #bfcdbb;color:#203e32}.wellness-paths a:last-child{border-bottom:1px solid #bfcdbb}.wellness-paths a:hover{color:#416b4a}.wellness-paths strong,.wellness-paths small{display:block}.wellness-paths strong{font-size:19px;font-weight:650;letter-spacing:-.025em;line-height:1.3}.wellness-paths small{font-size:13px;color:#526455;margin-top:4px}.path-index{font-size:11px;font-weight:700;letter-spacing:.1em;color:#52735a}
+/* Professional content: warm canvas, quiet rules and readable evergreen text. */
+.journey-shell{--ink:#203e32;--muted:#4e6255;--gold:#3d6649;--bright:#315a3c;--panel:#fffdf7;--panel2:#e9efe4;--line:#d5ded1;--night:#f7f6ef;color:var(--ink);padding-top:22px}.journey-shell a:hover{color:var(--bright)}.rail-track a{color:#526658}.rail-num{background:#f7f6ef;color:#526658;border-color:#a6b6a3}.rail-track a[aria-current="location"] .rail-num,.rail-track a[aria-current="location"].visited .rail-num{background:#315a3c;color:#fffdf7;border-color:#315a3c}.rail-track a.visited .rail-num{color:#315a3c;border-color:#66866b}.rail-line{background:#c6d1c3}.rail-count{color:#526658}.chapter-number{color:#c6d2c1}.chapter-node{border-color:#a4b9a1;box-shadow:none}.chapter.is-active .chapter-node{background:#426449}.chapter-heading h2{font-weight:570}.chapter{padding-top:80px;padding-bottom:80px}.chapter-heading{margin-bottom:42px}.biography p{font-size:16px;line-height:1.8}.metrics{background:#fffdf7}.metric strong,.concuir-metrics strong{color:#315a3c;font-weight:620}.chapter.is-active .metric,.chapter.is-active .concuir-metrics>div{border-color:#d5ded1}.portrait-label{background:#f7f6eff5;color:#203e32;border-color:#d5ded1}.visual{background:#e0e9db}.visual:before{color:#99ae96}.pillar-art,.project-art,.personal-art{display:none}.pillar-copy{padding:25px}.pillar{background:#e8eee2;border-color:#d5ded1}.pillar:nth-child(2),.pillar:nth-child(3){background:#f0e9dc}.pillar:nth-child(4){background:#e0e9db}.pillar-copy h3{font-size:25px}.pillar-copy p{font-size:15px}.publication{background:#e9efe4}.technical,.flore-research{background:#f5f7ef}.concuir-tags span{border-color:#bdcbb9;color:#3b5943;background:#f7f9f3}.concuir-metrics>div{border-color:#d5ded1}.light-chapter{background:#e8eee2;--paper:#f7f6ef;--forest:#203e32;--ink:#203e32;--muted:#4e6255;--gold:#3d6649;--bright:#315a3c;--panel:#fffdf7;--panel2:#e9efe4;--line:#d5ded1}.light-chapter .chapter-number{color:#aebfaa}.journey-shell .btn{color:#315a3c;border-color:#96ab93}.journey-shell .btn.primary{background:#203e32;color:#fffdf7;border-color:#203e32}.journey-shell .btn:hover{background:#315a3c;color:#fffdf7;border-color:#315a3c}.personal-invite{background:#e0e9db;border-color:#d1ddcd;padding:clamp(26px,4vw,48px)}
+/* Dark evergreen closing panel creates contrast without sci-fi decoration. */
+.contact{--ink:#fffdf5;--muted:#e0e9df;--gold:#e1cda1;--bright:#f5e5c5;--line:#55705e;background:#203e32;color:var(--ink);border-color:#203e32;padding:clamp(24px,4vw,48px)}.connect-form{background:#f7f6ef;color:#203e32;border-color:#d5ded1;max-width:760px}.connect-form .connect-note{color:#526658}.connect-note a{color:#315a3c}.connect-field input{background:#fffdf7;color:#203e32;border-color:#a9bba7}.connect-form button{background:#203e32;color:#fffdf7}.journey-shell .contact>.btn{color:#fffdf7;border-color:#adc2a9}.journey-shell .contact>.btn:hover{background:#fffdf7;color:#203e32}.site-footer{color:#536658}.site-footer a{color:#315a3c}
+@media(max-width:1100px){.hero-inner{padding-inline:clamp(24px,5vw,76px)}.hero-bottom{left:40px;right:40px}}
+@media(max-width:760px){.site-header{padding:12px 18px}.main-nav{gap:8px 12px}.nav-cta{padding:5px 10px}.hero-v4{padding:48px 0 64px;min-height:calc(100svh - var(--header))}.hero-inner{padding:0 24px}.hero-copy .eyebrow{font-size:10px;letter-spacing:.13em;margin-bottom:20px}.hero-copy h1{font-size:clamp(46px,11vw,68px);margin-bottom:22px}.hero-photo{background-position:center 30%}.hero-shade{background:linear-gradient(0deg,#132c29 0%,rgba(12,33,30,.78) 22%,rgba(12,33,30,.50) 68%,rgba(12,33,30,.17) 100%),linear-gradient(90deg,#0c211e40,transparent)}.hero-lead{font-size:16px}.hero-copy .actions{margin-top:24px;gap:10px}.hero-copy .btn{padding:12px 15px}.hero-bottom{bottom:16px;left:24px;right:24px}.wellness-inner{grid-template-columns:1fr;gap:30px;padding:44px 24px}.wellness-message h2{font-size:clamp(34px,8vw,48px)}.wellness-paths a{padding:15px 0}.journey-shell{padding-top:0}.journey-rail{background:#f7f6effa}.chapter{padding:48px 0}.chapter-heading{margin-bottom:26px}.light-chapter{padding:28px 16px}.chapter-number{font-size:60px}}
+@media(max-width:360px){.hero-copy h1{font-size:42px}.hero-copy .btn{font-size:12px;padding:11px 12px}.chapter-number{font-size:50px}}
+
+.hero-v4{color:#fffdf5}.hero-copy h1{color:#fffdf5}
+
+/* V4.3 CINEMATIC MOTION — preserves V4.2's photography, typography and color palette.
+   All motion is progressive enhancement; the document remains readable without JavaScript. */
+:root{--film-progress:0;--film-travel:0px;--film-zoom:0;--film-exit:0;--film-text-offset:0px}
+.site-header:after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:#68866b;transform:scaleX(var(--film-progress));transform-origin:left;pointer-events:none}
+.hero-photo{transform:translate3d(0,var(--film-travel),0) scale(calc(1.025 + var(--film-zoom)));will-change:transform}
+.hero-copy{transform:translate3d(0,var(--film-text-offset),0);opacity:calc(1 - var(--film-exit)*.36)}
+.hero-copy:focus-within{opacity:1}
+.hero-bottom a{display:inline-flex;align-items:center;gap:8px;text-underline-offset:5px}
+.hero-bottom a:hover{text-decoration:underline}
+/* Photo-led editorial moments: original portfolio photography, not synthetic graphics. */
+.research-art img,.product-photo img,.film-personal-photo img{transition:transform .85s cubic-bezier(.2,.7,.25,1)}
+@media(hover:hover) and (pointer:fine){.research-card:hover .research-art img,.product-photo:hover img,.film-personal-photo:hover img{transform:scale(1.045)}}
+/* A landscape photograph anchors the personal chapter; all copy and links stay visible. */
+.personal-invite{padding:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:0;align-items:stretch;background:#e0e9db}
+.personal-invite .film-personal-copy{padding:clamp(24px,4vw,48px);align-self:center;min-width:0}
+.personal-invite .film-personal-copy .actions{margin-top:22px}
+.film-personal-photo{margin:0;min-height:320px;position:relative;overflow:hidden;background:#d5dfd0;display:grid;align-items:stretch}
+.film-personal-photo img{width:100%;height:100%;object-fit:cover;object-position:center 58%;position:absolute;inset:0}
+.film-personal-photo figcaption{position:absolute;bottom:0;left:0;right:0;padding:28px 17px 13px;background:linear-gradient(transparent,#142b24cc);color:#fffdf5;font-size:12px;letter-spacing:.04em}
+.film-personal-photo[hidden]{display:none}.personal-invite.no-film-photo{grid-template-columns:1fr}
+/* The active chapter advances naturally with scrolling; no scroll hijacking or loading overlay. */
+.chapter-heading{position:relative}.chapter-heading:after{content:"";position:absolute;bottom:-13px;left:0;width:100%;height:1px;background:var(--line);transform:scaleX(.12);transform-origin:left;transition:transform 1s cubic-bezier(.22,.65,.25,1)}.chapter.is-active .chapter-heading:after{transform:scaleX(1)}
+@media(max-width:760px){.hero-photo{transform:translate3d(0,calc(var(--film-travel)*.45),0) scale(calc(1.025 + var(--film-zoom)*.45))}.hero-copy{transform:none;opacity:1}.personal-invite{grid-template-columns:1fr}.film-personal-photo{min-height:0;aspect-ratio:4/3;order:-1}.film-personal-photo img{object-position:center 62%}.chapter-heading:after{bottom:-9px}}
+@media(prefers-reduced-motion:reduce){.hero-photo,.hero-copy{transform:none!important;opacity:1!important;will-change:auto}.chapter-heading:after{transform:none}.site-header:after{transition:none}}
+
+</style></head><body><a class="skip" href="#purpose">Skip to main content</a><header class="site-header"><a class="wordmark" href="#home">JC<span>.</span><span class="wordmark-name">James T. Corbitt</span></a><nav class="main-nav" aria-label="Main navigation"><a href="#purpose">About</a><a href="#discovery">Research</a><a href="#genomics">Experience</a><a href="#commercial">Innovation</a><a href="/about/">Personal ↗</a><a class="nav-cta" href="#contact">Connect ↗</a></nav></header><main><section class="hero-v4" id="home" aria-labelledby="hero-title"><div class="hero-photo" aria-hidden="true"></div><div class="hero-shade" aria-hidden="true"></div><div class="hero-inner"><div class="hero-copy"><p class="eyebrow"><span class="gold-rule"></span>SCIENCE · NATURE · HUMAN HEALTH</p><h1 id="hero-title">The science of<br><em>living better.</em></h1><p class="hero-name">James T. Corbitt, MEng</p><p class="hero-role">Biotechnology &amp; Health and Wellness Innovator</p><p class="hero-lead">Exploring how biotechnology, nutrition, and human-centered innovation can help us live healthier, more meaningful lives.</p><div class="actions"><a class="btn primary" href="#purpose">Explore my work <span aria-hidden="true">↓</span></a><a class="btn" href="#contact">Connect with me ↗</a></div></div></div><div class="hero-bottom"><span>SCIENCE WITH A HUMAN PURPOSE</span><a href="#purpose">SCROLL TO DISCOVER ↓</a><span>INSPIRED BY NATURE</span></div></section>
+<!-- V4.2 WELLNESS INTRO: a concise mission and direct routes into the portfolio. -->
+<section class="wellness-intro" aria-labelledby="wellness-title">
+  <div class="wellness-inner">
+    <div class="wellness-message"><p class="eyebrow">A better future for human health</p><h2 id="wellness-title">Inspired by nature.<br><em>Informed by science.</em></h2><p>From the molecular level to everyday life, my work explores the connection between biological science, technology, and the way we live.</p></div>
+    <nav class="wellness-paths" aria-label="Explore areas of work">
+      <a href="#genomics"><span class="path-index">01</span><span><strong>Understand biology.</strong><small>Genomics &amp; precision health</small></span><span aria-hidden="true">↗</span></a>
+      <a href="#pharma"><span class="path-index">02</span><span><strong>Engineer solutions.</strong><small>Biotechnology &amp; pharmaceutical engineering</small></span><span aria-hidden="true">↗</span></a>
+      <a href="#commercial"><span class="path-index">03</span><span><strong>Improve everyday life.</strong><small>Nutrition &amp; commercial wellness</small></span><span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</section>
+<div class="journey-shell"><aside class="journey-rail" aria-label="Journey navigation"><div class="rail-top">THE<br>JOURNEY</div><div class="rail-track"><div class="rail-line" aria-hidden="true"><div id="journeyFill"></div></div><nav><a href="#purpose" data-index="0" aria-label="Chapter 1: Purpose &amp; identity"><span class="rail-num">01</span><span class="rail-name">Purpose &amp; identity</span></a><a href="#foundations" data-index="1" aria-label="Chapter 2: Engineering foundations"><span class="rail-num">02</span><span class="rail-name">Engineering foundations</span></a><a href="#discovery" data-index="2" aria-label="Chapter 3: Scientific discovery"><span class="rail-num">03</span><span class="rail-name">Scientific discovery</span></a><a href="#genomics" data-index="3" aria-label="Chapter 4: Floré / Sun Genomics"><span class="rail-num">04</span><span class="rail-name">Floré / Sun Genomics</span></a><a href="#pharma" data-index="4" aria-label="Chapter 5: Concuir Consulting"><span class="rail-num">05</span><span class="rail-name">Concuir Consulting</span></a><a href="#commercial" data-index="5" aria-label="Chapter 6: Notsoguilty"><span class="rail-num">06</span><span class="rail-name">Notsoguilty</span></a><a href="#service" data-index="6" aria-label="Chapter 7: Leadership &amp; service"><span class="rail-num">07</span><span class="rail-name">Leadership &amp; service</span></a><a href="#beyond" data-index="7" aria-label="Chapter 8: Beyond the Lab"><span class="rail-num">08</span><span class="rail-name">Beyond the Lab</span></a><a href="#frontier" data-index="8" aria-label="Chapter 9: The next frontier"><span class="rail-num">09</span><span class="rail-name">The next frontier</span></a></nav></div><div class="rail-count"><span id="chapterCount">01</span> / 09</div></aside><div class="chapters">
 <!-- CHAPTER 01: Purpose & identity. Existing portfolio content is kept below. -->
 <section id="purpose" class="chapter " data-chapter="0" aria-labelledby="label-purpose"><div class="chapter-heading"><span class="chapter-number" aria-hidden="true">01</span><div><p class="eyebrow chapter-kicker">Rooted in science</p><h2 id="label-purpose">Purpose &amp; identity</h2></div><span class="chapter-node" aria-hidden="true"></span></div><div class="identity-layout"><section class="about biography" id="about">
 <div>
@@ -253,7 +314,7 @@
 </div>
 </section></section>
 <!-- CHAPTER 08: Beyond the Lab. Existing portfolio content is kept below. -->
-<section id="beyond" class="chapter " data-chapter="7" aria-labelledby="label-beyond"><div class="chapter-heading"><span class="chapter-number" aria-hidden="true">08</span><div><p class="eyebrow chapter-kicker">The person behind the science</p><h2 id="label-beyond">Beyond the Lab</h2></div><span class="chapter-node" aria-hidden="true"></span></div><section id="personal"><div class="personal-invite"><div class="personal-art" aria-hidden="true"><svg viewBox="0 0 300 160"><path d="M0 145L85 42 137 111 195 20 300 145" fill="none" stroke="#d1af80" stroke-width="1.5"/><circle cx="195" cy="20" r="13" fill="none" stroke="#d1af80" opacity=".5"/><path d="M0 145H300" stroke="#526a5b"/></svg></div><div><p class="eyebrow">The person behind the science</p><h2>There's more to life than the lab.</h2><p>Beyond engineering and scientific discovery, my life is grounded in my faith in Jesus Christ, fatherhood, meaningful relationships, health, and a love for the great outdoors.</p></div><div class="actions"><a class="btn primary" href="/about/">Get to know me ↗</a></div></div></section><section id="interests">
+<section id="beyond" class="chapter " data-chapter="7" aria-labelledby="label-beyond"><div class="chapter-heading"><span class="chapter-number" aria-hidden="true">08</span><div><p class="eyebrow chapter-kicker">The person behind the science</p><h2 id="label-beyond">Beyond the Lab</h2></div><span class="chapter-node" aria-hidden="true"></span></div><section id="personal"><div class="personal-invite"><div class="film-personal-copy"><div><p class="eyebrow">The person behind the science</p><h2>There's more to life than the lab.</h2><p>Beyond engineering and scientific discovery, my life is grounded in my faith in Jesus Christ, fatherhood, meaningful relationships, health, and a love for the great outdoors.</p></div><div class="actions"><a class="btn primary" href="/about/">Get to know me ↗</a></div></div><figure class="film-personal-photo"><img alt="James and his son at a mountain summit" decoding="async" height="1408" loading="lazy" src="/images/personal/summit.webp" width="1056"/><figcaption>Beyond the lab · A life outdoors</figcaption></figure></div></section><section id="interests">
 <p class="eyebrow">Research interests</p>
 <h2>What I'm curious about.</h2>
 <p class="lead">Bioengineering, computational healthcare, nutritional science, metabolic health and the translation of scientific research into practical products and technologies.</p>
@@ -308,7 +369,15 @@
    count.textContent=String(active+1).padStart(2,'0');
    links.forEach((link,i)=>{link.classList.toggle('visited',i<active);if(i===active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});
    chapters.forEach((c,i)=>c.classList.toggle('is-active',i===active));
-   if(!reduced.matches){const y=clamp(-hero.getBoundingClientRect().top,0,hero.offsetHeight);document.documentElement.style.setProperty('--parallax',y+'px');}
+   const root=document.documentElement;
+   const travel=clamp(scrollY/Math.max(root.scrollHeight-innerHeight,1),0,1);
+   root.style.setProperty('--film-progress',travel.toFixed(4));
+   const y=clamp(-hero.getBoundingClientRect().top,0,hero.offsetHeight);
+   const p=clamp(y/Math.max(hero.offsetHeight,1),0,1);
+   root.style.setProperty('--film-travel',reduced.matches?'0px':(y*.19).toFixed(1)+'px');
+   root.style.setProperty('--film-zoom',reduced.matches?'0':(p*.075).toFixed(4));
+   root.style.setProperty('--film-text-offset',reduced.matches?'0px':(y*.055).toFixed(1)+'px');
+   root.style.setProperty('--film-exit',reduced.matches?'0':p.toFixed(4));
  }
  function requestUpdate(){if(!queued){queued=true;requestAnimationFrame(update);}}
  addEventListener('scroll',requestUpdate,{passive:true});addEventListener('resize',requestUpdate,{passive:true});addEventListener('load',requestUpdate);document.addEventListener('toggle',requestUpdate,true);
@@ -316,4 +385,38 @@
  const portrait=document.querySelector('.visual img');if(portrait){const hide=()=>portrait.hidden=true;portrait.addEventListener('error',hide);if(portrait.complete&&!portrait.naturalWidth)hide();}
  update();
 })();
-</script></body></html>
+</script>
+<script>/* V4.3 — Film-like reveals, native scrolling and accessible motion preferences. */
+(()=>{
+ const preference=matchMedia('(prefers-reduced-motion: reduce)');
+ const active=new Set();let observer;
+ function animate(el,frames,options){
+  if(preference.matches||!el.animate)return;
+  const effect=el.animate(frames,options);active.add(effect);
+  effect.onfinish=effect.oncancel=()=>active.delete(effect);
+ }
+ function stop(){if(observer)observer.disconnect();for(const a of active)a.cancel();active.clear();}
+ preference.addEventListener?.('change',()=>{if(preference.matches)stop();});
+ const photo=document.querySelector('.film-personal-photo img');
+ if(photo){const hide=()=>{photo.closest('figure').hidden=true;photo.closest('.personal-invite').classList.add('no-film-photo');};photo.addEventListener('error',hide);if(photo.complete&&!photo.naturalWidth)hide();}
+ if(preference.matches||!Element.prototype.animate)return;
+ // Staged entrance, only when arriving at the top; no splash screen or forced delay.
+ if(scrollY<80&&!location.hash){
+  document.querySelectorAll('.hero-copy > *').forEach((el,i)=>animate(el,[{opacity:.25,transform:'translateY(15px)'},{opacity:1,transform:'translateY(0)'}],{duration:850,delay:i*90,easing:'cubic-bezier(.22,.65,.25,1)',fill:'backwards'}));
+ }
+ // Reveal each editorial block once, without hiding content before it enters the viewport.
+ if(!('IntersectionObserver' in window))return;
+ const selector='.wellness-message, .wellness-paths, .chapter-heading, .identity-layout, .metrics, .research-card, .publication, .concuir-metrics, .concuir-grid, .product-showcase, .project, .timeline article, .personal-invite, .contact';
+ observer=new IntersectionObserver(entries=>{
+  for(const entry of entries){if(!entry.isIntersecting)continue;
+   const el=entry.target;observer.unobserve(el);
+   if(el.matches(':focus-within')||preference.matches)continue;
+   const delay=el.matches('.research-card,.project')?Math.min([...el.parentElement.children].indexOf(el)*75,225):0;
+   animate(el,[{opacity:.54,transform:'translateY(17px)'},{opacity:1,transform:'translateY(0)'}],{duration:720,delay,easing:'cubic-bezier(.22,.65,.25,1)',fill:'backwards'});
+  }
+ },{threshold:0.08,rootMargin:'0px 0px -3% 0px'});
+ document.querySelectorAll(selector).forEach(el=>observer.observe(el));
+ document.addEventListener('focusin',e=>{for(const a of active){if(a.effect?.target?.contains(e.target))a.cancel();}});
+})();
+</script>
+</body></html>
