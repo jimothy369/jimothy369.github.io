@@ -20,5 +20,5 @@
 /* The personal page originally had no water script. Load it once there, too.
    Existing homepage, experience and research markup requires no changes. */
 if(!document.querySelector('script[src*="/assets-v5/water.js"]')&&!window.__fluidLoaded){
- const script=document.createElement('script');script.src='/assets-v5/water.js?v=5.1';script.defer=true;document.head.appendChild(script);
+ const script=document.createElement('script');script.src='/assets-v5/water.js?v=5.1.1';script.defer=true;document.head.appendChild(script);
 }

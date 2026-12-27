@@ -42,3 +42,8 @@ body.v5{background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,san
 /* Keep the single page-wide pause control clear of the original hero caption. */
 .v5 .water-hero .hero-note{padding-right:140px}
 @media(max-width:620px){.v5 .water-hero .hero-note{padding-right:110px}}
+
+/* V5.1.1 — the optical surface is absent while idle. No page-wide tint. */
+#fluid-surface{opacity:0;transition:none;mix-blend-mode:normal}
+#fluid-surface.fluid-ready{opacity:0}
+#fluid-surface.fluid-ready.fluid-active{opacity:1}
