@@ -1,0 +1,49 @@
+/* V5 experimental — a calm, responsive water surface and editorial typography.
+   The four pages share these colors. Original technical content is retained. */
+:root{--paper:#f5f6f7;--ink:#151c24;--muted:#53616d;--sage:#e5edf1;--mineral:#dce8ee;--gold:#c6e0e9;--line:#cbd4da;--white:#fff;--max:1320px;--space:clamp(64px,9vw,148px)}
+body.v5{background:var(--paper);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}
+.v5 h1,.v5 h2,.v5 h3,.v5 h4{font-family:'DM Sans',Arial,sans-serif;font-weight:500;letter-spacing:-.06em;line-height:1.04}
+.v5 em{font-family:inherit;font-style:normal;font-weight:inherit;letter-spacing:inherit;color:#597f91!important}
+.v5 .eyebrow,.v5 .tag{letter-spacing:.1em;font-weight:600;color:#53616d;font-size:11px}
+.v5 .site-header{height:76px;position:sticky;top:0;z-index:30;background:#f5f6f7ed;border-bottom:1px solid #132a3815;backdrop-filter:blur(14px);display:flex;justify-content:space-between;align-items:center;padding:0 max(5vw,24px);gap:20px;color:#151c24}
+.v5 .brand{font-family:'DM Sans',Arial,sans-serif;font-weight:700;font-size:20px;letter-spacing:-.055em;white-space:nowrap}
+.v5 .site-header nav{display:flex;gap:clamp(18px,3vw,42px);align-items:center;font-size:14px;font-weight:500}.v5 .site-header nav a{color:inherit}.v5 .site-header nav a:last-child{border:1px solid #778c97;border-radius:100px;padding:8px 18px}.v5 .site-header nav a[aria-current]{text-decoration:underline;text-underline-offset:6px}.v5 .menu{display:none}
+.v5 .water-hero{min-height:calc(100svh - 76px);height:auto;display:flex;align-items:center;background:#e8eef1;color:#151c24;isolation:isolate;position:relative;overflow:hidden}
+.water-stage{position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 76% 48%,#9fbac9 0,#d2e0e7 26%,#f0f3f5 62%,#f5f6f7 100%);overflow:hidden}
+.water-stage canvas{width:100%;height:100%;display:block;pointer-events:none;opacity:0;transition:opacity .45s}.water-stage.ready canvas{opacity:1}
+.water-hero::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(90deg,#f5f6f7 0%,#f5f6f7ec 19%,#f5f6f7a0 36%,#f5f6f71a 63%,transparent 100%)}
+.v5 .water-hero .hero-content{width:min(calc(100% - 112px),var(--max));padding:80px 0 120px;margin:auto;position:relative;z-index:1;pointer-events:none}.water-hero .hero-content a{pointer-events:auto}
+.v5 .water-hero h1{font-size:clamp(60px,8.3vw,126px);line-height:.93;letter-spacing:-.075em;text-shadow:none;max-width:900px;color:#131c24}.v5 .water-hero h1 em{color:#314c5a!important}.v5 .water-hero .eyebrow{color:#435f6d}.v5 .hero-name{color:#17232a;margin-top:38px;font-size:clamp(19px,2vw,26px)}.v5 .hero-role{color:#43535f;max-width:420px}.v5 .hero-button{background:#17232a;color:white;box-shadow:none;font-weight:500;border-radius:100px}.v5 .hero-button:hover{background:#375c6c}
+.v5 .hero-note{color:#465c69;align-items:center;font-size:10px;letter-spacing:.07em;bottom:24px}.motion-toggle{border:1px solid #8b9ea9;border-radius:99px;padding:6px 12px;background:#f5f6f7b0;color:#243640;cursor:pointer;font:inherit;text-transform:none;letter-spacing:0}.motion-toggle[hidden]{display:none}
+.v5 .frame{width:min(calc(100% - 112px),var(--max))}.v5 .philosophy{grid-template-columns:1.4fr .6fr}.v5 .philosophy h2{font-size:clamp(40px,5.8vw,88px)}.v5 .portrait img,.v5 .work-image,.v5 .personal-image,.v5 .detail-photo img,.v5 .research-art{border-radius:0}.v5 .alpine-interlude{margin-bottom:var(--space)}.alpine-interlude img{width:100%;aspect-ratio:3/1;object-fit:cover;object-position:center 45%}.alpine-interlude figcaption{font-size:11px;color:var(--muted);margin-top:10px}
+.v5 .section-intro h2{max-width:800px}.v5 .work-grid{gap:clamp(24px,5vw,70px)}.v5 .work-card:nth-child(even){transform:none}.v5 .work-label{border-bottom:1px solid var(--line)}.v5 .work-label h3{font-weight:500}.v5 .image-disclosure{margin-top:30px}.v5 .impact{background:#e5edf1}.v5 .impact-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.v5 .impact-grid strong{font-size:clamp(36px,5vw,75px);font-family:inherit;font-weight:500}.v5 .contact{background:#172630;color:#f5f6f7}.v5 .contact h2 em{color:#b5d5e3!important}.v5 .contact .eyebrow,.v5 .contact .text-link{color:#b5d5e3}.v5 .connect-form button{background:#d6e6ed;color:#15232a}.v5 .detail-main{max-width:1120px}.v5 .page-heading{max-width:1000px}.v5 .page-heading h1{font-size:clamp(49px,7.5vw,106px)}.v5 .detail-section{padding-block:clamp(50px,7vw,92px)}.v5 .detail-section h2{letter-spacing:-.055em}.v5 .concuir-metrics strong{font-family:inherit;font-weight:500}.v5 .next-page{background:transparent}.v5 .text-link{font-weight:600}.v5 .site-footer{color:var(--ink)}
+/* Personal page: preserve the original photos and all writing, give it the same editorial palette. */
+.personal-page{--night:#f5f6f7;--gold:#587d91;--white:#151c24;--muted:#53616d;--line:#cbd4da;--serif:'DM Sans',Arial,sans-serif;--sans:'DM Sans',Arial,sans-serif}.personal-page .hero{min-height:70svh;isolation:isolate}.personal-page .hero-copy{color:#fff;position:relative}.personal-page .hero-copy h1{color:#fff;max-width:900px}.personal-page .hero-copy p,.personal-page .hero-copy a,.personal-page .hero-credit{color:#fff}.personal-page .hero::after{background:linear-gradient(90deg,#0b192bb8,transparent),linear-gradient(0deg,#0b192b90,transparent 70%)}.personal-page .chapter-number{color:#d4e0e7}.personal-page .chapter,.personal-page .intro-section,.personal-page .journal-head{opacity:1!important;transform:none!important}.personal-page .chapter-copy,.personal-page .intro-section,.personal-page .journal-head,.personal-page .closing{color:#151c24}.personal-page .chapter p,.personal-page .intro-section p,.personal-page .journal-head p,.personal-page .closing p{color:#53616d}.personal-page figure,.personal-page .closing{background:transparent}.personal-page .hero .eyebrow{color:#fff}.personal-page .hero-photo{filter:none}.personal-page .hero-copy .scroll-link{color:white}.personal-page .wrap{max-width:1200px}.personal-page footer{color:#53616d}
+@media(max-width:1000px){.v5 .impact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.v5 .site-header{height:64px;padding:0 20px}.v5 .menu{display:block;border:0;background:none;color:#151c24;cursor:pointer;font:inherit}.v5 .site-header nav{display:none;position:absolute;top:64px;left:0;right:0;background:#f5f6f7;padding:20px;flex-direction:column;align-items:flex-start;gap:14px;border-bottom:1px solid #cbd4da}.v5 .site-header nav.open{display:flex}.v5 .site-header nav a:last-child{padding:7px 15px}.v5 .frame,.v5 .water-hero .hero-content{width:calc(100% - 40px)}.v5 .water-hero{min-height:calc(100svh - 64px);align-items:flex-start}.v5 .water-hero .hero-content{padding:75px 0 135px;margin:0 auto}.v5 .water-hero h1{font-size:clamp(54px,12.8vw,76px)}.water-hero::after{background:linear-gradient(180deg,#f5f6f7ef 0%,#f5f6f7cf 40%,#f5f6f726 76%,transparent)}.v5 .hero-note{left:20px;right:20px;gap:10px;font-size:9px;flex-wrap:wrap}.v5 .hero-note>span:first-child{display:none}.v5 .philosophy{grid-template-columns:1fr}.v5 .impact-grid{grid-template-columns:1fr}.alpine-interlude img{aspect-ratio:1.6}.personal-page .hero{min-height:72svh}.personal-page .hero-copy h1{font-size:clamp(42px,11vw,65px)}}
+@media(prefers-reduced-motion:reduce){.water-stage canvas{display:none}.v5 .hero-note>span:first-child{display:none}html{scroll-behavior:auto}}
+
+/* Allow normal text selection; events bubble to the hero. */
+.v5 .water-hero .hero-content{pointer-events:auto}.v5 .site-header nav a[aria-current]::after{display:none}
+@media(max-width:620px){html:not(.js-menu) .v5 .site-header{height:auto;min-height:64px;flex-wrap:wrap;padding-block:14px}html:not(.js-menu) .v5 .menu{display:none}html:not(.js-menu) .v5 .site-header nav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;padding:0;gap:8px 17px;border:0}}
+
+/* V5.1 Fluid Immersion — a single transparent optical surface for every page.
+   Text, forms and navigation remain normal HTML. The surface never captures input. */
+#fluid-surface{position:fixed;inset:0;width:100%;height:100%;z-index:25;pointer-events:none;display:block;opacity:0;transition:opacity .25s;contain:strict}
+#fluid-surface.fluid-ready{opacity:1}
+#fluid-control{position:fixed;right:20px;bottom:20px;z-index:35;border:1px solid #8b9ea9;border-radius:100px;background:#f5f6f7ed;color:#243640;padding:9px 15px;font:500 11px/1.3 'DM Sans',Arial,sans-serif;cursor:pointer;box-shadow:0 3px 15px #15232a12;backdrop-filter:blur(12px)}
+#fluid-control:focus-visible{outline:2px solid #314c5a;outline-offset:3px}
+#fluid-control[hidden]{display:none}
+.v5 .water-stage{background:radial-gradient(ellipse at 76% 48%,#b0c7d1 0,#dbe6eb 37%,#f5f6f7 80%)}
+.v5 .water-stage #water{display:none}
+.v5 .work-card:hover .work-image img{transform:none}
+@media(max-width:620px){#fluid-control{right:12px;bottom:12px;padding:8px 11px;font-size:10px}}
+@media(prefers-reduced-motion:reduce){#fluid-surface,#fluid-control,.motion-toggle{display:none!important}}
+/* Keep the single page-wide pause control clear of the original hero caption. */
+.v5 .water-hero .hero-note{padding-right:140px}
+@media(max-width:620px){.v5 .water-hero .hero-note{padding-right:110px}}
+
+/* V5.1.1 — the optical surface is absent while idle. No page-wide tint. */
+#fluid-surface{opacity:0;transition:none;mix-blend-mode:normal}
+#fluid-surface.fluid-ready{opacity:0}
+#fluid-surface.fluid-ready.fluid-active{opacity:1}
