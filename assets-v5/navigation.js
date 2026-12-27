@@ -16,3 +16,9 @@
  const hero=document.querySelector('.hero');
  if(hero){let pending=false;const update=()=>{pending=false;const y=Math.max(0,window.scrollY);hero.style.setProperty('--parallax',motion.matches?'0px':`${Math.min(y*.10,90)}px`)};window.addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(update)}},{passive:true});motion.addEventListener('change',update);update()}
 })();
+
+/* The personal page originally had no water script. Load it once there, too.
+   Existing homepage, experience and research markup requires no changes. */
+if(!document.querySelector('script[src*="/assets-v5/water.js"]')&&!window.__fluidLoaded){
+ const script=document.createElement('script');script.src='/assets-v5/water.js?v=5.1';script.defer=true;document.head.appendChild(script);
+}
